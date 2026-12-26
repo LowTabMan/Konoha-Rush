@@ -1,0 +1,718 @@
+{
+  "blender": "5.3.1",
+  "scene": "Canopy Cup",
+  "objects": 313,
+  "rig_count": 30,
+  "packed_references": {
+    "Reference  /  01  Naruto Uzumaki": 1192155,
+    "Reference  /  02  Sasuke Uchiha": 1379306,
+    "Reference  /  03  Sakura Haruno": 1217437,
+    "Reference  /  04  Kakashi Hatake": 1096464,
+    "Reference  /  05  Itachi Uchiha": 1258085,
+    "Reference  /  06  Madara Uchiha": 1473747,
+    "Reference  /  07  Obito Uchiha": 1226295,
+    "Reference  /  08  Minato Namikaze": 1473168,
+    "Reference  /  09  Jiraiya": 1739141,
+    "Reference  /  10  Tsunade": 1399567,
+    "Reference  /  11  Orochimaru": 1381526,
+    "Reference  /  12  Gaara": 1437575,
+    "Reference  /  13  Rock Lee": 1173941,
+    "Reference  /  14  Neji Hyuga": 1579567,
+    "Reference  /  15  Hinata Hyuga": 1494519,
+    "Reference  /  16  Shikamaru Nara": 1124150,
+    "Reference  /  17  Might Guy": 1386467,
+    "Reference  /  18  Pain (Deva Path)": 1237964,
+    "Reference  /  19  Konan": 1168743,
+    "Reference  /  20  Deidara": 1258597,
+    "Reference  /  21  Sasori": 1179312,
+    "Reference  /  22  Kisame Hoshigaki": 1451461,
+    "Reference  /  23  Hidan": 1519523,
+    "Reference  /  24  Kakuzu": 1165273,
+    "Reference  /  25  Killer B": 1861645,
+    "Reference  /  26  Fourth Raikage (A)": 1579984,
+    "Reference  /  27  Shisui Uchiha": 1165162,
+    "Reference  /  28  Hashirama Senju": 1491588,
+    "Reference  /  29  Tobirama Senju": 1446986,
+    "Reference  /  30  Zabuza Momochi": 1679671,
+    "Reference  /  Konoha 01  Wall kick": 3165788,
+    "Reference  /  Konoha 02  Course": 3178989
+  },
+  "rigs": {
+    "Naruto": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Naruto • 14s"
+    },
+    "Madara": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Madara • 14s"
+    },
+    "Raikage": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Raikage • 14s"
+    },
+    "Sasuke": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Sasuke • 14s"
+    },
+    "Sakura": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Sakura • 14s"
+    },
+    "Kakashi": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Kakashi • 14s"
+    },
+    "Itachi": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Itachi • 14s"
+    },
+    "Obito": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Obito • 14s"
+    },
+    "Minato": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Minato • 14s"
+    },
+    "Jiraiya": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Jiraiya • 14s"
+    },
+    "Tsunade": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Tsunade • 14s"
+    },
+    "Orochimaru": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Orochimaru • 14s"
+    },
+    "Gaara": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Gaara • 14s"
+    },
+    "Lee": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Lee • 14s"
+    },
+    "Neji": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Neji • 14s"
+    },
+    "Hinata": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Hinata • 14s"
+    },
+    "Shikamaru": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Shikamaru • 14s"
+    },
+    "Guy": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Guy • 14s"
+    },
+    "Pain": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Pain • 14s"
+    },
+    "Konan": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Konan • 14s"
+    },
+    "Deidara": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Deidara • 14s"
+    },
+    "Sasori": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Sasori • 14s"
+    },
+    "Kisame": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Kisame • 14s"
+    },
+    "Hidan": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Hidan • 14s"
+    },
+    "Kakuzu": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Kakuzu • 14s"
+    },
+    "Bee": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Bee • 14s"
+    },
+    "Shisui": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Shisui • 14s"
+    },
+    "Hashirama": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Hashirama • 14s"
+    },
+    "Tobirama": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Tobirama • 14s"
+    },
+    "Zabuza": {
+      "bones": 26,
+      "meshes": 5,
+      "action": "Zabuza • 14s"
+    }
+  },
+  "assets": [
+    "01 Shinobi sprint",
+    "02 Branch leap",
+    "03 Wall kick vault",
+    "04 Palm pivot",
+    "05 Landing recovery",
+    "06 Burst overtake",
+    "07 Victory",
+    "Portrait  /  Bee",
+    "Portrait  /  Deidara",
+    "Portrait  /  Gaara",
+    "Portrait  /  Guy",
+    "Portrait  /  Hashirama",
+    "Portrait  /  Hidan",
+    "Portrait  /  Hinata",
+    "Portrait  /  Itachi",
+    "Portrait  /  Jiraiya",
+    "Portrait  /  Kakashi",
+    "Portrait  /  Kakuzu",
+    "Portrait  /  Kisame",
+    "Portrait  /  Konan",
+    "Portrait  /  Lee",
+    "Portrait  /  Madara",
+    "Portrait  /  Minato",
+    "Portrait  /  Naruto",
+    "Portrait  /  Neji",
+    "Portrait  /  Obito",
+    "Portrait  /  Orochimaru",
+    "Portrait  /  Pain",
+    "Portrait  /  Raikage",
+    "Portrait  /  Sakura",
+    "Portrait  /  Sasori",
+    "Portrait  /  Sasuke",
+    "Portrait  /  Shikamaru",
+    "Portrait  /  Shisui",
+    "Portrait  /  Tobirama",
+    "Portrait  /  Tsunade",
+    "Portrait  /  Zabuza"
+  ],
+  "linked_libraries": 0,
+  "cameras": [
+    "Witness",
+    "Tracking",
+    "Contact_1",
+    "Contact_2",
+    "Contact_3",
+    "Contact_4",
+    "Canopy view"
+  ],
+  "fps": 60,
+  "frames": 840,
+  "takes": [
+    [
+      "01 Shinobi sprint",
+      1,
+      96
+    ],
+    [
+      "02 Branch leap",
+      105,
+      173
+    ],
+    [
+      "03 Wall kick vault",
+      279,
+      455
+    ],
+    [
+      "04 Palm pivot",
+      503,
+      579
+    ],
+    [
+      "05 Landing recovery",
+      443,
+      504
+    ],
+    [
+      "06 Burst overtake",
+      590,
+      786
+    ],
+    [
+      "07 Victory",
+      786,
+      840
+    ]
+  ],
+  "markers": {
+    "Start": 1,
+    "Broken path": 128,
+    "Launch": 301,
+    "Wall step": 381,
+    "Compression": 463,
+    "Palm turn": 541,
+    "Bough jump": 671,
+    "Finish": 787,
+    "Salute": 837
+  },
+  "samples": [
+    {
+      "frame": 1,
+      "positions": {
+        "Naruto": [
+          -28.0,
+          0.026397131383419037,
+          0.910560667514801
+        ],
+        "Madara": [
+          -28.0,
+          0.026397133246064186,
+          0.9585660099983215
+        ],
+        "Raikage": [
+          -28.0,
+          0.026397131383419037,
+          1.024027705192566
+        ],
+        "Sasuke": [
+          -28.0,
+          0.026397131383419037,
+          0.9192889332771301
+        ]
+      }
+    },
+    {
+      "frame": 107,
+      "positions": {
+        "Naruto": [
+          -18.094148635864258,
+          0.4429375231266022,
+          0.9200030565261841
+        ],
+        "Madara": [
+          -16.664443969726562,
+          -0.14198197424411774,
+          1.0980507135391235
+        ],
+        "Raikage": [
+          -18.589393615722656,
+          0.6495649218559265,
+          1.1473811864852905
+        ],
+        "Sasuke": [
+          -19.949935913085938,
+          1.0758904218673706,
+          0.9176701307296753
+        ]
+      }
+    },
+    {
+      "frame": 128,
+      "positions": {
+        "Naruto": [
+          -16.019733428955078,
+          -0.3952760696411133,
+          0.8166642785072327
+        ],
+        "Madara": [
+          -15.115917205810547,
+          -0.734595000743866,
+          1.340088129043579
+        ],
+        "Raikage": [
+          -16.09969711303711,
+          -0.36377501487731934,
+          0.9452584385871887
+        ],
+        "Sasuke": [
+          -18.37023162841797,
+          0.5592573285102844,
+          0.9853113293647766
+        ]
+      }
+    },
+    {
+      "frame": 237,
+      "positions": {
+        "Naruto": [
+          -5.619660377502441,
+          0.027077287435531616,
+          0.7968089580535889
+        ],
+        "Madara": [
+          -7.335761070251465,
+          -0.13005703687667847,
+          0.9330042004585266
+        ],
+        "Raikage": [
+          -5.829583168029785,
+          0.02792682871222496,
+          0.8568243384361267
+        ],
+        "Sasuke": [
+          -4.640815258026123,
+          -0.00622530747205019,
+          0.8712108731269836
+        ]
+      }
+    },
+    {
+      "frame": 301,
+      "positions": {
+        "Naruto": [
+          0.0,
+          -0.026401249691843987,
+          0.47789308428764343
+        ],
+        "Madara": [
+          -0.2493627816438675,
+          -0.0208341795951128,
+          0.7301374077796936
+        ],
+        "Raikage": [
+          -0.8608577251434326,
+          0.003391817444935441,
+          1.0193405151367188
+        ],
+        "Sasuke": [
+          1.232927918434143,
+          -0.023422077298164368,
+          1.442237138748169
+        ]
+      }
+    },
+    {
+      "frame": 381,
+      "positions": {
+        "Naruto": [
+          4.009002685546875,
+          -0.16552704572677612,
+          1.473081111907959
+        ],
+        "Madara": [
+          4.613995552062988,
+          -0.11918781697750092,
+          1.567850947380066
+        ],
+        "Raikage": [
+          4.344168663024902,
+          -0.22695423662662506,
+          1.5298423767089844
+        ],
+        "Sasuke": [
+          3.720057964324951,
+          -0.10150457173585892,
+          1.518463134765625
+        ]
+      }
+    },
+    {
+      "frame": 462,
+      "positions": {
+        "Naruto": [
+          7.94998836517334,
+          -0.026015445590019226,
+          -0.03931442275643349
+        ],
+        "Madara": [
+          7.980034351348877,
+          -0.0262520220130682,
+          -0.020559560507535934
+        ],
+        "Raikage": [
+          8.807313919067383,
+          -0.016774414107203484,
+          0.5691788792610168
+        ],
+        "Sasuke": [
+          7.552247524261475,
+          -0.02159265987575054,
+          0.37783604860305786
+        ]
+      }
+    },
+    {
+      "frame": 541,
+      "positions": {
+        "Naruto": [
+          12.0,
+          0.05160287022590637,
+          0.4326498210430145
+        ],
+        "Madara": [
+          11.805628776550293,
+          0.05298316478729248,
+          0.49543333053588867
+        ],
+        "Raikage": [
+          11.294221878051758,
+          0.046061333268880844,
+          0.7077015042304993
+        ],
+        "Sasuke": [
+          12.470741271972656,
+          0.03790345788002014,
+          0.49589788913726807
+        ]
+      }
+    },
+    {
+      "frame": 585,
+      "positions": {
+        "Naruto": [
+          15.454293251037598,
+          0.1179041713476181,
+          0.3621520698070526
+        ],
+        "Madara": [
+          15.551530838012695,
+          0.13103188574314117,
+          0.38934066891670227
+        ],
+        "Raikage": [
+          13.494275093078613,
+          0.021969424560666084,
+          0.5386501550674438
+        ],
+        "Sasuke": [
+          15.675374984741211,
+          0.14954569935798645,
+          0.32166749238967896
+        ]
+      }
+    },
+    {
+      "frame": 620,
+      "positions": {
+        "Naruto": [
+          18.96930694580078,
+          1.002470850944519,
+          0.4559791088104248
+        ],
+        "Madara": [
+          19.218360900878906,
+          1.0408201217651367,
+          0.47539693117141724
+        ],
+        "Raikage": [
+          17.254638671875,
+          0.5547934174537659,
+          0.5356349349021912
+        ],
+        "Sasuke": [
+          18.29216194152832,
+          0.8615107536315918,
+          0.3098050355911255
+        ]
+      }
+    },
+    {
+      "frame": 698,
+      "positions": {
+        "Naruto": [
+          26.720619201660156,
+          -0.7245199084281921,
+          0.9763163924217224
+        ],
+        "Madara": [
+          26.015901565551758,
+          -0.4625685513019562,
+          0.8562020659446716
+        ],
+        "Raikage": [
+          28.04365348815918,
+          -1.039991855621338,
+          0.9224964380264282
+        ],
+        "Sasuke": [
+          25.990320205688477,
+          -0.4517429769039154,
+          0.8180239200592041
+        ]
+      }
+    },
+    {
+      "frame": 712,
+      "positions": {
+        "Naruto": [
+          28.155309677124023,
+          -1.0590503215789795,
+          0.8186286687850952
+        ],
+        "Madara": [
+          27.25349235534668,
+          -0.8750522136688232,
+          1.0176630020141602
+        ],
+        "Raikage": [
+          29.817577362060547,
+          -1.189884066581726,
+          0.9518188238143921
+        ],
+        "Sasuke": [
+          27.855117797851562,
+          -1.0056326389312744,
+          0.8375628590583801
+        ]
+      }
+    },
+    {
+      "frame": 761,
+      "positions": {
+        "Naruto": [
+          33.28683090209961,
+          -0.41016265749931335,
+          0.9598710536956787
+        ],
+        "Madara": [
+          32.15697479248047,
+          -0.6871746778488159,
+          0.8676900863647461
+        ],
+        "Raikage": [
+          32.241615295410156,
+          -0.6640092134475708,
+          0.9539241194725037
+        ],
+        "Sasuke": [
+          33.27558517456055,
+          -0.4126102924346924,
+          0.9716233015060425
+        ]
+      }
+    },
+    {
+      "frame": 786,
+      "positions": {
+        "Naruto": [
+          35.8966178894043,
+          0.023868920281529427,
+          0.7873619794845581
+        ],
+        "Madara": [
+          35.034385681152344,
+          -0.06553763896226883,
+          1.05353581905365
+        ],
+        "Raikage": [
+          34.617088317871094,
+          -0.13889223337173462,
+          1.0687307119369507
+        ],
+        "Sasuke": [
+          35.57230758666992,
+          0.0033960684668272734,
+          0.8983268737792969
+        ]
+      }
+    },
+    {
+      "frame": 801,
+      "positions": {
+        "Naruto": [
+          37.22040557861328,
+          -0.0036027950700372458,
+          0.9475047588348389
+        ],
+        "Madara": [
+          36.809181213378906,
+          0.015181229449808598,
+          0.9588980674743652
+        ],
+        "Raikage": [
+          36.58795166015625,
+          0.02275802008807659,
+          0.9879003167152405
+        ],
+        "Sasuke": [
+          37.07334899902344,
+          0.0033913447987288237,
+          0.9452187418937683
+        ]
+      }
+    },
+    {
+      "frame": 819,
+      "positions": {
+        "Naruto": [
+          37.89099884033203,
+          -0.026397131383419037,
+          0.9350228309631348
+        ],
+        "Madara": [
+          37.890098571777344,
+          -0.0263838991522789,
+          0.9908545613288879
+        ],
+        "Raikage": [
+          37.884422302246094,
+          -0.026299210265278816,
+          1.0672380924224854
+        ],
+        "Sasuke": [
+          37.89099884033203,
+          -0.026397131383419037,
+          0.9451652765274048
+        ]
+      }
+    },
+    {
+      "frame": 840,
+      "positions": {
+        "Naruto": [
+          37.89099884033203,
+          -0.026397131383419037,
+          0.9350228309631348
+        ],
+        "Madara": [
+          37.89099884033203,
+          -0.026397133246064186,
+          0.990806519985199
+        ],
+        "Raikage": [
+          37.89099884033203,
+          -0.026397131383419037,
+          1.0668751001358032
+        ],
+        "Sasuke": [
+          37.89099884033203,
+          -0.026397131383419037,
+          0.9451652765274048
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "Tracking": {
+    "first": 1,
+    "last": 840,
+    "min_margin": [
+      -403.7792944908142,
+      840,
+      "Naruto_Costume"
+    ],
+    "max_head": 264.63128662109375,
+    "min_head": 35.82723617553711,
+    "off_frames": [
+      [
+        803,
+        "Naruto_Costume",
+        -196.39
+      ],
+      [
+        804,
+        "Naruto_Costume",
+        -217.55
+      ],
+      [
+        805,
+        "Naruto_Costume",
+        -248.41
+      ],
+      [
+        806,
+        "Naruto_Costume",
+        -272.32
+      ],
+      [
+        807,
+        "Naruto_Costume",
+        -268.65
+      ],
+      [
+        808,
+        "Naruto_Costume",
+        -261.06
+      ],
+      [
+        809,
+        "Naruto_Costume",
+        -254.89
+      ],
+      [
+        810,
+        "Naruto_Costume",
+        -250.74
+      ],
+      [
+        811,
+        "Naruto_Costume",
+        -248.28
+      ],
+      [
+        812,
+        "Naruto_Costume",
+        -247.28
+      ],
+      [
+        813,
+        "Naruto_Costume",
+        -247.62
+      ],
+      [
+        814,
+        "Naruto_Costume",
+        -249.28
+      ],
+      [
+        815,
+        "Naruto_Costume",
+        -252.28
+      ],
+      [
+        816,
+        "Naruto_Costume",
+        -256.69
+      ],
+      [
+        817,
+        "Naruto_Costume",
+        -262.57
+      ],
+      [
+        818,
+        "Naruto_Costume",
+        -269.84
+      ],
+      [
+        819,
+        "Naruto_Costume",
+        -277.56
+      ],
+      [
+        820,
+        "Naruto_Costume",
+        -285.42
+      ],
+      [
+        821,
+        "Naruto_Costume",
+        -293.4
+      ],
+      [
+        822,
+        "Naruto_Costume",
+        -301.45
+      ],
+      [
+        823,
+        "Naruto_Costume",
+        -309.52
+      ],
+      [
+        824,
+        "Naruto_Costume",
+        -317.57
+      ],
+      [
+        825,
+        "Naruto_Costume",
+        -325.54
+      ],
+      [
+        826,
+        "Naruto_Costume",
+        -333.38
+      ],
+      [
+        827,
+        "Naruto_Costume",
+        -341.06
+      ],
+      [
+        828,
+        "Naruto_Costume",
+        -348.51
+      ],
+      [
+        829,
+        "Naruto_Costume",
+        -355.69
+      ],
+      [
+        830,
+        "Naruto_Costume",
+        -362.56
+      ],
+      [
+        831,
+        "Naruto_Costume",
+        -369.07
+      ],
+      [
+        832,
+        "Naruto_Costume",
+        -375.16
+      ],
+      [
+        833,
+        "Naruto_Costume",
+        -380.8
+      ],
+      [
+        834,
+        "Naruto_Costume",
+        -385.93
+      ],
+      [
+        835,
+        "Naruto_Costume",
+        -390.52
+      ],
+      [
+        836,
+        "Naruto_Costume",
+        -394.52
+      ],
+      [
+        837,
+        "Naruto_Costume",
+        -397.89
+      ],
+      [
+        838,
+        "Naruto_Costume",
+        -400.58
+      ],
+      [
+        839,
+        "Naruto_Costume",
+        -402.56
+      ],
+      [
+        840,
+        "Naruto_Costume",
+        -403.78
+      ]
+    ]
+  },
+  "Contact_1": {
+    "first": 241,
+    "last": 600,
+    "min_margin": [
+      110.94367980957031,
+      420,
+      "Naruto_Costume"
+    ],
+    "max_head": 118.08600616455078,
+    "min_head": 77.99845123291016,
+    "off_frames": []
+  },
+  "Contact_2": {
+    "first": 241,
+    "last": 600,
+    "min_margin": [
+      108.1831169128418,
+      426,
+      "Madara_Uniform"
+    ],
+    "max_head": 90.9843521118164,
+    "min_head": 76.20230865478516,
+    "off_frames": []
+  },
+  "Contact_3": {
+    "first": 241,
+    "last": 600,
+    "min_margin": [
+      41.72737121582031,
+      415,
+      "Raikage_Uniform"
+    ],
+    "max_head": 107.51251220703125,
+    "min_head": 89.1244888305664,
+    "off_frames": []
+  }
+}

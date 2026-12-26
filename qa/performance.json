@@ -1,0 +1,67 @@
+{
+  "platform": "Chrome headless",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "first": 2651,
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 (0x00002504) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "stats": [
+    {
+      "label": "qualifier",
+      "seconds": 6.701599999988079,
+      "frames": 892,
+      "timeline": [
+        "00:00.00",
+        "00:06.71"
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "fps": 133.1,
+      "medianMs": 6.9,
+      "p95Ms": 7,
+      "longestMs": 166.6,
+      "over50ms": 3
+    },
+    {
+      "label": "semi",
+      "seconds": 10.6045,
+      "frames": 1526,
+      "timeline": [
+        "00:00.00",
+        "00:10.61"
+      ],
+      "buffer": [
+        1920,
+        1080
+      ],
+      "fps": 143.9,
+      "medianMs": 6.9,
+      "p95Ms": 7,
+      "longestMs": 13.9,
+      "over50ms": 0
+    },
+    {
+      "label": "hero",
+      "seconds": 3.5030000000119217,
+      "frames": 504,
+      "timeline": [
+        "00:10.61",
+        "00:10.61"
+      ],
+      "buffer": [
+        1220,
+        914
+      ],
+      "fps": 143.9,
+      "medianMs": 6.9,
+      "p95Ms": 7,
+      "longestMs": 7.1,
+      "over50ms": 0
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

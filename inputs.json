@@ -1,0 +1,67 @@
+{
+  "goal": "Adapt the 30 attached Naruto designs into a 3D tree-racing tournament, editable Blender master, two silent films and offline WebGL playback",
+  "sources": {
+    "brief": "Tournament brief sections 2–4",
+    "design": "User-attached Naruto_30.zip (png/01 through png/30), Konoha track concept pair and online notes in references/roster_refs.json",
+    "tools": "Connected Blender MCP and local dependency inspection",
+    "interpretation": "Author decisions for the unseen rear, contact fitting and race staging"
+  },
+  "claims": {
+    "format": [
+      {
+        "source": "brief",
+        "basis": "requested",
+        "value": "14 s and 6 s, 60 frames per second, 1920x1080"
+      }
+    ],
+    "production": [
+      {
+        "source": "tools",
+        "basis": "observed",
+        "value": "Blender 5.3.1, HairMesh 1.2.0, Node 26.13.1"
+      }
+    ],
+    "characters": [
+      {
+        "source": "design",
+        "basis": "observed",
+        "value": "Thirty full-length single-view designs. Colours, costume layers, facial markings, gear and hair silhouette are visible."
+      }
+    ],
+    "motion": [
+      {
+        "source": "interpretation",
+        "basis": "authored",
+        "value": "One 60 Hz course clock with branch-local support constraints and per-runner pacing",
+        "note": "Frame retiming moves the whole lane including the flexible supports."
+      }
+    ],
+    "fit": [
+      {
+        "source": "interpretation",
+        "basis": "authored",
+        "value": "Metric heights, backs, rigged hair, garment interiors and race-safe gear placement",
+        "note": "Body proportions are estimated from perspective drawings. No downloaded 3D assets."
+      }
+    ]
+  },
+  "steps": {
+    "film": {
+      "format": [
+        "requested"
+      ],
+      "production": [
+        "observed"
+      ],
+      "characters": [
+        "observed"
+      ],
+      "motion": [
+        "authored"
+      ],
+      "fit": [
+        "authored"
+      ]
+    }
+  }
+}

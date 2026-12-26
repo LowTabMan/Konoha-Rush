@@ -1,0 +1,872 @@
+[
+  {
+    "id": 0,
+    "no": 1,
+    "name": "Naruto",
+    "full": "Naruto Uzumaki",
+    "ru": "Наруто Узумаки",
+    "slug": "naruto_uzumaki",
+    "build": "standard",
+    "heightM": 1.77,
+    "hair": {
+      "shape": "sun",
+      "spikes": 15,
+      "tail": 0.28
+    },
+    "palette": {
+      "cloth": "FA813D",
+      "under": "342F37",
+      "accent": "E9582B",
+      "base": "FBDF3E",
+      "tip": "FFE777",
+      "skin": "FECEAB",
+      "iris": "3398DD"
+    },
+    "outfit": "track",
+    "band": "leaf",
+    "pace": 91,
+    "burst": 99,
+    "control": 84
+  },
+  {
+    "id": 1,
+    "no": 6,
+    "name": "Madara",
+    "full": "Madara Uchiha",
+    "ru": "Мадара Учиха",
+    "slug": "madara_uchiha",
+    "build": "standard",
+    "heightM": 1.88,
+    "hair": {
+      "shape": "storm",
+      "spikes": 16,
+      "tail": 1.02
+    },
+    "palette": {
+      "cloth": "8A373C",
+      "under": "292C3C",
+      "accent": "E6B092",
+      "base": "13151D",
+      "tip": "313649",
+      "skin": "F6C5A7",
+      "iris": "B53236"
+    },
+    "outfit": "lamellar",
+    "band": "none",
+    "pace": 94,
+    "burst": 96,
+    "control": 92
+  },
+  {
+    "id": 2,
+    "no": 26,
+    "name": "Raikage",
+    "full": "Fourth Raikage (A)",
+    "ru": "Четвёртый Райкаге · Эй",
+    "slug": "fourth_raikage_a",
+    "build": "heavy",
+    "heightM": 2.03,
+    "hair": {
+      "shape": "lion",
+      "spikes": 11,
+      "tail": 0.44
+    },
+    "palette": {
+      "cloth": "EFE6E6",
+      "under": "E6DBD0",
+      "accent": "C9A063",
+      "base": "C49E61",
+      "tip": "FCDEA0",
+      "skin": "895C49",
+      "iris": "563A2D"
+    },
+    "outfit": "lightning",
+    "band": "none",
+    "pace": 97,
+    "burst": 99,
+    "control": 83
+  },
+  {
+    "id": 3,
+    "no": 2,
+    "name": "Sasuke",
+    "full": "Sasuke Uchiha",
+    "ru": "Саске Учиха",
+    "slug": "sasuke_uchiha",
+    "build": "agile",
+    "heightM": 1.79,
+    "hair": {
+      "shape": "duck",
+      "spikes": 13,
+      "tail": 0.41
+    },
+    "palette": {
+      "cloth": "EEE2DE",
+      "under": "2A273C",
+      "accent": "85638E",
+      "base": "181621",
+      "tip": "353349",
+      "skin": "F8D9C6",
+      "iris": "2C2734"
+    },
+    "outfit": "rope",
+    "band": "none",
+    "pace": 96,
+    "burst": 93,
+    "control": 92
+  },
+  {
+    "id": 4,
+    "no": 3,
+    "name": "Sakura",
+    "full": "Sakura Haruno",
+    "ru": "Сакура Харуно",
+    "slug": "sakura_haruno",
+    "build": "agile",
+    "heightM": 1.66,
+    "hair": {
+      "shape": "petal",
+      "spikes": 12,
+      "tail": 0.3
+    },
+    "palette": {
+      "cloth": "982F3D",
+      "under": "352D36",
+      "accent": "DEA8A8",
+      "base": "E5918F",
+      "tip": "FDC2BF",
+      "skin": "FBD2BB",
+      "iris": "5C9B72"
+    },
+    "outfit": "medic",
+    "band": "ribbon",
+    "pace": 88,
+    "burst": 95,
+    "control": 93
+  },
+  {
+    "id": 5,
+    "no": 4,
+    "name": "Kakashi",
+    "full": "Kakashi Hatake",
+    "ru": "Какаси Хатаке",
+    "slug": "kakashi_hatake",
+    "build": "standard",
+    "heightM": 1.82,
+    "hair": {
+      "shape": "silver",
+      "spikes": 13,
+      "tail": 0.41
+    },
+    "palette": {
+      "cloth": "6F735C",
+      "under": "252536",
+      "accent": "BC5358",
+      "base": "ADAAB3",
+      "tip": "E3E0E3",
+      "skin": "F6C9A9",
+      "iris": "33313E"
+    },
+    "outfit": "vest",
+    "band": "tilted",
+    "pace": 94,
+    "burst": 89,
+    "control": 99
+  },
+  {
+    "id": 6,
+    "no": 5,
+    "name": "Itachi",
+    "full": "Itachi Uchiha",
+    "ru": "Итачи Учиха",
+    "slug": "itachi_uchiha",
+    "build": "agile",
+    "heightM": 1.79,
+    "hair": {
+      "shape": "raven",
+      "spikes": 10,
+      "tail": 0.65
+    },
+    "palette": {
+      "cloth": "22202B",
+      "under": "2B2736",
+      "accent": "A53D3F",
+      "base": "1B1A25",
+      "tip": "353042",
+      "skin": "F3C6AD",
+      "iris": "BE292E"
+    },
+    "outfit": "cloud",
+    "band": "slash",
+    "pace": 92,
+    "burst": 90,
+    "control": 98
+  },
+  {
+    "id": 7,
+    "no": 7,
+    "name": "Obito",
+    "full": "Obito Uchiha",
+    "ru": "Обито Учиха",
+    "slug": "obito_uchiha",
+    "build": "standard",
+    "heightM": 1.81,
+    "hair": {
+      "shape": "bristle",
+      "spikes": 12,
+      "tail": 0.24
+    },
+    "palette": {
+      "cloth": "232029",
+      "under": "312F3A",
+      "accent": "BC3334",
+      "base": "211D22",
+      "tip": "332C31",
+      "skin": "E3B092",
+      "iris": "AF1C24"
+    },
+    "outfit": "cloud",
+    "band": "vortex",
+    "pace": 89,
+    "burst": 96,
+    "control": 96
+  },
+  {
+    "id": 8,
+    "no": 8,
+    "name": "Minato",
+    "full": "Minato Namikaze",
+    "ru": "Минато Намикадзе",
+    "slug": "minato_namikaze",
+    "build": "standard",
+    "heightM": 1.81,
+    "hair": {
+      "shape": "flash",
+      "spikes": 14,
+      "tail": 0.34
+    },
+    "palette": {
+      "cloth": "676D5D",
+      "under": "262E42",
+      "accent": "B4423F",
+      "base": "FFC12D",
+      "tip": "FEF29B",
+      "skin": "FBCAA5",
+      "iris": "247AC4"
+    },
+    "outfit": "hokage",
+    "band": "leaf",
+    "pace": 99,
+    "burst": 98,
+    "control": 88
+  },
+  {
+    "id": 9,
+    "no": 9,
+    "name": "Jiraiya",
+    "full": "Jiraiya",
+    "ru": "Дзирайя",
+    "slug": "jiraiya",
+    "build": "heavy",
+    "heightM": 1.98,
+    "hair": {
+      "shape": "mane",
+      "spikes": 15,
+      "tail": 1.15
+    },
+    "palette": {
+      "cloth": "6E6B56",
+      "under": "64634E",
+      "accent": "8B3233",
+      "base": "E5DCDB",
+      "tip": "FEF9F2",
+      "skin": "EFB793",
+      "iris": "393231"
+    },
+    "outfit": "sage",
+    "band": "oil",
+    "pace": 85,
+    "burst": 94,
+    "control": 87
+  },
+  {
+    "id": 10,
+    "no": 10,
+    "name": "Tsunade",
+    "full": "Tsunade",
+    "ru": "Цунаде",
+    "slug": "tsunade",
+    "build": "standard",
+    "heightM": 1.71,
+    "hair": {
+      "shape": "twins",
+      "spikes": 10,
+      "tail": 0.64
+    },
+    "palette": {
+      "cloth": "A89E9A",
+      "under": "313243",
+      "accent": "40523E",
+      "base": "C39762",
+      "tip": "F5D29D",
+      "skin": "F8D6A9",
+      "iris": "855127"
+    },
+    "outfit": "healer",
+    "band": "gem",
+    "pace": 86,
+    "burst": 96,
+    "control": 94
+  },
+  {
+    "id": 11,
+    "no": 11,
+    "name": "Orochimaru",
+    "full": "Orochimaru",
+    "ru": "Орочимару",
+    "slug": "orochimaru",
+    "build": "agile",
+    "heightM": 1.83,
+    "hair": {
+      "shape": "snake",
+      "spikes": 11,
+      "tail": 0.91
+    },
+    "palette": {
+      "cloth": "D2BFA4",
+      "under": "37323F",
+      "accent": "786288",
+      "base": "211D24",
+      "tip": "433E4B",
+      "skin": "F2E6E1",
+      "iris": "D6AB3C"
+    },
+    "outfit": "snake",
+    "band": "none",
+    "pace": 92,
+    "burst": 87,
+    "control": 95
+  },
+  {
+    "id": 12,
+    "no": 12,
+    "name": "Gaara",
+    "full": "Gaara",
+    "ru": "Гаара",
+    "slug": "gaara",
+    "build": "agile",
+    "heightM": 1.7,
+    "hair": {
+      "shape": "sand",
+      "spikes": 14,
+      "tail": 0.28
+    },
+    "palette": {
+      "cloth": "652B31",
+      "under": "522124",
+      "accent": "B98C68",
+      "base": "883538",
+      "tip": "C34140",
+      "skin": "F7CFBC",
+      "iris": "6DCEC0"
+    },
+    "outfit": "sand",
+    "band": "love",
+    "pace": 83,
+    "burst": 91,
+    "control": 99
+  },
+  {
+    "id": 13,
+    "no": 13,
+    "name": "Lee",
+    "full": "Rock Lee",
+    "ru": "Рок Ли",
+    "slug": "rock_lee",
+    "build": "agile",
+    "heightM": 1.75,
+    "hair": {
+      "shape": "bowl",
+      "spikes": 15,
+      "tail": 0.22
+    },
+    "palette": {
+      "cloth": "2C5D4D",
+      "under": "295043",
+      "accent": "F5943C",
+      "base": "131314",
+      "tip": "222121",
+      "skin": "F8C5A5",
+      "iris": "161618"
+    },
+    "outfit": "lotus",
+    "band": "waist",
+    "pace": 99,
+    "burst": 97,
+    "control": 91
+  },
+  {
+    "id": 14,
+    "no": 14,
+    "name": "Neji",
+    "full": "Neji Hyuga",
+    "ru": "Нэдзи Хьюга",
+    "slug": "neji_hyuga",
+    "build": "agile",
+    "heightM": 1.77,
+    "hair": {
+      "shape": "silk",
+      "spikes": 10,
+      "tail": 0.92
+    },
+    "palette": {
+      "cloth": "E8DACB",
+      "under": "D7C8BC",
+      "accent": "37323A",
+      "base": "342822",
+      "tip": "534139",
+      "skin": "F9D6BE",
+      "iris": "D5CBCA"
+    },
+    "outfit": "linen",
+    "band": "leaf",
+    "pace": 93,
+    "burst": 89,
+    "control": 98
+  },
+  {
+    "id": 15,
+    "no": 15,
+    "name": "Hinata",
+    "full": "Hinata Hyuga",
+    "ru": "Хината Хьюга",
+    "slug": "hinata_hyuga",
+    "build": "agile",
+    "heightM": 1.66,
+    "hair": {
+      "shape": "indigo",
+      "spikes": 12,
+      "tail": 0.78
+    },
+    "palette": {
+      "cloth": "AF95B6",
+      "under": "34354E",
+      "accent": "E5D5C7",
+      "base": "27273A",
+      "tip": "49486A",
+      "skin": "FCE0D0",
+      "iris": "E4D0E1"
+    },
+    "outfit": "hood",
+    "band": "neck",
+    "pace": 89,
+    "burst": 91,
+    "control": 97
+  },
+  {
+    "id": 16,
+    "no": 16,
+    "name": "Shikamaru",
+    "full": "Shikamaru Nara",
+    "ru": "Сикамару Нара",
+    "slug": "shikamaru_nara",
+    "build": "standard",
+    "heightM": 1.79,
+    "hair": {
+      "shape": "pine",
+      "spikes": 9,
+      "tail": 0.46
+    },
+    "palette": {
+      "cloth": "686F5A",
+      "under": "2B282E",
+      "accent": "BEB7BA",
+      "base": "231E21",
+      "tip": "403939",
+      "skin": "F0C6A4",
+      "iris": "36302D"
+    },
+    "outfit": "vest",
+    "band": "arm",
+    "pace": 87,
+    "burst": 89,
+    "control": 99
+  },
+  {
+    "id": 17,
+    "no": 17,
+    "name": "Guy",
+    "full": "Might Guy",
+    "ru": "Майто Гай",
+    "slug": "might_guy",
+    "build": "heavy",
+    "heightM": 1.86,
+    "hair": {
+      "shape": "bowl",
+      "spikes": 16,
+      "tail": 0.24
+    },
+    "palette": {
+      "cloth": "6B7856",
+      "under": "284D3E",
+      "accent": "EC933F",
+      "base": "101011",
+      "tip": "2E3628",
+      "skin": "F6C192",
+      "iris": "21201F"
+    },
+    "outfit": "vest",
+    "band": "waist",
+    "pace": 98,
+    "burst": 99,
+    "control": 85
+  },
+  {
+    "id": 18,
+    "no": 18,
+    "name": "Pain",
+    "full": "Pain (Deva Path)",
+    "ru": "Пейн · Тэндо",
+    "slug": "pain_deva_path",
+    "build": "standard",
+    "heightM": 1.84,
+    "hair": {
+      "shape": "sun",
+      "spikes": 15,
+      "tail": 0.27
+    },
+    "palette": {
+      "cloth": "252229",
+      "under": "302C37",
+      "accent": "AD393F",
+      "base": "ED7123",
+      "tip": "F88130",
+      "skin": "EAB9A1",
+      "iris": "A586B9"
+    },
+    "outfit": "cloud",
+    "band": "rain",
+    "pace": 91,
+    "burst": 96,
+    "control": 94
+  },
+  {
+    "id": 19,
+    "no": 19,
+    "name": "Konan",
+    "full": "Konan",
+    "ru": "Конан",
+    "slug": "konan",
+    "build": "agile",
+    "heightM": 1.72,
+    "hair": {
+      "shape": "flower",
+      "spikes": 10,
+      "tail": 0.39
+    },
+    "palette": {
+      "cloth": "292533",
+      "under": "272331",
+      "accent": "AD3140",
+      "base": "565B90",
+      "tip": "8E8BC2",
+      "skin": "F7D3BF",
+      "iris": "BF943E"
+    },
+    "outfit": "cloud",
+    "band": "flower",
+    "pace": 92,
+    "burst": 90,
+    "control": 97
+  },
+  {
+    "id": 20,
+    "no": 20,
+    "name": "Deidara",
+    "full": "Deidara",
+    "ru": "Дейдара",
+    "slug": "deidara",
+    "build": "agile",
+    "heightM": 1.73,
+    "hair": {
+      "shape": "tail",
+      "spikes": 11,
+      "tail": 0.77
+    },
+    "palette": {
+      "cloth": "27232D",
+      "under": "2E2936",
+      "accent": "B1353B",
+      "base": "ECB51A",
+      "tip": "FDD855",
+      "skin": "F6C2A1",
+      "iris": "328ED4"
+    },
+    "outfit": "cloud",
+    "band": "stone",
+    "pace": 94,
+    "burst": 96,
+    "control": 85
+  },
+  {
+    "id": 21,
+    "no": 21,
+    "name": "Sasori",
+    "full": "Sasori",
+    "ru": "Сасори",
+    "slug": "sasori",
+    "build": "agile",
+    "heightM": 1.69,
+    "hair": {
+      "shape": "petals",
+      "spikes": 15,
+      "tail": 0.27
+    },
+    "palette": {
+      "cloth": "242129",
+      "under": "322E38",
+      "accent": "A43742",
+      "base": "9F333E",
+      "tip": "DE5361",
+      "skin": "F1CCB4",
+      "iris": "83363A"
+    },
+    "outfit": "cloud",
+    "band": "none",
+    "pace": 90,
+    "burst": 91,
+    "control": 96
+  },
+  {
+    "id": 22,
+    "no": 22,
+    "name": "Kisame",
+    "full": "Kisame Hoshigaki",
+    "ru": "Кисамэ Хосигаки",
+    "slug": "kisame_hoshigaki",
+    "build": "heavy",
+    "heightM": 1.99,
+    "hair": {
+      "shape": "shark",
+      "spikes": 11,
+      "tail": 0.28
+    },
+    "palette": {
+      "cloth": "22212A",
+      "under": "312F3A",
+      "accent": "A23D41",
+      "base": "282B39",
+      "tip": "3E4661",
+      "skin": "A5ACBB",
+      "iris": "585761"
+    },
+    "outfit": "cloud",
+    "band": "mist",
+    "pace": 84,
+    "burst": 98,
+    "control": 89
+  },
+  {
+    "id": 23,
+    "no": 23,
+    "name": "Hidan",
+    "full": "Hidan",
+    "ru": "Хидан",
+    "slug": "hidan",
+    "build": "standard",
+    "heightM": 1.81,
+    "hair": {
+      "shape": "slick",
+      "spikes": 11,
+      "tail": 0.32
+    },
+    "palette": {
+      "cloth": "252329",
+      "under": "27232B",
+      "accent": "AD323D",
+      "base": "B4AEAB",
+      "tip": "E1DBDA",
+      "skin": "F0C0A7",
+      "iris": "903A42"
+    },
+    "outfit": "open",
+    "band": "neck",
+    "pace": 91,
+    "burst": 95,
+    "control": 88
+  },
+  {
+    "id": 24,
+    "no": 24,
+    "name": "Kakuzu",
+    "full": "Kakuzu",
+    "ru": "Какудзу",
+    "slug": "kakuzu",
+    "build": "heavy",
+    "heightM": 1.93,
+    "hair": {
+      "shape": "cowl",
+      "spikes": 8,
+      "tail": 0.19
+    },
+    "palette": {
+      "cloth": "22202A",
+      "under": "322F3B",
+      "accent": "93353E",
+      "base": "2E2C37",
+      "tip": "46404B",
+      "skin": "895F49",
+      "iris": "65A963"
+    },
+    "outfit": "cloud",
+    "band": "hood",
+    "pace": 85,
+    "burst": 92,
+    "control": 94
+  },
+  {
+    "id": 25,
+    "no": 25,
+    "name": "Bee",
+    "full": "Killer B",
+    "ru": "Киллер Би",
+    "slug": "killer_b",
+    "build": "heavy",
+    "heightM": 1.95,
+    "hair": {
+      "shape": "cloud",
+      "spikes": 10,
+      "tail": 0.23
+    },
+    "palette": {
+      "cloth": "F0E6E0",
+      "under": "362F3D",
+      "accent": "862B3C",
+      "base": "F9EDE2",
+      "tip": "FCEFE2",
+      "skin": "A3684D",
+      "iris": "2B232A"
+    },
+    "outfit": "rap",
+    "band": "cloud",
+    "pace": 95,
+    "burst": 94,
+    "control": 91
+  },
+  {
+    "id": 26,
+    "no": 27,
+    "name": "Shisui",
+    "full": "Shisui Uchiha",
+    "ru": "Сисуи Учиха",
+    "slug": "shisui_uchiha",
+    "build": "standard",
+    "heightM": 1.78,
+    "hair": {
+      "shape": "curl",
+      "spikes": 14,
+      "tail": 0.3
+    },
+    "palette": {
+      "cloth": "6D6D58",
+      "under": "282732",
+      "accent": "C53D40",
+      "base": "1B1921",
+      "tip": "363342",
+      "skin": "F5C5A5",
+      "iris": "BC2633"
+    },
+    "outfit": "vest",
+    "band": "leaf",
+    "pace": 98,
+    "burst": 95,
+    "control": 94
+  },
+  {
+    "id": 27,
+    "no": 28,
+    "name": "Hashirama",
+    "full": "Hashirama Senju",
+    "ru": "Хасирама Сэндзю",
+    "slug": "hashirama_senju",
+    "build": "standard",
+    "heightM": 1.87,
+    "hair": {
+      "shape": "river",
+      "spikes": 11,
+      "tail": 1.03
+    },
+    "palette": {
+      "cloth": "873135",
+      "under": "292836",
+      "accent": "571F21",
+      "base": "15131D",
+      "tip": "37323C",
+      "skin": "F5B687",
+      "iris": "562929"
+    },
+    "outfit": "lamellar",
+    "band": "leaf",
+    "pace": 93,
+    "burst": 92,
+    "control": 97
+  },
+  {
+    "id": 28,
+    "no": 29,
+    "name": "Tobirama",
+    "full": "Tobirama Senju",
+    "ru": "Тобирама Сэндзю",
+    "slug": "tobirama_senju",
+    "build": "standard",
+    "heightM": 1.85,
+    "hair": {
+      "shape": "frost",
+      "spikes": 14,
+      "tail": 0.31
+    },
+    "palette": {
+      "cloth": "334978",
+      "under": "23222A",
+      "accent": "DED7D4",
+      "base": "D5D0D4",
+      "tip": "FCF8F9",
+      "skin": "EBC1A5",
+      "iris": "AF3D33"
+    },
+    "outfit": "lamellar",
+    "band": "steel",
+    "pace": 97,
+    "burst": 91,
+    "control": 97
+  },
+  {
+    "id": 29,
+    "no": 30,
+    "name": "Zabuza",
+    "full": "Zabuza Momochi",
+    "ru": "Дзабудза Момоти",
+    "slug": "zabuza_momochi",
+    "build": "heavy",
+    "heightM": 1.89,
+    "hair": {
+      "shape": "bristle",
+      "spikes": 13,
+      "tail": 0.29
+    },
+    "palette": {
+      "cloth": "25232B",
+      "under": "968D94",
+      "accent": "DED0C7",
+      "base": "151319",
+      "tip": "3A3640",
+      "skin": "DBAF9A",
+      "iris": "3F3738"
+    },
+    "outfit": "mist",
+    "band": "bandage",
+    "pace": 90,
+    "burst": 95,
+    "control": 90
+  }
+]

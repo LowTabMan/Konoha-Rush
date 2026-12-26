@@ -1,0 +1,71 @@
+{
+  "file": "contact_side_check.mp4",
+  "errors": [],
+  "review": [],
+  "audio": null,
+  "expected": {
+    "fps": "60",
+    "size": [
+      1920,
+      1080
+    ],
+    "frames": 360,
+    "duration_s": 6.0,
+    "audio": "absent",
+    "sample_rate": null,
+    "channels": null
+  },
+  "video": {
+    "index": 0,
+    "codec": "h264",
+    "time_base": "1/15360",
+    "decoded_frames": 360,
+    "packets": 360,
+    "discard_flagged": 0,
+    "corrupt_flagged": 0,
+    "packets_missing_flags": 0,
+    "packets_missing_dts": 0,
+    "reversals_in_packet_pts": 170,
+    "size": [
+      1920,
+      1080
+    ],
+    "checked_fps": "60",
+    "avg_frame_rate": "60/1",
+    "nominal_rate": "60/1",
+    "pixel_format": "yuv420p",
+    "sample_aspect_ratio": "1:1",
+    "field_order": "progressive",
+    "color_space": "bt709",
+    "transfer": null,
+    "primaries": null,
+    "frames_missing_pts": 0,
+    "frame_cadence": {
+      "bad_intervals": 0,
+      "first_bad_indices": [],
+      "max_abs_drift_ticks": 0.0,
+      "tolerance_ticks": 0
+    },
+    "sorted_packet_pts_match_frames": true,
+    "last_frame_duration_ticks": 256,
+    "start_s": 0.0,
+    "end_s": 6.0,
+    "duration_s": 6.0
+  },
+  "images": {
+    "preview_frames": 360,
+    "preview_size": [
+      64,
+      36
+    ],
+    "min_still": 3,
+    "still_mae": 0.15,
+    "cut_mae": 28.0,
+    "unmarked_near_still": [],
+    "possible_unmarked_cuts": [],
+    "allowed_holds": [],
+    "near_repeat_pairs_in_holds": 0,
+    "boundaries": []
+  },
+  "status": "pass"
+}

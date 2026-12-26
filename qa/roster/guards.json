@@ -1,0 +1,310 @@
+{
+  "frames": [
+    1
+  ],
+  "portraits": true,
+  "actors": {
+    "Naruto": {
+      "locks": 37,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Madara": {
+      "locks": 97,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Raikage": {
+      "locks": 17,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Sasuke": {
+      "locks": 39,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Sakura": {
+      "locks": 36,
+      "checked": [
+        "plateFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Kakashi": {
+      "locks": 35,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Itachi": {
+      "locks": 33,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Obito": {
+      "locks": 29,
+      "checked": [
+        "plateFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Minato": {
+      "locks": 40,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Jiraiya": {
+      "locks": 99,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Tsunade": {
+      "locks": 38,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Orochimaru": {
+      "locks": 47,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Gaara": {
+      "locks": 36,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Lee": {
+      "locks": 15,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Neji": {
+      "locks": 43,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Hinata": {
+      "locks": 58,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Shikamaru": {
+      "locks": 23,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Guy": {
+      "locks": 16,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Pain": {
+      "locks": 37,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Konan": {
+      "locks": 28,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Deidara": {
+      "locks": 39,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Sasori": {
+      "locks": 37,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Kisame": {
+      "locks": 28,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Hidan": {
+      "locks": 17,
+      "checked": [
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Kakuzu": {
+      "locks": 8,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Bee": {
+      "locks": 16,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Shisui": {
+      "locks": 36,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Hashirama": {
+      "locks": 48,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Tobirama": {
+      "locks": 31,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    },
+    "Zabuza": {
+      "locks": 30,
+      "checked": [
+        "plateFaces",
+        "wrapFaces",
+        "Costume",
+        "Uniform",
+        "Gear"
+      ],
+      "hits": {}
+    }
+  }
+}

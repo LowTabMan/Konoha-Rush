@@ -1,0 +1,23 @@
+{
+  "action": "Three shinobi traverse a sprung cedar, push sideways off a standing trunk, land low, vault a crest on one palm, then accelerate.",
+  "reference": "Naruto_30.zip 01, 06, 26. Check Naruto’s bangs, blond spikes, blue irises, cheek lines, black and orange zipper jacket and tied protector. Check Madara’s swept hair and laced red armour. Check A’s build, white mantle, moustache, lion belt and brass gauntlets.",
+  "shared_build": "Pilot frames 1–360 = feature frames 241–600 at 60 Hz. Same Blender timeline and Eevee materials with the tracking and witness cameras. World: metres, +X run, +Z up. Three parallel synchronized side views in a 3-panel 1080p cut-free check.",
+  "next_shot_risk": "Opening flying gap and finish flourish on all lane widths, plus bindings for the other 27 runners.",
+  "size": "1920x1080",
+  "fps": "60",
+  "frames": 360,
+  "audio": "absent",
+  "duration_reason": "Six second action specified by the director",
+  "targets": {
+    "performance": "Read coil, extension, suspended tuck, single hand weight transfer and recovery on three different builds, with a lead change. Reject stiff limbs and teleporting feet.",
+    "model_and_acting": "Check eye lines, crest bands, neck, costume layers and hair silhouette front, side, back and in motion. Revise visible bald seams or pins into shoulders.",
+    "interaction": "Evaluate real sole and palm witnesses in moving surface coordinates, under 0.001 m peak drift and penetration on support (below 0.5 pixel at 400 px/m). Include trunk kick.",
+    "deformation": "Track mid-limb and loaded joint ring radii, aim for less than 10 percent loss even on the deepest bend. Reject pinched, detached or flipped contours.",
+    "world_and_lighting": "Layer cedar bark, canopy, sun shafts, moss lips and leaf bursts. Revise if the contact surface is invisible or the face vanishes in shade.",
+    "camera_and_timing": "Six seconds at 60 Hz. Hero heads about 80–250 pixels, second camera follows the full span without a cut, no overlays or sound. Inspect any flagged discontinuities."
+  },
+  "input_plan": {
+    "file": "../inputs.json",
+    "step": "film"
+  }
+}

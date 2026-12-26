@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="theme-color" content="#111a1b"/>
+  <meta name="description" content="Гонка шиноби по кронам Конохи. 30 участников, 9 забегов, один чемпион."/>
+  <link rel="icon" href="/leaf.svg"/>
+  <title>Konoha Rush — Турнир шиноби</title>
+  <script type="module" crossorigin src="/assets/index-Crz8zxh1.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/engine-BUyn00VO.js">
+  <link rel="modulepreload" crossorigin href="/assets/gltf-CXorFHF0.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CC3vf2z9.css">
+</head>
+<body>
+  <div id="app">
+    <div id="backdrop"></div><canvas id="field" aria-label="Трёхмерная сцена турнира"></canvas>
+    <div id="shade"></div>
+    <header>
+      <button class="brand" data-nav="live" aria-label="К забегу">
+        <img src="/leaf.svg" alt=""><b>KONOHA<span>RUSH</span></b>
+      </button>
+      <nav aria-label="Разделы турнира">
+        <button data-nav="live" class="selected"><i data-icon="flag"></i>Забег</button>
+        <button data-nav="bracket"><i data-icon="tree"></i>Сетка</button>
+        <button data-nav="roster"><i data-icon="users"></i>Герои</button>
+        <button data-nav="films"><i data-icon="film"></i>Видео</button>
+      </nav>
+      <div class="tools">
+        <button class="icon" data-act="help" aria-label="Управление" title="Управление"><i data-icon="help"></i></button>
+        <button class="icon" data-act="fullscreen" aria-label="Полный экран" title="Полный экран"><i data-icon="expand"></i></button>
+      </div>
+    </header>
+    <main id="viewer">
+      <section id="race">
+        <div class="race-head">
+          <button class="kicker" data-act="course" title="Открыть концепты и панораму трассы" aria-label="Лес Конохи. Концепты и панорама трассы"><i></i><span id="heat-type"></span><span data-icon="mountain"></span></button>
+          <div class="heat-name"><h1 id="heat"></h1><button data-nav="bracket" class="icon" title="Выбрать забег" aria-label="Выбрать забег"><i data-icon="down"></i></button></div>
+          <span class="race-note" id="detail"></span>
+        </div>
+        <div id="leaders"></div>
+        <div id="camera">
+          <button id="switch" class="glass" aria-expanded="false" aria-controls="cameras" data-act="camera"><i data-icon="camera"></i><span></span><i data-icon="down"></i></button>
+          <div id="cameras" class="glass" hidden></div>
+          <div id="hint" hidden><button class="glass" data-act="overview"><i data-icon="orbit"></i><span>Вся трасса</span></button><small>Потяните для вращения</small></div>
+        </div>
+        <div id="status"></div>
+        <div id="playback" class="glass">
+          <button id="play" class="orange circle" data-act="play" aria-label="Старт"></button>
+          <button class="icon" data-act="restart" title="С начала · R" aria-label="С начала"><i data-icon="replay"></i></button>
+          <div id="clock"><b id="elapsed">00:00.00</b><span> / 00:14.00</span></div>
+          <div class="timeline">
+            <div class="markers" id="markers"></div>
+            <input id="scrub" aria-label="Позиция в забеге" type="range" min="0" max="14" step="0.001" value="0">
+          </div>
+          <div id="speed" role="group" aria-label="Скорость"></div>
+          <button id="next" data-act="next" title="Следующий забег"><span>Далее</span><i data-icon="next"></i></button>
+        </div>
+      </section>
+      <section id="podium" hidden></section>
+      <section id="bracket" class="overlay" hidden></section>
+      <section id="roster" hidden>
+        <aside id="directory">
+          <div class="catalogue-title"><h2>Герои</h2><span class="count">30</span></div>
+          <label class="search"><i data-icon="search"></i><input id="filter" type="search" placeholder="Имя шиноби" autocomplete="off" aria-label="Поиск по имени"></label>
+          <div id="people"></div>
+        </aside>
+        <div id="compare-header"><span>3D-модель</span><strong></strong><span>Исходный рисунок</span></div>
+        <div id="studio-tools">
+          <div class="model-pad">
+            <button data-act="home" title="Во весь рост" aria-label="Во весь рост"><i data-icon="focus"></i></button>
+            <button data-act="face" title="Крупный план" aria-label="Крупный план"><i data-icon="zoom"></i></button>
+            <button data-act="turn" title="Вращать" aria-label="Вращать"><i data-icon="orbit"></i></button>
+            <button data-act="compare" title="Сравнить с рисунком · B" aria-label="Сравнить с рисунком" aria-pressed="false"><i data-icon="compare"></i><span>Сравнить</span></button>
+          </div>
+          <div id="poses"><button class="selected" data-pose="-1">Стойка</button><button data-pose="0">Спринт</button><button data-pose="1">Прыжок</button><button data-pose="2">Победа</button></div>
+        </div>
+        <aside id="profile"></aside>
+      </section>
+      <section id="films" class="overlay" hidden></section>
+    </main>
+    <div id="loading" role="status"><div class="spinner"><img src="/leaf.svg" alt=""></div><b>Коноха</b><span>Запускаем 3D-сцену</span><div class="loadline"><i></i></div></div>
+    <dialog id="modal"></dialog>
+    <div id="error" hidden role="alert"></div>
+  </div>
+</body>
+</html>

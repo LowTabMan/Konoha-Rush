@@ -1,0 +1,162 @@
+{
+  "file": "tournament_final_showcase.mp4",
+  "errors": [],
+  "review": [],
+  "audio": null,
+  "expected": {
+    "fps": "60",
+    "size": [
+      1920,
+      1080
+    ],
+    "frames": 840,
+    "duration_s": 14.0,
+    "audio": "absent",
+    "sample_rate": null,
+    "channels": null
+  },
+  "video": {
+    "index": 0,
+    "codec": "h264",
+    "time_base": "1/15360",
+    "decoded_frames": 840,
+    "packets": 840,
+    "discard_flagged": 0,
+    "corrupt_flagged": 0,
+    "packets_missing_flags": 0,
+    "packets_missing_dts": 0,
+    "reversals_in_packet_pts": 381,
+    "size": [
+      1920,
+      1080
+    ],
+    "checked_fps": "60",
+    "avg_frame_rate": "60/1",
+    "nominal_rate": "60/1",
+    "pixel_format": "yuv420p",
+    "sample_aspect_ratio": "1:1",
+    "field_order": "progressive",
+    "color_space": "bt709",
+    "transfer": "iec61966-2-1",
+    "primaries": "bt709",
+    "frames_missing_pts": 0,
+    "frame_cadence": {
+      "bad_intervals": 0,
+      "first_bad_indices": [],
+      "max_abs_drift_ticks": 0.0,
+      "tolerance_ticks": 0
+    },
+    "sorted_packet_pts_match_frames": true,
+    "last_frame_duration_ticks": 256,
+    "start_s": 0.0,
+    "end_s": 14.0,
+    "duration_s": 14.0
+  },
+  "images": {
+    "preview_frames": 840,
+    "preview_size": [
+      64,
+      36
+    ],
+    "min_still": 3,
+    "still_mae": 0.15,
+    "cut_mae": 28.0,
+    "unmarked_near_still": [],
+    "possible_unmarked_cuts": [],
+    "allowed_holds": [],
+    "near_repeat_pairs_in_holds": 0,
+    "boundaries": [
+      {
+        "frame": 108,
+        "join": false,
+        "cut": true,
+        "mae": 44.158,
+        "nearby_median": 5.314,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 189,
+        "join": false,
+        "cut": true,
+        "mae": 40.694,
+        "nearby_median": 6.441,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 280,
+        "join": false,
+        "cut": true,
+        "mae": 41.07,
+        "nearby_median": 10.902,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 345,
+        "join": false,
+        "cut": true,
+        "mae": 33.384,
+        "nearby_median": 6.61,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 420,
+        "join": false,
+        "cut": true,
+        "mae": 34.219,
+        "nearby_median": 9.157,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 495,
+        "join": false,
+        "cut": true,
+        "mae": 25.929,
+        "nearby_median": 7.067,
+        "spike": false,
+        "finding": null
+      },
+      {
+        "frame": 574,
+        "join": false,
+        "cut": true,
+        "mae": 34.372,
+        "nearby_median": 6.026,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 699,
+        "join": false,
+        "cut": true,
+        "mae": 30.754,
+        "nearby_median": 2.612,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 761,
+        "join": false,
+        "cut": true,
+        "mae": 42.378,
+        "nearby_median": 4.711,
+        "spike": true,
+        "finding": null
+      },
+      {
+        "frame": 803,
+        "join": false,
+        "cut": true,
+        "mae": 37.993,
+        "nearby_median": 5.492,
+        "spike": true,
+        "finding": null
+      }
+    ]
+  },
+  "status": "pass"
+}

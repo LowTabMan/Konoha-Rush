@@ -1,0 +1,4202 @@
+{
+  "source": "Blender depsgraph material witnesses D:\\ваншот Наруто\\naruto_tournament_final.blend",
+  "com_source": null,
+  "rotation_space": null,
+  "fps": 60.0,
+  "gravity": null,
+  "samples": 840,
+  "breaks": [],
+  "contacts": [
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 3,
+      "samples": 3,
+      "point": "Sasuke_left_-14",
+      "support": "Sasuke_left_-14",
+      "start_xy_m": [
+        0.15113449096679688,
+        0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.19237366570209563,
+        "peak_frame": 3,
+        "rms": 0.1923726667132055
+      },
+      "net_drift_m": 1.9073486328125e-06,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 3,
+        "rms": 1.1012082465927615e-06
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 2,
+        "rms": 8.026365390111668e-07
+      }
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 4,
+      "samples": 4,
+      "point": "Naruto_left_-14",
+      "support": "Naruto_left_-14",
+      "start_xy_m": [
+        0.1494464874267578,
+        0.1176886036992073
+      ],
+      "tangent_radius_m": {
+        "max": 0.19022323553009307,
+        "peak_frame": 3,
+        "rms": 0.19022244710962755
+      },
+      "net_drift_m": 1.9077123960053554e-06,
+      "slip_m": 5.726713284893534e-06,
+      "excursion_m": {
+        "max": 1.9077123960053554e-06,
+        "peak_frame": 4,
+        "rms": 1.3495323653661376e-06
+      },
+      "normal_min_m": -6.109476089477539e-07,
+      "normal_max_m": 3.8743019104003906e-07,
+      "normal_abs_m": {
+        "max": 6.109476089477539e-07,
+        "peak_frame": 1,
+        "rms": 4.6205615203719297e-07
+      }
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 4,
+      "samples": 4,
+      "point": "Madara_left_-14",
+      "support": "Madara_left_-14",
+      "start_xy_m": [
+        0.15873336791992188,
+        0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.20204439549062445,
+        "peak_frame": 1,
+        "rms": 0.20204439549062445
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 1,
+        "rms": 0.0
+      },
+      "normal_min_m": -1.3113021850585938e-06,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 1.3113021850585938e-06,
+        "peak_frame": 1,
+        "rms": 9.019819468511079e-07
+      }
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 4,
+      "samples": 4,
+      "point": "Raikage_left_-14",
+      "support": "Raikage_left_-14",
+      "start_xy_m": [
+        0.17139816284179688,
+        0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.21816497262295734,
+        "peak_frame": 1,
+        "rms": 0.21816452425093746
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.932099938981686e-06,
+      "excursion_m": {
+        "max": 1.966049969490843e-06,
+        "peak_frame": 3,
+        "rms": 9.830249847454215e-07
+      },
+      "normal_min_m": -1.430511474609375e-06,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 1.430511474609375e-06,
+        "peak_frame": 3,
+        "rms": 8.085167387873254e-07
+      }
+    },
+    {
+      "start_index": 17,
+      "first_frame": 18,
+      "last_frame": 21,
+      "samples": 4,
+      "point": "Sasuke_right_-13",
+      "support": "Sasuke_right_-13",
+      "start_xy_m": [
+        0.14706802368164062,
+        -0.0872812271118164
+      ],
+      "tangent_radius_m": {
+        "max": 0.17101759031096211,
+        "peak_frame": 18,
+        "rms": 0.1710163601340694
+      },
+      "net_drift_m": 1.9073486328125e-06,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 19,
+        "rms": 1.6518123698891422e-06
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 19,
+        "rms": 1.6858739404357614e-07
+      }
+    },
+    {
+      "start_index": 19,
+      "first_frame": 20,
+      "last_frame": 24,
+      "samples": 5,
+      "point": "Madara_right_-13",
+      "support": "Madara_right_-13",
+      "start_xy_m": [
+        0.1544666290283203,
+        -0.09168863296508789
+      ],
+      "tangent_radius_m": {
+        "max": 0.17962946556280607,
+        "peak_frame": 20,
+        "rms": 0.17962946556280607
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 20,
+        "rms": 0.0
+      },
+      "normal_min_m": -1.7881393432617188e-06,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 1.7881393432617188e-06,
+        "peak_frame": 21,
+        "rms": 9.386548845782055e-07
+      }
+    },
+    {
+      "start_index": 21,
+      "first_frame": 22,
+      "last_frame": 26,
+      "samples": 5,
+      "point": "Naruto_right_-13",
+      "support": "Naruto_right_-13",
+      "start_xy_m": [
+        0.14542198181152344,
+        -0.08630214631557465
+      ],
+      "tangent_radius_m": {
+        "max": 0.1691024054846264,
+        "peak_frame": 26,
+        "rms": 0.16910238114902604
+      },
+      "net_drift_m": 5.960464477539063e-08,
+      "slip_m": 1.7881393432617188e-07,
+      "excursion_m": {
+        "max": 5.960464477539063e-08,
+        "peak_frame": 26,
+        "rms": 3.264680847556389e-08
+      },
+      "normal_min_m": -2.9802322387695312e-08,
+      "normal_max_m": 1.2069940567016602e-06,
+      "normal_abs_m": {
+        "max": 1.2069940567016602e-06,
+        "peak_frame": 23,
+        "rms": 6.33851329691239e-07
+      }
+    },
+    {
+      "start_index": 22,
+      "first_frame": 23,
+      "last_frame": 30,
+      "samples": 8,
+      "point": "Raikage_right_-13",
+      "support": "Raikage_right_-13",
+      "start_xy_m": [
+        0.16679954528808594,
+        -0.09903764724731445
+      ],
+      "tangent_radius_m": {
+        "max": 0.19398593732689937,
+        "peak_frame": 23,
+        "rms": 0.19398330270472958
+      },
+      "net_drift_m": 3.814697265625e-06,
+      "slip_m": 1.1532479941328149e-05,
+      "excursion_m": {
+        "max": 5.741879739185474e-06,
+        "peak_frame": 29,
+        "rms": 3.508076422110119e-06
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 1.430511474609375e-06,
+      "normal_abs_m": {
+        "max": 1.430511474609375e-06,
+        "peak_frame": 25,
+        "rms": 7.817075877549649e-07
+      }
+    },
+    {
+      "start_index": 34,
+      "first_frame": 35,
+      "last_frame": 39,
+      "samples": 5,
+      "point": "Sasuke_left_-12",
+      "support": "Sasuke_left_-12",
+      "start_xy_m": [
+        0.14498519897460938,
+        0.15788936614990234
+      ],
+      "tangent_radius_m": {
+        "max": 0.21435895097925114,
+        "peak_frame": 35,
+        "rms": 0.21435895097925114
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 35,
+        "rms": 0.0
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 1.430511474609375e-06,
+      "normal_abs_m": {
+        "max": 1.430511474609375e-06,
+        "peak_frame": 36,
+        "rms": 8.189947146090349e-07
+      }
+    },
+    {
+      "start_index": 35,
+      "first_frame": 36,
+      "last_frame": 39,
+      "samples": 4,
+      "point": "Madara_left_-12",
+      "support": "Madara_left_-12",
+      "start_xy_m": [
+        0.15227317810058594,
+        0.16583561897277832
+      ],
+      "tangent_radius_m": {
+        "max": 0.22514140526695528,
+        "peak_frame": 39,
+        "rms": 0.22514103885861803
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 3.888242006190746e-06,
+      "excursion_m": {
+        "max": 1.966049969490843e-06,
+        "peak_frame": 38,
+        "rms": 9.902267292640298e-07
+      },
+      "normal_min_m": -8.344650268554688e-07,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 38,
+        "rms": 8.063166891615798e-07
+      }
+    },
+    {
+      "start_index": 43,
+      "first_frame": 44,
+      "last_frame": 48,
+      "samples": 5,
+      "point": "Naruto_left_-12",
+      "support": "Naruto_left_-12",
+      "start_xy_m": [
+        0.14336585998535156,
+        0.1561240553855896
+      ],
+      "tangent_radius_m": {
+        "max": 0.21196350559063637,
+        "peak_frame": 46,
+        "rms": 0.21196341778572603
+      },
+      "net_drift_m": 1.1920928955078125e-07,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 2.980232238769531e-07,
+        "peak_frame": 47,
+        "rms": 1.5542989743239042e-07
+      },
+      "normal_min_m": -1.1324882507324219e-06,
+      "normal_max_m": 3.427267074584961e-07,
+      "normal_abs_m": {
+        "max": 1.1324882507324219e-06,
+        "peak_frame": 47,
+        "rms": 5.399486700294446e-07
+      }
+    },
+    {
+      "start_index": 50,
+      "first_frame": 51,
+      "last_frame": 54,
+      "samples": 4,
+      "point": "Madara_right_-11",
+      "support": "Madara_right_-11",
+      "start_xy_m": [
+        0.1578083038330078,
+        -0.10928750038146973
+      ],
+      "tangent_radius_m": {
+        "max": 0.19195629319790652,
+        "peak_frame": 51,
+        "rms": 0.19195629319790652
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 51,
+        "rms": 0.0
+      },
+      "normal_min_m": -1.0728836059570312e-06,
+      "normal_max_m": 8.344650268554688e-07,
+      "normal_abs_m": {
+        "max": 1.0728836059570312e-06,
+        "peak_frame": 54,
+        "rms": 9.039491944374503e-07
+      }
+    },
+    {
+      "start_index": 51,
+      "first_frame": 52,
+      "last_frame": 58,
+      "samples": 7,
+      "point": "Raikage_left_-12",
+      "support": "Raikage_left_-12",
+      "start_xy_m": [
+        0.16441726684570312,
+        0.17908000946044922
+      ],
+      "tangent_radius_m": {
+        "max": 0.243110442855435,
+        "peak_frame": 52,
+        "rms": 0.243110442855435
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 52,
+        "rms": 0.0
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 56,
+        "rms": 6.980181262125014e-07
+      }
+    },
+    {
+      "start_index": 64,
+      "first_frame": 65,
+      "last_frame": 69,
+      "samples": 5,
+      "point": "Naruto_right_-11",
+      "support": "Naruto_right_-11",
+      "start_xy_m": [
+        0.1485767364501953,
+        -0.10293054580688477
+      ],
+      "tangent_radius_m": {
+        "max": 0.18074773546103973,
+        "peak_frame": 65,
+        "rms": 0.18074765399765788
+      },
+      "net_drift_m": 1.1920928955078125e-07,
+      "slip_m": 3.5762786865234375e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 67,
+        "rms": 1.6858739404357614e-07
+      },
+      "normal_min_m": -1.0132789611816406e-06,
+      "normal_max_m": 1.087784767150879e-06,
+      "normal_abs_m": {
+        "max": 1.087784767150879e-06,
+        "peak_frame": 66,
+        "rms": 7.869449810094174e-07
+      }
+    },
+    {
+      "start_index": 64,
+      "first_frame": 65,
+      "last_frame": 74,
+      "samples": 10,
+      "point": "Sasuke_right_-11",
+      "support": "Sasuke_right_-11",
+      "start_xy_m": [
+        0.15025901794433594,
+        -0.10408687591552734
+      ],
+      "tangent_radius_m": {
+        "max": 0.1827890866858595,
+        "peak_frame": 65,
+        "rms": 0.1827890866858595
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 65,
+        "rms": 0.0
+      },
+      "normal_min_m": -1.6689300537109375e-06,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 1.6689300537109375e-06,
+        "peak_frame": 68,
+        "rms": 9.655216565759937e-07
+      }
+    },
+    {
+      "start_index": 68,
+      "first_frame": 69,
+      "last_frame": 73,
+      "samples": 5,
+      "point": "Madara_left_-10",
+      "support": "Madara_left_-10",
+      "start_xy_m": [
+        0.15545082092285156,
+        0.09575581550598145
+      ],
+      "tangent_radius_m": {
+        "max": 0.18257812735990941,
+        "peak_frame": 70,
+        "rms": 0.1825770779517049
+      },
+      "net_drift_m": 1.922192036699903e-06,
+      "slip_m": 5.766576110099708e-06,
+      "excursion_m": {
+        "max": 1.922192036699903e-06,
+        "peak_frame": 70,
+        "rms": 1.215700987241932e-06
+      },
+      "normal_min_m": -5.960464477539062e-07,
+      "normal_max_m": 1.0728836059570312e-06,
+      "normal_abs_m": {
+        "max": 1.0728836059570312e-06,
+        "peak_frame": 72,
+        "rms": 7.052516678690453e-07
+      }
+    },
+    {
+      "start_index": 73,
+      "first_frame": 74,
+      "last_frame": 78,
+      "samples": 5,
+      "point": "Raikage_right_-11",
+      "support": "Raikage_right_-11",
+      "start_xy_m": [
+        0.17039108276367188,
+        -0.1179494857788086
+      ],
+      "tangent_radius_m": {
+        "max": 0.20723224237763258,
+        "peak_frame": 74,
+        "rms": 0.2072321880978635
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 75,
+        "rms": 2.132480599880018e-07
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 76,
+        "rms": 7.152557373046875e-07
+      }
+    },
+    {
+      "start_index": 84,
+      "first_frame": 85,
+      "last_frame": 90,
+      "samples": 6,
+      "point": "Naruto_left_-10",
+      "support": "Naruto_left_-10",
+      "start_xy_m": [
+        0.1463489532470703,
+        0.09011363983154297
+      ],
+      "tangent_radius_m": {
+        "max": 0.17186763569736513,
+        "peak_frame": 85,
+        "rms": 0.17186731292105645
+      },
+      "net_drift_m": 1.1920928955078125e-07,
+      "slip_m": 4.202011942052149e-06,
+      "excursion_m": {
+        "max": 1.9110702922202824e-06,
+        "peak_frame": 89,
+        "rms": 7.952251472548446e-07
+      },
+      "normal_min_m": -1.564621925354004e-06,
+      "normal_max_m": 1.2814998626708984e-06,
+      "normal_abs_m": {
+        "max": 1.564621925354004e-06,
+        "peak_frame": 88,
+        "rms": 1.1096947199478194e-06
+      }
+    },
+    {
+      "start_index": 88,
+      "first_frame": 89,
+      "last_frame": 94,
+      "samples": 6,
+      "point": "Madara_right_-9",
+      "support": "Madara_right_-9",
+      "start_xy_m": [
+        0.14475440979003906,
+        -0.18388700485229492
+      ],
+      "tangent_radius_m": {
+        "max": 0.23402640319293924,
+        "peak_frame": 93,
+        "rms": 0.2340261221855338
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 2.1457672119140625e-06,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 92,
+        "rms": 2.5752149814001166e-07
+      },
+      "normal_min_m": -1.3113021850585938e-06,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 1.3113021850585938e-06,
+        "peak_frame": 92,
+        "rms": 5.819725400557839e-07
+      }
+    },
+    {
+      "start_index": 92,
+      "first_frame": 93,
+      "last_frame": 97,
+      "samples": 5,
+      "point": "Raikage_left_-10",
+      "support": "Raikage_left_-10",
+      "start_xy_m": [
+        0.16786766052246094,
+        0.10345840454101562
+      ],
+      "tangent_radius_m": {
+        "max": 0.19718821698939476,
+        "peak_frame": 93,
+        "rms": 0.1971878922432184
+      },
+      "net_drift_m": 1.9073486328125e-06,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 97,
+        "rms": 8.529922399520072e-07
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 93,
+        "rms": 5.113508841878704e-07
+      }
+    },
+    {
+      "start_index": 102,
+      "first_frame": 103,
+      "last_frame": 110,
+      "samples": 8,
+      "point": "Sasuke_left_-10",
+      "support": "Sasuke_left_-10",
+      "start_xy_m": [
+        0.14800262451171875,
+        0.09113883972167969
+      ],
+      "tangent_radius_m": {
+        "max": 0.17381492903952708,
+        "peak_frame": 107,
+        "rms": 0.17381391396832335
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.814697265625e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 107,
+        "rms": 1.1680077279964342e-06
+      },
+      "normal_min_m": -1.6689300537109375e-06,
+      "normal_max_m": 1.6689300537109375e-06,
+      "normal_abs_m": {
+        "max": 1.6689300537109375e-06,
+        "peak_frame": 103,
+        "rms": 1.0561969963711112e-06
+      }
+    },
+    {
+      "start_index": 105,
+      "first_frame": 106,
+      "last_frame": 110,
+      "samples": 5,
+      "point": "Naruto_right_-9",
+      "support": "Naruto_right_-9",
+      "start_xy_m": [
+        0.13628005981445312,
+        -0.17314204573631287
+      ],
+      "tangent_radius_m": {
+        "max": 0.22034165140737735,
+        "peak_frame": 107,
+        "rms": 0.22034085461067407
+      },
+      "net_drift_m": 1.9353160971467757e-06,
+      "slip_m": 2.2957099191644336e-06,
+      "excursion_m": {
+        "max": 1.9353160971467757e-06,
+        "peak_frame": 110,
+        "rms": 1.4849214608010523e-06
+      },
+      "normal_min_m": -4.3213367462158203e-07,
+      "normal_max_m": 1.3262033462524414e-06,
+      "normal_abs_m": {
+        "max": 1.3262033462524414e-06,
+        "peak_frame": 107,
+        "rms": 7.059754388183241e-07
+      }
+    },
+    {
+      "start_index": 109,
+      "first_frame": 110,
+      "last_frame": 114,
+      "samples": 5,
+      "point": "Raikage_right_-9",
+      "support": "Raikage_right_-9",
+      "start_xy_m": [
+        0.15631484985351562,
+        -0.19853639602661133
+      ],
+      "tangent_radius_m": {
+        "max": 0.2526876190713795,
+        "peak_frame": 110,
+        "rms": 0.2526875441413678
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 114,
+        "rms": 2.132480599880018e-07
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 114,
+        "rms": 4.523674478771752e-07
+      }
+    },
+    {
+      "start_index": 112,
+      "first_frame": 113,
+      "last_frame": 119,
+      "samples": 7,
+      "point": "Madara_left_-8",
+      "support": "Madara_left_-8",
+      "start_xy_m": [
+        0.14452457427978516,
+        0.0656125545501709
+      ],
+      "tangent_radius_m": {
+        "max": 0.1587210127404443,
+        "peak_frame": 113,
+        "rms": 0.15872099866073117
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 117,
+        "rms": 9.011375260573082e-08
+      },
+      "normal_min_m": -1.1920928955078125e-07,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 114,
+        "rms": 5.518317817285964e-07
+      }
+    },
+    {
+      "start_index": 125,
+      "first_frame": 126,
+      "last_frame": 130,
+      "samples": 5,
+      "point": "Naruto_left_-8",
+      "support": "Naruto_left_-8",
+      "start_xy_m": [
+        0.13607311248779297,
+        0.06178709864616394
+      ],
+      "tangent_radius_m": {
+        "max": 0.1494441072241569,
+        "peak_frame": 129,
+        "rms": 0.14944408504518034
+      },
+      "net_drift_m": 1.1920928955078125e-07,
+      "slip_m": 2.384185791015625e-07,
+      "excursion_m": {
+        "max": 1.1920928955078125e-07,
+        "peak_frame": 130,
+        "rms": 5.65459309846469e-08
+      },
+      "normal_min_m": -6.705522537231445e-07,
+      "normal_max_m": 1.0132789611816406e-06,
+      "normal_abs_m": {
+        "max": 1.0132789611816406e-06,
+        "peak_frame": 126,
+        "rms": 6.644648165500806e-07
+      }
+    },
+    {
+      "start_index": 126,
+      "first_frame": 127,
+      "last_frame": 131,
+      "samples": 5,
+      "point": "Raikage_left_-8",
+      "support": "Raikage_left_-8",
+      "start_xy_m": [
+        0.15604591369628906,
+        0.07082653045654297
+      ],
+      "tangent_radius_m": {
+        "max": 0.171367221480134,
+        "peak_frame": 127,
+        "rms": 0.171367221480134
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 127,
+        "rms": 0.0
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 127,
+        "rms": 3.9895058943465975e-07
+      }
+    },
+    {
+      "start_index": 129,
+      "first_frame": 130,
+      "last_frame": 135,
+      "samples": 6,
+      "point": "Sasuke_right_-9",
+      "support": "Sasuke_right_-9",
+      "start_xy_m": [
+        0.1378192901611328,
+        -0.1750955581665039
+      ],
+      "tangent_radius_m": {
+        "max": 0.22282940829105355,
+        "peak_frame": 134,
+        "rms": 0.22282878380426657
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 134,
+        "rms": 3.8933590933214475e-07
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 132,
+        "rms": 4.76837158203125e-07
+      }
+    },
+    {
+      "start_index": 149,
+      "first_frame": 150,
+      "last_frame": 154,
+      "samples": 5,
+      "point": "Sasuke_left_-8",
+      "support": "Sasuke_left_-8",
+      "start_xy_m": [
+        0.13761234283447266,
+        0.06248283386230469
+      ],
+      "tangent_radius_m": {
+        "max": 0.15113325718668544,
+        "peak_frame": 150,
+        "rms": 0.15113325718668544
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 150,
+        "rms": 0.0
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 151,
+        "rms": 6.217195897295617e-07
+      }
+    },
+    {
+      "start_index": 161,
+      "first_frame": 162,
+      "last_frame": 167,
+      "samples": 6,
+      "point": "Raikage_right_-6",
+      "support": "Raikage_right_-6",
+      "start_xy_m": [
+        0.17055702209472656,
+        -0.11953878402709961
+      ],
+      "tangent_radius_m": {
+        "max": 0.20827729109115628,
+        "peak_frame": 164,
+        "rms": 0.20827681606298729
+      },
+      "net_drift_m": 1.066240299940009e-06,
+      "slip_m": 3.337860107421875e-06,
+      "excursion_m": {
+        "max": 1.066240299940009e-06,
+        "peak_frame": 164,
+        "rms": 7.018852922382234e-07
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 162,
+        "rms": 3.116207746934518e-07
+      }
+    },
+    {
+      "start_index": 166,
+      "first_frame": 167,
+      "last_frame": 172,
+      "samples": 6,
+      "point": "Naruto_right_-6",
+      "support": "Naruto_right_-6",
+      "start_xy_m": [
+        0.14870452880859375,
+        -0.10413849353790283
+      ],
+      "tangent_radius_m": {
+        "max": 0.18154307354756222,
+        "peak_frame": 168,
+        "rms": 0.18154290916218022
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 2.272398203408545e-06,
+      "excursion_m": {
+        "max": 9.610960183499514e-07,
+        "peak_frame": 171,
+        "rms": 3.9835647058016895e-07
+      },
+      "normal_min_m": -5.811452865600586e-07,
+      "normal_max_m": 6.444752216339111e-07,
+      "normal_abs_m": {
+        "max": 6.444752216339111e-07,
+        "peak_frame": 167,
+        "rms": 3.807852938083088e-07
+      }
+    },
+    {
+      "start_index": 173,
+      "first_frame": 174,
+      "last_frame": 182,
+      "samples": 9,
+      "point": "Madara_right_-6",
+      "support": "Madara_right_-6",
+      "start_xy_m": [
+        0.15794849395751953,
+        -0.11065065860748291
+      ],
+      "tangent_radius_m": {
+        "max": 0.19285136509725376,
+        "peak_frame": 175,
+        "rms": 0.19285091155463005
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 4.506217420340122e-06,
+      "excursion_m": {
+        "max": 9.830249847454215e-07,
+        "peak_frame": 175,
+        "rms": 7.218480954402665e-07
+      },
+      "normal_min_m": -5.364418029785156e-07,
+      "normal_max_m": 4.172325134277344e-07,
+      "normal_abs_m": {
+        "max": 5.364418029785156e-07,
+        "peak_frame": 178,
+        "rms": 3.191307863435946e-07
+      }
+    },
+    {
+      "start_index": 181,
+      "first_frame": 182,
+      "last_frame": 186,
+      "samples": 5,
+      "point": "Sasuke_right_-6",
+      "support": "Sasuke_right_-6",
+      "start_xy_m": [
+        0.15038490295410156,
+        -0.10532188415527344
+      ],
+      "tangent_radius_m": {
+        "max": 0.18359852603312105,
+        "peak_frame": 186,
+        "rms": 0.1835983072011614
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 186,
+        "rms": 2.132480599880018e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 184,
+        "rms": 1.5078914929239175e-07
+      }
+    },
+    {
+      "start_index": 182,
+      "first_frame": 183,
+      "last_frame": 188,
+      "samples": 6,
+      "point": "Raikage_left_-5",
+      "support": "Raikage_left_-5",
+      "start_xy_m": [
+        0.16452598571777344,
+        0.17870855331420898
+      ],
+      "tangent_radius_m": {
+        "max": 0.24291057408861902,
+        "peak_frame": 183,
+        "rms": 0.24291045715287585
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 185,
+        "rms": 2.7530206164819037e-07
+      },
+      "normal_min_m": -1.0728836059570312e-06,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 1.0728836059570312e-06,
+        "peak_frame": 185,
+        "rms": 5.080982785441248e-07
+      }
+    },
+    {
+      "start_index": 187,
+      "first_frame": 188,
+      "last_frame": 193,
+      "samples": 6,
+      "point": "Naruto_left_-5",
+      "support": "Naruto_left_-5",
+      "start_xy_m": [
+        0.1434469223022461,
+        0.1558416485786438
+      ],
+      "tangent_radius_m": {
+        "max": 0.21181111800246794,
+        "peak_frame": 189,
+        "rms": 0.2118106289502105
+      },
+      "net_drift_m": 5.960464477539063e-08,
+      "slip_m": 3.972790663593471e-06,
+      "excursion_m": {
+        "max": 9.610960183499514e-07,
+        "peak_frame": 189,
+        "rms": 5.559551151447782e-07
+      },
+      "normal_min_m": -3.986060619354248e-07,
+      "normal_max_m": 4.246830940246582e-07,
+      "normal_abs_m": {
+        "max": 4.246830940246582e-07,
+        "peak_frame": 193,
+        "rms": 3.132162112312756e-07
+      }
+    },
+    {
+      "start_index": 196,
+      "first_frame": 197,
+      "last_frame": 200,
+      "samples": 4,
+      "point": "Sasuke_left_-5",
+      "support": "Sasuke_left_-5",
+      "start_xy_m": [
+        0.14506816864013672,
+        0.15760087966918945
+      ],
+      "tangent_radius_m": {
+        "max": 0.21420337887528315,
+        "peak_frame": 199,
+        "rms": 0.2142030559383941
+      },
+      "net_drift_m": 9.5367431640625e-07,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 199,
+        "rms": 6.743495761743046e-07
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 198,
+        "rms": 3.5762786865234375e-07
+      }
+    },
+    {
+      "start_index": 203,
+      "first_frame": 204,
+      "last_frame": 209,
+      "samples": 6,
+      "point": "Madara_left_-5",
+      "support": "Madara_left_-5",
+      "start_xy_m": [
+        0.15236568450927734,
+        0.16551685333251953
+      ],
+      "tangent_radius_m": {
+        "max": 0.22496917689559034,
+        "peak_frame": 204,
+        "rms": 0.22496904001083382
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.966049969490843e-06,
+      "excursion_m": {
+        "max": 9.830249847454215e-07,
+        "peak_frame": 207,
+        "rms": 4.013182695055834e-07
+      },
+      "normal_min_m": -5.960464477539062e-07,
+      "normal_max_m": 1.7881393432617188e-07,
+      "normal_abs_m": {
+        "max": 5.960464477539062e-07,
+        "peak_frame": 204,
+        "rms": 3.0197072334231267e-07
+      }
+    },
+    {
+      "start_index": 205,
+      "first_frame": 206,
+      "last_frame": 211,
+      "samples": 6,
+      "point": "Raikage_right_-4",
+      "support": "Raikage_right_-4",
+      "start_xy_m": [
+        0.16658306121826172,
+        -0.09814167022705078
+      ],
+      "tangent_radius_m": {
+        "max": 0.1933443080431536,
+        "peak_frame": 209,
+        "rms": 0.19334362331166474
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 209,
+        "rms": 3.8933590933214475e-07
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 209,
+        "rms": 2.433349433325905e-07
+      }
+    },
+    {
+      "start_index": 209,
+      "first_frame": 210,
+      "last_frame": 214,
+      "samples": 5,
+      "point": "Naruto_right_-4",
+      "support": "Naruto_right_-4",
+      "start_xy_m": [
+        0.14525890350341797,
+        -0.08562071621417999
+      ],
+      "tangent_radius_m": {
+        "max": 0.16861512742170467,
+        "peak_frame": 211,
+        "rms": 0.1686149479742306
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.939477332560034e-06,
+      "excursion_m": {
+        "max": 9.541398640621973e-07,
+        "peak_frame": 212,
+        "rms": 4.2691241692233045e-07
+      },
+      "normal_min_m": -5.811452865600586e-07,
+      "normal_max_m": 1.1920928955078125e-07,
+      "normal_abs_m": {
+        "max": 5.811452865600586e-07,
+        "peak_frame": 210,
+        "rms": 2.964825593094757e-07
+      }
+    },
+    {
+      "start_index": 211,
+      "first_frame": 212,
+      "last_frame": 214,
+      "samples": 3,
+      "point": "Sasuke_right_-4",
+      "support": "Sasuke_right_-4",
+      "start_xy_m": [
+        0.14690017700195312,
+        -0.08658409118652344
+      ],
+      "tangent_radius_m": {
+        "max": 0.17051871450594155,
+        "peak_frame": 214,
+        "rms": 0.17051811781295584
+      },
+      "net_drift_m": 9.5367431640625e-07,
+      "slip_m": 2.302373468754859e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 213,
+        "rms": 7.786718186642895e-07
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 212,
+        "rms": 4.1295309247228556e-07
+      }
+    },
+    {
+      "start_index": 225,
+      "first_frame": 226,
+      "last_frame": 229,
+      "samples": 4,
+      "point": "Sasuke_left_-3",
+      "support": "Sasuke_left_-3",
+      "start_xy_m": [
+        0.15113306045532227,
+        0.1196279525756836
+      ],
+      "tangent_radius_m": {
+        "max": 0.19274904184453834,
+        "peak_frame": 227,
+        "rms": 0.1927487614305951
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 227,
+        "rms": 2.384185791015625e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 0.0,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 227,
+        "rms": 1.6858739404357614e-07
+      }
+    },
+    {
+      "start_index": 227,
+      "first_frame": 228,
+      "last_frame": 232,
+      "samples": 5,
+      "point": "Madara_right_-4",
+      "support": "Madara_right_-4",
+      "start_xy_m": [
+        0.1542811393737793,
+        -0.09091973304748535
+      ],
+      "tangent_radius_m": {
+        "max": 0.17907838458032146,
+        "peak_frame": 228,
+        "rms": 0.1790783603708931
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 229,
+        "rms": 1.066240299940009e-07
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 228,
+        "rms": 2.956294242772399e-07
+      }
+    },
+    {
+      "start_index": 230,
+      "first_frame": 231,
+      "last_frame": 235,
+      "samples": 5,
+      "point": "Naruto_left_-3",
+      "support": "Naruto_left_-3",
+      "start_xy_m": [
+        0.149444580078125,
+        0.11828485876321793
+      ],
+      "tangent_radius_m": {
+        "max": 0.1905915432914335,
+        "peak_frame": 232,
+        "rms": 0.1905912330792424
+      },
+      "net_drift_m": 7.450580596923828e-09,
+      "slip_m": 1.0081520460119938e-06,
+      "excursion_m": {
+        "max": 4.770699320310986e-07,
+        "peak_frame": 232,
+        "rms": 2.1381998071757455e-07
+      },
+      "normal_min_m": -1.1548399925231934e-07,
+      "normal_max_m": 2.7939677238464355e-07,
+      "normal_abs_m": {
+        "max": 2.7939677238464355e-07,
+        "peak_frame": 235,
+        "rms": 1.6193661674138495e-07
+      }
+    },
+    {
+      "start_index": 231,
+      "first_frame": 232,
+      "last_frame": 238,
+      "samples": 7,
+      "point": "Raikage_left_-3",
+      "support": "Raikage_left_-3",
+      "start_xy_m": [
+        0.17139673233032227,
+        0.13576030731201172
+      ],
+      "tangent_radius_m": {
+        "max": 0.21865009570510807,
+        "peak_frame": 233,
+        "rms": 0.21864972191848076
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 233,
+        "rms": 2.5488018218271675e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 1.1920928955078125e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 232,
+        "rms": 1.8577426015710343e-07
+      }
+    },
+    {
+      "start_index": 239,
+      "first_frame": 240,
+      "last_frame": 243,
+      "samples": 4,
+      "point": "Sasuke_right_-2",
+      "support": "Sasuke_right_-2",
+      "start_xy_m": [
+        0.15113472938537598,
+        -0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.1923723545270792,
+        "peak_frame": 240,
+        "rms": 0.1923723545270792
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 240,
+        "rms": 0.0
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 240,
+        "rms": 2.0647654623614278e-07
+      }
+    },
+    {
+      "start_index": 247,
+      "first_frame": 248,
+      "last_frame": 252,
+      "samples": 5,
+      "point": "Madara_left_-3",
+      "support": "Madara_left_-3",
+      "start_xy_m": [
+        0.15873193740844727,
+        0.12567520141601562
+      ],
+      "tangent_radius_m": {
+        "max": 0.20246045436873492,
+        "peak_frame": 251,
+        "rms": 0.2024601552902575
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 251,
+        "rms": 2.132480599880018e-07
+      },
+      "normal_min_m": 5.960464477539063e-08,
+      "normal_max_m": 2.980232238769531e-07,
+      "normal_abs_m": {
+        "max": 2.980232238769531e-07,
+        "peak_frame": 251,
+        "rms": 1.8467823725735746e-07
+      }
+    },
+    {
+      "start_index": 251,
+      "first_frame": 252,
+      "last_frame": 256,
+      "samples": 5,
+      "point": "Naruto_right_-2",
+      "support": "Naruto_right_-2",
+      "start_xy_m": [
+        0.1494460105895996,
+        -0.11768868565559387
+      ],
+      "tangent_radius_m": {
+        "max": 0.19022286090921856,
+        "peak_frame": 252,
+        "rms": 0.1902227647810842
+      },
+      "net_drift_m": 7.450580596923828e-09,
+      "slip_m": 1.0303292180834251e-06,
+      "excursion_m": {
+        "max": 4.789280498024284e-07,
+        "peak_frame": 253,
+        "rms": 2.175518502329282e-07
+      },
+      "normal_min_m": -5.21540641784668e-08,
+      "normal_max_m": 2.60770320892334e-07,
+      "normal_abs_m": {
+        "max": 2.60770320892334e-07,
+        "peak_frame": 254,
+        "rms": 1.3989444723283319e-07
+      }
+    },
+    {
+      "start_index": 255,
+      "first_frame": 256,
+      "last_frame": 260,
+      "samples": 5,
+      "point": "Sasuke_left_-1",
+      "support": "Sasuke_left_-1",
+      "start_xy_m": [
+        0.15113449096679688,
+        0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.1923723545270792,
+        "peak_frame": 258,
+        "rms": 0.19237220467888244
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 258,
+        "rms": 1.066240299940009e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 0.0,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 257,
+        "rms": 1.8467823725735746e-07
+      }
+    },
+    {
+      "start_index": 258,
+      "first_frame": 259,
+      "last_frame": 265,
+      "samples": 7,
+      "point": "Raikage_right_-2",
+      "support": "Raikage_right_-2",
+      "start_xy_m": [
+        0.17139887809753418,
+        -0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.21816553455375573,
+        "peak_frame": 259,
+        "rms": 0.21816521345039624
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 260,
+        "rms": 4.4146542538287707e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 259,
+        "rms": 1.6245487782221958e-07
+      }
+    },
+    {
+      "start_index": 265,
+      "first_frame": 266,
+      "last_frame": 269,
+      "samples": 4,
+      "point": "Madara_right_-2",
+      "support": "Madara_right_-2",
+      "start_xy_m": [
+        0.15873360633850098,
+        -0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.20204458280091744,
+        "peak_frame": 266,
+        "rms": 0.20204458280091744
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 266,
+        "rms": 0.0
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 4.172325134277344e-07,
+      "normal_abs_m": {
+        "max": 4.172325134277344e-07,
+        "peak_frame": 267,
+        "rms": 2.421152116249788e-07
+      }
+    },
+    {
+      "start_index": 272,
+      "first_frame": 273,
+      "last_frame": 278,
+      "samples": 6,
+      "point": "Naruto_left_-1",
+      "support": "Naruto_left_-1",
+      "start_xy_m": [
+        0.1494460105895996,
+        0.11768859624862671
+      ],
+      "tangent_radius_m": {
+        "max": 0.1902228055941742,
+        "peak_frame": 273,
+        "rms": 0.19022265669716656
+      },
+      "net_drift_m": 2.476687750010887e-07,
+      "slip_m": 7.566288885038072e-07,
+      "excursion_m": {
+        "max": 4.865748246686368e-07,
+        "peak_frame": 275,
+        "rms": 2.838400679143665e-07
+      },
+      "normal_min_m": -1.6391277313232422e-07,
+      "normal_max_m": 2.60770320892334e-07,
+      "normal_abs_m": {
+        "max": 2.60770320892334e-07,
+        "peak_frame": 275,
+        "rms": 1.359284361074936e-07
+      }
+    },
+    {
+      "start_index": 275,
+      "first_frame": 276,
+      "last_frame": 284,
+      "samples": 9,
+      "point": "Sasuke_right_0",
+      "support": "Sasuke_right_0",
+      "start_xy_m": [
+        0.1511346697807312,
+        -0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.19237231940639607,
+        "peak_frame": 277,
+        "rms": 0.19237223355586758
+      },
+      "net_drift_m": 1.4901161193847656e-07,
+      "slip_m": 6.258487701416016e-07,
+      "excursion_m": {
+        "max": 2.086162567138672e-07,
+        "peak_frame": 283,
+        "rms": 1.1889844341661357e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 276,
+        "rms": 1.7770671665666816e-07
+      }
+    },
+    {
+      "start_index": 282,
+      "first_frame": 283,
+      "last_frame": 286,
+      "samples": 4,
+      "point": "Madara_left_-1",
+      "support": "Madara_left_-1",
+      "start_xy_m": [
+        0.15873360633850098,
+        0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.20204458280091744,
+        "peak_frame": 283,
+        "rms": 0.20204453597336047
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 2.384185791015625e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 286,
+        "rms": 1.1920928955078125e-07
+      },
+      "normal_min_m": -1.7881393432617188e-07,
+      "normal_max_m": 1.1920928955078125e-07,
+      "normal_abs_m": {
+        "max": 1.7881393432617188e-07,
+        "peak_frame": 285,
+        "rms": 1.228781230931777e-07
+      }
+    },
+    {
+      "start_index": 283,
+      "first_frame": 284,
+      "last_frame": 290,
+      "samples": 7,
+      "point": "Raikage_left_-1",
+      "support": "Raikage_left_-1",
+      "start_xy_m": [
+        0.17139852046966553,
+        0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.21816525358824432,
+        "peak_frame": 284,
+        "rms": 0.21816522682965184
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 287,
+        "rms": 9.011375260573082e-08
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 284,
+        "rms": 1.8577426015710343e-07
+      }
+    },
+    {
+      "start_index": 296,
+      "first_frame": 297,
+      "last_frame": 305,
+      "samples": 9,
+      "point": "Naruto_right_0",
+      "support": "Naruto_right_0",
+      "start_xy_m": [
+        0.14944587647914886,
+        -0.1176886260509491
+      ],
+      "tangent_radius_m": {
+        "max": 0.19022283573941712,
+        "peak_frame": 298,
+        "rms": 0.19022272805225146
+      },
+      "net_drift_m": 1.666000468656264e-08,
+      "slip_m": 8.5474474476371e-07,
+      "excursion_m": {
+        "max": 1.4901161193847656e-07,
+        "peak_frame": 298,
+        "rms": 8.01683087724893e-08
+      },
+      "normal_min_m": -8.940696716308594e-08,
+      "normal_max_m": 1.1175870895385742e-07,
+      "normal_abs_m": {
+        "max": 1.1175870895385742e-07,
+        "peak_frame": 299,
+        "rms": 7.513438417219045e-08
+      }
+    },
+    {
+      "start_index": 300,
+      "first_frame": 301,
+      "last_frame": 307,
+      "samples": 7,
+      "point": "Madara_right_0",
+      "support": "Madara_right_0",
+      "start_xy_m": [
+        0.15873348712921143,
+        -0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.20204458280091744,
+        "peak_frame": 306,
+        "rms": 0.2020444757664774
+      },
+      "net_drift_m": 1.341104507446289e-07,
+      "slip_m": 7.003545761108398e-07,
+      "excursion_m": {
+        "max": 1.6391277313232422e-07,
+        "peak_frame": 303,
+        "rms": 1.044600703578787e-07
+      },
+      "normal_min_m": -1.1920928955078125e-07,
+      "normal_max_m": 1.1920928955078125e-07,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-07,
+        "peak_frame": 302,
+        "rms": 7.124117668476066e-08
+      }
+    },
+    {
+      "start_index": 308,
+      "first_frame": 309,
+      "last_frame": 316,
+      "samples": 8,
+      "point": "Raikage_right_0",
+      "support": "Raikage_right_0",
+      "start_xy_m": [
+        0.17139840126037598,
+        -0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.21816525358824432,
+        "peak_frame": 310,
+        "rms": 0.21816519212707483
+      },
+      "net_drift_m": 1.4901161193847656e-08,
+      "slip_m": 5.21540641784668e-07,
+      "excursion_m": {
+        "max": 1.1920928955078125e-07,
+        "peak_frame": 310,
+        "rms": 6.622220886733822e-08
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 1.1920928955078125e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 311,
+        "rms": 1.3328003749250113e-07
+      }
+    },
+    {
+      "start_index": 362,
+      "first_frame": 363,
+      "last_frame": 373,
+      "samples": 11,
+      "point": "Madara_left_2",
+      "support": "Madara_left_2",
+      "start_xy_m": [
+        0.18948793411254883,
+        2.384185791015624e-07
+      ],
+      "tangent_radius_m": {
+        "max": 0.18948841094985702,
+        "peak_frame": 364,
+        "rms": 0.18948802081038502
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 3.2120075118540715e-06,
+      "excursion_m": {
+        "max": 5.331201499700045e-07,
+        "peak_frame": 369,
+        "rms": 2.963931849041276e-07
+      },
+      "normal_min_m": -5.293955920339377e-23,
+      "normal_max_m": 4.768371582031249e-07,
+      "normal_abs_m": {
+        "max": 4.768371582031249e-07,
+        "peak_frame": 373,
+        "rms": 2.0332404742775957e-07
+      }
+    },
+    {
+      "start_index": 371,
+      "first_frame": 372,
+      "last_frame": 379,
+      "samples": 8,
+      "point": "Raikage_left_2",
+      "support": "Raikage_left_2",
+      "start_xy_m": [
+        0.2046065330505371,
+        4.768371582031249e-07
+      ],
+      "tangent_radius_m": {
+        "max": 0.20460700988825095,
+        "peak_frame": 375,
+        "rms": 0.20460683107409958
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 3.7328849433642335e-06,
+      "excursion_m": {
+        "max": 6.743495761743044e-07,
+        "peak_frame": 373,
+        "rms": 5.331201499700044e-07
+      },
+      "normal_min_m": -4.768371582031249e-07,
+      "normal_max_m": 1.0587911840678754e-22,
+      "normal_abs_m": {
+        "max": 4.768371582031249e-07,
+        "peak_frame": 374,
+        "rms": 2.920019319991085e-07
+      }
+    },
+    {
+      "start_index": 375,
+      "first_frame": 376,
+      "last_frame": 386,
+      "samples": 11,
+      "point": "Naruto_left_2",
+      "support": "Naruto_left_2",
+      "start_xy_m": [
+        0.17840147018432617,
+        -1.1920928955078125e-07
+      ],
+      "tangent_radius_m": {
+        "max": 0.178401470184366,
+        "peak_frame": 376,
+        "rms": 0.1784010800449677
+      },
+      "net_drift_m": 5.331201499700045e-07,
+      "slip_m": 2.4404687827825045e-06,
+      "excursion_m": {
+        "max": 5.331201499700045e-07,
+        "peak_frame": 379,
+        "rms": 4.602943893258203e-07
+      },
+      "normal_min_m": -1.788139343261718e-07,
+      "normal_max_m": 2.980232238769531e-07,
+      "normal_abs_m": {
+        "max": 2.980232238769531e-07,
+        "peak_frame": 383,
+        "rms": 1.4819659245206378e-07
+      }
+    },
+    {
+      "start_index": 381,
+      "first_frame": 382,
+      "last_frame": 396,
+      "samples": 15,
+      "point": "Sasuke_left_2",
+      "support": "Sasuke_left_2",
+      "start_xy_m": [
+        0.18041658401489258,
+        0.0
+      ],
+      "tangent_radius_m": {
+        "max": 0.18041706085205078,
+        "peak_frame": 383,
+        "rms": 0.18041680653909858
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 2.3841857910156246e-06,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 383,
+        "rms": 3.4823262373934814e-07
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 9.536743164062499e-07,
+      "normal_abs_m": {
+        "max": 9.536743164062499e-07,
+        "peak_frame": 391,
+        "rms": 3.482326237393481e-07
+      }
+    },
+    {
+      "start_index": 437,
+      "first_frame": 438,
+      "last_frame": 450,
+      "samples": 13,
+      "point": "Raikage_right_4",
+      "support": "Raikage_right_4",
+      "start_xy_m": [
+        0.17139911651611328,
+        -0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.2181657218642213,
+        "peak_frame": 438,
+        "rms": 0.21816508789133227
+      },
+      "net_drift_m": 9.5367431640625e-07,
+      "slip_m": 4.76837158203125e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 447,
+        "rms": 9.5367431640625e-07
+      },
+      "normal_min_m": -8.344650268554688e-07,
+      "normal_max_m": 5.960464477539062e-07,
+      "normal_abs_m": {
+        "max": 8.344650268554688e-07,
+        "peak_frame": 439,
+        "rms": 4.155917972280304e-07
+      }
+    },
+    {
+      "start_index": 454,
+      "first_frame": 455,
+      "last_frame": 469,
+      "samples": 15,
+      "point": "Madara_right_4",
+      "support": "Madara_right_4",
+      "start_xy_m": [
+        0.15873432159423828,
+        -0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.2020451447324425,
+        "peak_frame": 455,
+        "rms": 0.20204459528871427
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 5.7220458984375e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 456,
+        "rms": 8.166778932358505e-07
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 3.5762786865234375e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 466,
+        "rms": 2.5241235833417964e-07
+      }
+    },
+    {
+      "start_index": 456,
+      "first_frame": 457,
+      "last_frame": 469,
+      "samples": 13,
+      "point": "Naruto_right_4",
+      "support": "Naruto_right_4",
+      "start_xy_m": [
+        0.1494455337524414,
+        -0.11768865585327148
+      ],
+      "tangent_radius_m": {
+        "max": 0.19022397555409334,
+        "peak_frame": 469,
+        "rms": 0.19022268810396945
+      },
+      "net_drift_m": 1.907406839585262e-06,
+      "slip_m": 4.084314554754324e-06,
+      "excursion_m": {
+        "max": 1.907406839585262e-06,
+        "peak_frame": 469,
+        "rms": 6.48635148106249e-07
+      },
+      "normal_min_m": -4.172325134277344e-07,
+      "normal_max_m": 4.172325134277344e-07,
+      "normal_abs_m": {
+        "max": 4.172325134277344e-07,
+        "peak_frame": 464,
+        "rms": 1.9923539650098725e-07
+      }
+    },
+    {
+      "start_index": 464,
+      "first_frame": 465,
+      "last_frame": 473,
+      "samples": 9,
+      "point": "Sasuke_right_4",
+      "support": "Sasuke_right_4",
+      "start_xy_m": [
+        0.1511363983154297,
+        -0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.19237366570209563,
+        "peak_frame": 465,
+        "rms": 0.19237266671268016
+      },
+      "net_drift_m": 9.5367431640625e-07,
+      "slip_m": 6.67572021484375e-06,
+      "excursion_m": {
+        "max": 2.86102294921875e-06,
+        "peak_frame": 469,
+        "rms": 1.491043014470237e-06
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 465,
+        "rms": 3.7276075361755927e-07
+      }
+    },
+    {
+      "start_index": 488,
+      "first_frame": 489,
+      "last_frame": 506,
+      "samples": 18,
+      "point": "Raikage_left_5",
+      "support": "Raikage_left_5",
+      "start_xy_m": [
+        0.17139816284179688,
+        0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.2181657218642213,
+        "peak_frame": 498,
+        "rms": 0.21816479858111557
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.033332781791286e-06,
+      "excursion_m": {
+        "max": 1.066240299940009e-06,
+        "peak_frame": 505,
+        "rms": 5.390111591915502e-07
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 8.344650268554688e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 492,
+        "rms": 4.574006570665573e-07
+      }
+    },
+    {
+      "start_index": 496,
+      "first_frame": 497,
+      "last_frame": 504,
+      "samples": 8,
+      "point": "Sasuke_left_5",
+      "support": "Sasuke_left_5",
+      "start_xy_m": [
+        0.15113449096679688,
+        0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.192372167216815,
+        "peak_frame": 497,
+        "rms": 0.192372167216815
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 497,
+        "rms": 0.0
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 502,
+        "rms": 2.384185791015625e-07
+      }
+    },
+    {
+      "start_index": 497,
+      "first_frame": 498,
+      "last_frame": 508,
+      "samples": 11,
+      "point": "Naruto_left_5",
+      "support": "Naruto_left_5",
+      "start_xy_m": [
+        0.1494455337524414,
+        0.11768867075443268
+      ],
+      "tangent_radius_m": {
+        "max": 0.19022249089839882,
+        "peak_frame": 502,
+        "rms": 0.1902224724600127
+      },
+      "net_drift_m": 7.450580596923828e-08,
+      "slip_m": 2.2351741790771484e-07,
+      "excursion_m": {
+        "max": 7.450580596923828e-08,
+        "peak_frame": 508,
+        "rms": 2.79678848955612e-08
+      },
+      "normal_min_m": -2.980232238769531e-07,
+      "normal_max_m": 1.0132789611816406e-06,
+      "normal_abs_m": {
+        "max": 1.0132789611816406e-06,
+        "peak_frame": 502,
+        "rms": 4.688110356310216e-07
+      }
+    },
+    {
+      "start_index": 502,
+      "first_frame": 503,
+      "last_frame": 512,
+      "samples": 10,
+      "point": "Madara_left_5",
+      "support": "Madara_left_5",
+      "start_xy_m": [
+        0.15873336791992188,
+        0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.20204439549062445,
+        "peak_frame": 503,
+        "rms": 0.20204432056674
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 504,
+        "rms": 3.015782985847835e-07
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 8.344650268554688e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 507,
+        "rms": 5.604104649325923e-07
+      }
+    },
+    {
+      "start_index": 529,
+      "first_frame": 530,
+      "last_frame": 537,
+      "samples": 8,
+      "point": "Sasuke_palm_6",
+      "support": "Sasuke_palm_6",
+      "start_xy_m": [
+        0.14511585235595703,
+        -0.2559995651245117
+      ],
+      "tangent_radius_m": {
+        "max": 0.29427007362330454,
+        "peak_frame": 531,
+        "rms": 0.2942695101734064
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 5.163396417973609e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 531,
+        "rms": 5.840038639982171e-07
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 533,
+        "rms": 2.9200193199910854e-07
+      }
+    },
+    {
+      "start_index": 537,
+      "first_frame": 538,
+      "last_frame": 544,
+      "samples": 7,
+      "point": "Naruto_palm_6",
+      "support": "Naruto_palm_6",
+      "start_xy_m": [
+        0.14475727081298828,
+        -0.25599998235702515
+      ],
+      "tangent_radius_m": {
+        "max": 0.29409348904708194,
+        "peak_frame": 541,
+        "rms": 0.2940929788664791
+      },
+      "net_drift_m": 2.9802322387695312e-08,
+      "slip_m": 4.223161058884765e-06,
+      "excursion_m": {
+        "max": 9.610960183499514e-07,
+        "peak_frame": 542,
+        "rms": 5.183988939754605e-07
+      },
+      "normal_min_m": -3.91155481338501e-07,
+      "normal_max_m": 4.731118679046631e-07,
+      "normal_abs_m": {
+        "max": 4.731118679046631e-07,
+        "peak_frame": 542,
+        "rms": 3.1703136584183354e-07
+      }
+    },
+    {
+      "start_index": 540,
+      "first_frame": 541,
+      "last_frame": 547,
+      "samples": 7,
+      "point": "Madara_palm_6",
+      "support": "Madara_palm_6",
+      "start_xy_m": [
+        0.14673137664794922,
+        -0.2560000419616699
+      ],
+      "tangent_radius_m": {
+        "max": 0.29507015817628734,
+        "peak_frame": 542,
+        "rms": 0.295069624835694
+      },
+      "net_drift_m": 9.830249847454215e-07,
+      "slip_m": 5.0067901611328125e-06,
+      "excursion_m": {
+        "max": 9.830249847454215e-07,
+        "peak_frame": 547,
+        "rms": 7.320875869548211e-07
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 546,
+        "rms": 2.588320485791251e-07
+      }
+    },
+    {
+      "start_index": 554,
+      "first_frame": 555,
+      "last_frame": 564,
+      "samples": 10,
+      "point": "Raikage_palm_6",
+      "support": "Raikage_palm_6",
+      "start_xy_m": [
+        0.14942264556884766,
+        -0.2560000419616699
+      ],
+      "tangent_radius_m": {
+        "max": 0.2964176673127944,
+        "peak_frame": 557,
+        "rms": 0.29641723464294223
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 557,
+        "rms": 3.015782985847835e-07
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 560,
+        "rms": 3.371747880871523e-07
+      }
+    },
+    {
+      "start_index": 558,
+      "first_frame": 559,
+      "last_frame": 566,
+      "samples": 8,
+      "point": "Sasuke_left_7",
+      "support": "Sasuke_left_7",
+      "start_xy_m": [
+        0.15113544464111328,
+        0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.19237291645855048,
+        "peak_frame": 559,
+        "rms": 0.19237197990769808
+      },
+      "net_drift_m": 9.5367431640625e-07,
+      "slip_m": 4.76837158203125e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 562,
+        "rms": 1.3486991523486091e-06
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 559,
+        "rms": 5.591411304263389e-07
+      }
+    },
+    {
+      "start_index": 565,
+      "first_frame": 566,
+      "last_frame": 572,
+      "samples": 7,
+      "point": "Naruto_left_7",
+      "support": "Naruto_left_7",
+      "start_xy_m": [
+        0.1494455337524414,
+        0.11768864095211029
+      ],
+      "tangent_radius_m": {
+        "max": 0.19022251394638792,
+        "peak_frame": 571,
+        "rms": 0.1902224665333894
+      },
+      "net_drift_m": 7.450580596923828e-09,
+      "slip_m": 2.0116567611694336e-07,
+      "excursion_m": {
+        "max": 8.940696716308594e-08,
+        "peak_frame": 571,
+        "rms": 3.4489486358037275e-08
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 5.364418029785156e-07,
+      "normal_abs_m": {
+        "max": 5.364418029785156e-07,
+        "peak_frame": 571,
+        "rms": 3.2956263815272923e-07
+      }
+    },
+    {
+      "start_index": 566,
+      "first_frame": 567,
+      "last_frame": 572,
+      "samples": 6,
+      "point": "Madara_left_7",
+      "support": "Madara_left_7",
+      "start_xy_m": [
+        0.15873336791992188,
+        0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.20204439549062445,
+        "peak_frame": 567,
+        "rms": 0.20204439549062445
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 567,
+        "rms": 0.0
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 2.980232238769531e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 569,
+        "rms": 2.990149844346923e-07
+      }
+    },
+    {
+      "start_index": 585,
+      "first_frame": 586,
+      "last_frame": 592,
+      "samples": 7,
+      "point": "Sasuke_right_8",
+      "support": "Sasuke_right_8",
+      "start_xy_m": [
+        0.1470661163330078,
+        -0.0872812271118164
+      ],
+      "tangent_radius_m": {
+        "max": 0.1710159500731387,
+        "peak_frame": 586,
+        "rms": 0.1710150127994751
+      },
+      "net_drift_m": 1.9073486328125e-06,
+      "slip_m": 5.7220458984375e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 588,
+        "rms": 1.4418200416916931e-06
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 592,
+        "rms": 5.977470116882407e-07
+      }
+    },
+    {
+      "start_index": 586,
+      "first_frame": 587,
+      "last_frame": 591,
+      "samples": 5,
+      "point": "Madara_right_8",
+      "support": "Madara_right_8",
+      "start_xy_m": [
+        0.1544647216796875,
+        -0.09168863296508789
+      ],
+      "tangent_radius_m": {
+        "max": 0.17962946556280607,
+        "peak_frame": 589,
+        "rms": 0.1796281534352224
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.814697265625e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 589,
+        "rms": 8.529922399520072e-07
+      },
+      "normal_min_m": -8.940696716308594e-07,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 589,
+        "rms": 7.132661486459537e-07
+      }
+    },
+    {
+      "start_index": 587,
+      "first_frame": 588,
+      "last_frame": 593,
+      "samples": 6,
+      "point": "Naruto_right_8",
+      "support": "Naruto_right_8",
+      "start_xy_m": [
+        0.14542198181152344,
+        -0.08630217611789703
+      ],
+      "tangent_radius_m": {
+        "max": 0.1691039696906076,
+        "peak_frame": 592,
+        "rms": 0.16910266365167584
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.973242448280505e-06,
+      "excursion_m": {
+        "max": 1.9110702922202824e-06,
+        "peak_frame": 592,
+        "rms": 7.811392797280048e-07
+      },
+      "normal_min_m": -1.2516975402832031e-06,
+      "normal_max_m": 1.0132789611816406e-06,
+      "normal_abs_m": {
+        "max": 1.2516975402832031e-06,
+        "peak_frame": 590,
+        "rms": 7.704539206421868e-07
+      }
+    },
+    {
+      "start_index": 587,
+      "first_frame": 588,
+      "last_frame": 594,
+      "samples": 7,
+      "point": "Raikage_left_7",
+      "support": "Raikage_left_7",
+      "start_xy_m": [
+        0.17139720916748047,
+        0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.21816497262295734,
+        "peak_frame": 590,
+        "rms": 0.21816443745202826
+      },
+      "net_drift_m": 9.5367431640625e-07,
+      "slip_m": 2.86102294921875e-06,
+      "excursion_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 590,
+        "rms": 5.097603643654335e-07
+      },
+      "normal_min_m": -5.960464477539062e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 591,
+        "rms": 4.321703754305676e-07
+      }
+    },
+    {
+      "start_index": 605,
+      "first_frame": 606,
+      "last_frame": 610,
+      "samples": 5,
+      "point": "Madara_left_9",
+      "support": "Madara_left_9",
+      "start_xy_m": [
+        0.15227127075195312,
+        0.16583561897277832
+      ],
+      "tangent_radius_m": {
+        "max": 0.22514140526695528,
+        "peak_frame": 608,
+        "rms": 0.22514042051615574
+      },
+      "net_drift_m": 1.922192036699903e-06,
+      "slip_m": 5.795590639003246e-06,
+      "excursion_m": {
+        "max": 1.922192036699903e-06,
+        "peak_frame": 608,
+        "rms": 1.2203678028173185e-06
+      },
+      "normal_min_m": -1.6093254089355469e-06,
+      "normal_max_m": 1.430511474609375e-06,
+      "normal_abs_m": {
+        "max": 1.6093254089355469e-06,
+        "peak_frame": 609,
+        "rms": 1.2077848469472888e-06
+      }
+    },
+    {
+      "start_index": 607,
+      "first_frame": 608,
+      "last_frame": 612,
+      "samples": 5,
+      "point": "Raikage_right_8",
+      "support": "Raikage_right_8",
+      "start_xy_m": [
+        0.1667957305908203,
+        -0.09903764724731445
+      ],
+      "tangent_radius_m": {
+        "max": 0.1939842972883743,
+        "peak_frame": 612,
+        "rms": 0.19398298526257418
+      },
+      "net_drift_m": 1.9073486328125e-06,
+      "slip_m": 1.9073486328125e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 612,
+        "rms": 8.529922399520072e-07
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 5.960464477539062e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 610,
+        "rms": 6.148241500009359e-07
+      }
+    },
+    {
+      "start_index": 607,
+      "first_frame": 608,
+      "last_frame": 613,
+      "samples": 6,
+      "point": "Naruto_left_9",
+      "support": "Naruto_left_9",
+      "start_xy_m": [
+        0.14336585998535156,
+        0.15612423419952393
+      ],
+      "tangent_radius_m": {
+        "max": 0.2119635933956344,
+        "peak_frame": 612,
+        "rms": 0.21196345437111144
+      },
+      "net_drift_m": 3.5762786865234375e-07,
+      "slip_m": 8.344650268554688e-07,
+      "excursion_m": {
+        "max": 3.5762786865234375e-07,
+        "peak_frame": 613,
+        "rms": 1.869091165286976e-07
+      },
+      "normal_min_m": -9.238719940185547e-07,
+      "normal_max_m": 7.748603820800781e-07,
+      "normal_abs_m": {
+        "max": 9.238719940185547e-07,
+        "peak_frame": 609,
+        "rms": 5.608593320169158e-07
+      }
+    },
+    {
+      "start_index": 612,
+      "first_frame": 613,
+      "last_frame": 619,
+      "samples": 7,
+      "point": "Sasuke_left_9",
+      "support": "Sasuke_left_9",
+      "start_xy_m": [
+        0.14498519897460938,
+        0.15788936614990234
+      ],
+      "tangent_radius_m": {
+        "max": 0.21435895097925114,
+        "peak_frame": 613,
+        "rms": 0.21435895097925114
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 613,
+        "rms": 0.0
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 1.430511474609375e-06,
+      "normal_abs_m": {
+        "max": 1.430511474609375e-06,
+        "peak_frame": 616,
+        "rms": 6.498195112888783e-07
+      }
+    },
+    {
+      "start_index": 623,
+      "first_frame": 624,
+      "last_frame": 627,
+      "samples": 4,
+      "point": "Raikage_left_9",
+      "support": "Raikage_left_9",
+      "start_xy_m": [
+        0.16441726684570312,
+        0.17908000946044922
+      ],
+      "tangent_radius_m": {
+        "max": 0.243110442855435,
+        "peak_frame": 624,
+        "rms": 0.24311035504359163
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 626,
+        "rms": 2.384185791015625e-07
+      },
+      "normal_min_m": -1.5497207641601562e-06,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 1.5497207641601562e-06,
+        "peak_frame": 626,
+        "rms": 1.0027053261554672e-06
+      }
+    },
+    {
+      "start_index": 625,
+      "first_frame": 626,
+      "last_frame": 630,
+      "samples": 5,
+      "point": "Madara_right_10",
+      "support": "Madara_right_10",
+      "start_xy_m": [
+        0.1578083038330078,
+        -0.10928750038146973
+      ],
+      "tangent_radius_m": {
+        "max": 0.19195642893812806,
+        "peak_frame": 628,
+        "rms": 0.19195634749400667
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 7.152557373046875e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 628,
+        "rms": 1.5078914929239175e-07
+      },
+      "normal_min_m": -6.556510925292969e-07,
+      "normal_max_m": 8.940696716308594e-07,
+      "normal_abs_m": {
+        "max": 8.940696716308594e-07,
+        "peak_frame": 628,
+        "rms": 6.425148476701672e-07
+      }
+    },
+    {
+      "start_index": 627,
+      "first_frame": 628,
+      "last_frame": 632,
+      "samples": 5,
+      "point": "Naruto_right_10",
+      "support": "Naruto_right_10",
+      "start_xy_m": [
+        0.1485767364501953,
+        -0.10293042659759521
+      ],
+      "tangent_radius_m": {
+        "max": 0.18074766757486452,
+        "peak_frame": 628,
+        "rms": 0.18074766757486452
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 628,
+        "rms": 0.0
+      },
+      "normal_min_m": 5.960464477539063e-08,
+      "normal_max_m": 7.748603820800781e-07,
+      "normal_abs_m": {
+        "max": 7.748603820800781e-07,
+        "peak_frame": 631,
+        "rms": 5.456348653481392e-07
+      }
+    },
+    {
+      "start_index": 637,
+      "first_frame": 638,
+      "last_frame": 644,
+      "samples": 7,
+      "point": "Sasuke_right_10",
+      "support": "Sasuke_right_10",
+      "start_xy_m": [
+        0.15025711059570312,
+        -0.10408687591552734
+      ],
+      "tangent_radius_m": {
+        "max": 0.1827890866858595,
+        "peak_frame": 639,
+        "rms": 0.1827886387146566
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.814697265625e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 639,
+        "rms": 1.6120038122721035e-06
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 638,
+        "rms": 6.803439125142158e-07
+      }
+    },
+    {
+      "start_index": 638,
+      "first_frame": 639,
+      "last_frame": 641,
+      "samples": 3,
+      "point": "Raikage_right_10",
+      "support": "Raikage_right_10",
+      "start_xy_m": [
+        0.17039108276367188,
+        -0.11794900894165039
+      ],
+      "tangent_radius_m": {
+        "max": 0.20723224237763258,
+        "peak_frame": 640,
+        "rms": 0.20723206144501374
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 640,
+        "rms": 2.7530206164819037e-07
+      },
+      "normal_min_m": -1.5497207641601562e-06,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 1.5497207641601562e-06,
+        "peak_frame": 639,
+        "rms": 9.854314142574664e-07
+      }
+    },
+    {
+      "start_index": 666,
+      "first_frame": 667,
+      "last_frame": 670,
+      "samples": 4,
+      "point": "Raikage_left_12",
+      "support": "Raikage_left_12",
+      "start_xy_m": [
+        0.1563129425048828,
+        0.07141590118408203
+      ],
+      "tangent_radius_m": {
+        "max": 0.1718544935009538,
+        "peak_frame": 667,
+        "rms": 0.17185405978835727
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.814697265625e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 669,
+        "rms": 9.5367431640625e-07
+      },
+      "normal_min_m": -1.1920928955078125e-06,
+      "normal_max_m": 0.0,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 669,
+        "rms": 6.419616707723741e-07
+      }
+    },
+    {
+      "start_index": 667,
+      "first_frame": 668,
+      "last_frame": 673,
+      "samples": 6,
+      "point": "Naruto_left_12",
+      "support": "Naruto_left_12",
+      "start_xy_m": [
+        0.1362781524658203,
+        0.062235236167907715
+      ],
+      "tangent_radius_m": {
+        "max": 0.14981832750771273,
+        "peak_frame": 670,
+        "rms": 0.14981668154227887
+      },
+      "net_drift_m": 1.946299298674547e-06,
+      "slip_m": 1.0378729163351824e-05,
+      "excursion_m": {
+        "max": 1.9524501984309195e-06,
+        "peak_frame": 670,
+        "rms": 1.3863152853858513e-06
+      },
+      "normal_min_m": -1.5273690223693848e-06,
+      "normal_max_m": 1.4565885066986084e-06,
+      "normal_abs_m": {
+        "max": 1.5273690223693848e-06,
+        "peak_frame": 671,
+        "rms": 9.759557133052836e-07
+      }
+    },
+    {
+      "start_index": 669,
+      "first_frame": 670,
+      "last_frame": 677,
+      "samples": 8,
+      "point": "Madara_left_12",
+      "support": "Madara_left_12",
+      "start_xy_m": [
+        0.14475440979003906,
+        0.06611824035644531
+      ],
+      "tangent_radius_m": {
+        "max": 0.1591415866047436,
+        "peak_frame": 673,
+        "rms": 0.15914127068333064
+      },
+      "net_drift_m": 1.922192036699903e-06,
+      "slip_m": 4.0531158447265625e-06,
+      "excursion_m": {
+        "max": 1.966049969490843e-06,
+        "peak_frame": 672,
+        "rms": 1.8000207985092995e-06
+      },
+      "normal_min_m": -8.344650268554688e-07,
+      "normal_max_m": 9.5367431640625e-07,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 673,
+        "rms": 6.286806794920262e-07
+      }
+    },
+    {
+      "start_index": 678,
+      "first_frame": 679,
+      "last_frame": 684,
+      "samples": 6,
+      "point": "Sasuke_left_12",
+      "support": "Sasuke_left_12",
+      "start_xy_m": [
+        0.1378192901611328,
+        0.06294059753417969
+      ],
+      "tangent_radius_m": {
+        "max": 0.15151170122815683,
+        "peak_frame": 681,
+        "rms": 0.15151076771307673
+      },
+      "net_drift_m": 2.132480599880018e-06,
+      "slip_m": 5.947177865505018e-06,
+      "excursion_m": {
+        "max": 2.132480599880018e-06,
+        "peak_frame": 680,
+        "rms": 1.6052730780223336e-06
+      },
+      "normal_min_m": -4.76837158203125e-07,
+      "normal_max_m": 2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 683,
+        "rms": 3.0779706209559574e-07
+      }
+    },
+    {
+      "start_index": 680,
+      "first_frame": 681,
+      "last_frame": 684,
+      "samples": 4,
+      "point": "Raikage_right_13",
+      "support": "Raikage_right_13",
+      "start_xy_m": [
+        0.15604400634765625,
+        -0.1991262435913086
+      ],
+      "tangent_radius_m": {
+        "max": 0.2529841750066841,
+        "peak_frame": 681,
+        "rms": 0.25298408117601656
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 682,
+        "rms": 2.384185791015625e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 683,
+        "rms": 3.5762786865234375e-07
+      }
+    },
+    {
+      "start_index": 688,
+      "first_frame": 689,
+      "last_frame": 693,
+      "samples": 5,
+      "point": "Naruto_right_13",
+      "support": "Naruto_right_13",
+      "start_xy_m": [
+        0.13607406616210938,
+        -0.17359033226966858
+      ],
+      "tangent_radius_m": {
+        "max": 0.22056694138734345,
+        "peak_frame": 691,
+        "rms": 0.22056683818544617
+      },
+      "net_drift_m": 5.960464477539063e-08,
+      "slip_m": 1.1324882507324219e-06,
+      "excursion_m": {
+        "max": 4.172325134277344e-07,
+        "peak_frame": 692,
+        "rms": 1.922192036699903e-07
+      },
+      "normal_min_m": -8.456408977508545e-07,
+      "normal_max_m": 6.258487701416016e-07,
+      "normal_abs_m": {
+        "max": 8.456408977508545e-07,
+        "peak_frame": 692,
+        "rms": 5.566984877013672e-07
+      }
+    },
+    {
+      "start_index": 694,
+      "first_frame": 695,
+      "last_frame": 700,
+      "samples": 6,
+      "point": "Madara_right_13",
+      "support": "Madara_right_13",
+      "start_xy_m": [
+        0.14452552795410156,
+        -0.18439245223999023
+      ],
+      "tangent_radius_m": {
+        "max": 0.23428250595961841,
+        "peak_frame": 696,
+        "rms": 0.23428247468497015
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 2.384185791015625e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 696,
+        "rms": 2.1764538983709261e-07
+      },
+      "normal_min_m": 0.0,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 697,
+        "rms": 4.6169559314339364e-07
+      }
+    },
+    {
+      "start_index": 695,
+      "first_frame": 696,
+      "last_frame": 699,
+      "samples": 4,
+      "point": "Raikage_left_14",
+      "support": "Raikage_left_14",
+      "start_xy_m": [
+        0.1675128936767578,
+        0.10178661346435547
+      ],
+      "tangent_radius_m": {
+        "max": 0.196016477206678,
+        "peak_frame": 698,
+        "rms": 0.19601547649040268
+      },
+      "net_drift_m": 3.814697265625e-06,
+      "slip_m": 4.76837158203125e-06,
+      "excursion_m": {
+        "max": 3.844384073399806e-06,
+        "peak_frame": 698,
+        "rms": 3.3122167562126646e-06
+      },
+      "normal_min_m": -1.1920928955078125e-06,
+      "normal_max_m": 0.0,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 698,
+        "rms": 6.419616707723741e-07
+      }
+    },
+    {
+      "start_index": 695,
+      "first_frame": 696,
+      "last_frame": 700,
+      "samples": 5,
+      "point": "Sasuke_right_13",
+      "support": "Sasuke_right_13",
+      "start_xy_m": [
+        0.13761138916015625,
+        -0.1755542755126953
+      ],
+      "tangent_radius_m": {
+        "max": 0.22306215059216844,
+        "peak_frame": 697,
+        "rms": 0.22306144457802973
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 4.8270729187095935e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 697,
+        "rms": 1.2434391794591234e-06
+      },
+      "normal_min_m": -1.1920928955078125e-06,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 697,
+        "rms": 9.047348957543504e-07
+      }
+    },
+    {
+      "start_index": 707,
+      "first_frame": 708,
+      "last_frame": 713,
+      "samples": 6,
+      "point": "Naruto_left_14",
+      "support": "Naruto_left_14",
+      "start_xy_m": [
+        0.14607810974121094,
+        0.08884292840957642
+      ],
+      "tangent_radius_m": {
+        "max": 0.1709733314700114,
+        "peak_frame": 708,
+        "rms": 0.17097326952529326
+      },
+      "net_drift_m": 1.1920928955078125e-07,
+      "slip_m": 3.5762786865234375e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 709,
+        "rms": 1.3765103082409519e-07
+      },
+      "normal_min_m": -2.8312206268310547e-07,
+      "normal_max_m": 1.8440186977386475e-06,
+      "normal_abs_m": {
+        "max": 1.8440186977386475e-06,
+        "peak_frame": 709,
+        "rms": 9.801809139162657e-07
+      }
+    },
+    {
+      "start_index": 711,
+      "first_frame": 712,
+      "last_frame": 714,
+      "samples": 3,
+      "point": "Sasuke_left_14",
+      "support": "Sasuke_left_14",
+      "start_xy_m": [
+        0.14772987365722656,
+        0.08983945846557617
+      ],
+      "tangent_radius_m": {
+        "max": 0.17290241140067453,
+        "peak_frame": 712,
+        "rms": 0.17290241140067453
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 712,
+        "rms": 0.0
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 4.76837158203125e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 713,
+        "rms": 6.456405643332767e-07
+      }
+    },
+    {
+      "start_index": 711,
+      "first_frame": 712,
+      "last_frame": 716,
+      "samples": 5,
+      "point": "Raikage_right_15",
+      "support": "Raikage_right_15",
+      "start_xy_m": [
+        0.17055892944335938,
+        -0.11953878402709961
+      ],
+      "tangent_radius_m": {
+        "max": 0.2082783457288405,
+        "peak_frame": 712,
+        "rms": 0.20827750202086703
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 7.688095867928344e-06,
+      "excursion_m": {
+        "max": 1.966049969490843e-06,
+        "peak_frame": 713,
+        "rms": 1.2794883599280108e-06
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 712,
+        "rms": 7.309775217416712e-07
+      }
+    },
+    {
+      "start_index": 717,
+      "first_frame": 718,
+      "last_frame": 722,
+      "samples": 5,
+      "point": "Madara_left_14",
+      "support": "Madara_left_14",
+      "start_xy_m": [
+        0.1551513671875,
+        0.09432244300842285
+      ],
+      "tangent_radius_m": {
+        "max": 0.18157276776881393,
+        "peak_frame": 718,
+        "rms": 0.18157178989070055
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 3.814697265625e-06,
+      "excursion_m": {
+        "max": 1.9073486328125e-06,
+        "peak_frame": 719,
+        "rms": 1.4774258980588596e-06
+      },
+      "normal_min_m": -5.960464477539062e-07,
+      "normal_max_m": 1.3113021850585938e-06,
+      "normal_abs_m": {
+        "max": 1.3113021850585938e-06,
+        "peak_frame": 719,
+        "rms": 8.378640838053502e-07
+      }
+    },
+    {
+      "start_index": 725,
+      "first_frame": 726,
+      "last_frame": 730,
+      "samples": 5,
+      "point": "Sasuke_right_15",
+      "support": "Sasuke_right_15",
+      "start_xy_m": [
+        0.15038490295410156,
+        -0.10532236099243164
+      ],
+      "tangent_radius_m": {
+        "max": 0.18360008833889677,
+        "peak_frame": 727,
+        "rms": 0.18359972117121212
+      },
+      "net_drift_m": 1.966049969490843e-06,
+      "slip_m": 2.384185791015625e-06,
+      "excursion_m": {
+        "max": 1.966049969490843e-06,
+        "peak_frame": 730,
+        "rms": 1.7192608239479013e-06
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 726,
+        "rms": 3.693564745147149e-07
+      }
+    },
+    {
+      "start_index": 727,
+      "first_frame": 728,
+      "last_frame": 732,
+      "samples": 5,
+      "point": "Naruto_right_15",
+      "support": "Naruto_right_15",
+      "start_xy_m": [
+        0.14870452880859375,
+        -0.10413861274719238
+      ],
+      "tangent_radius_m": {
+        "max": 0.18154307354756222,
+        "peak_frame": 728,
+        "rms": 0.18154305987115676
+      },
+      "net_drift_m": 1.1920928955078125e-07,
+      "slip_m": 1.1920928955078125e-07,
+      "excursion_m": {
+        "max": 1.1920928955078125e-07,
+        "peak_frame": 732,
+        "rms": 5.331201499700045e-08
+      },
+      "normal_min_m": -3.5390257835388184e-07,
+      "normal_max_m": 1.3820827007293701e-06,
+      "normal_abs_m": {
+        "max": 1.3820827007293701e-06,
+        "peak_frame": 731,
+        "rms": 8.071183389343721e-07
+      }
+    },
+    {
+      "start_index": 737,
+      "first_frame": 738,
+      "last_frame": 742,
+      "samples": 5,
+      "point": "Madara_right_15",
+      "support": "Madara_right_15",
+      "start_xy_m": [
+        0.15795135498046875,
+        -0.11065053939819336
+      ],
+      "tangent_radius_m": {
+        "max": 0.19285285886297562,
+        "peak_frame": 742,
+        "rms": 0.19285246435453438
+      },
+      "net_drift_m": 2.384185791015625e-07,
+      "slip_m": 4.060559163542127e-06,
+      "excursion_m": {
+        "max": 1.9110702922202824e-06,
+        "peak_frame": 739,
+        "rms": 8.629303489138537e-07
+      },
+      "normal_min_m": -5.960464477539062e-07,
+      "normal_max_m": 5.960464477539062e-07,
+      "normal_abs_m": {
+        "max": 5.960464477539062e-07,
+        "peak_frame": 739,
+        "rms": 4.5860729364565243e-07
+      }
+    },
+    {
+      "start_index": 743,
+      "first_frame": 744,
+      "last_frame": 748,
+      "samples": 5,
+      "point": "Sasuke_left_16",
+      "support": "Sasuke_left_16",
+      "start_xy_m": [
+        0.14507293701171875,
+        0.15760087966918945
+      ],
+      "tangent_radius_m": {
+        "max": 0.21420596239532746,
+        "peak_frame": 744,
+        "rms": 0.21420589222934946
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 748,
+        "rms": 2.132480599880018e-07
+      },
+      "normal_min_m": -9.5367431640625e-07,
+      "normal_max_m": 0.0,
+      "normal_abs_m": {
+        "max": 9.5367431640625e-07,
+        "peak_frame": 745,
+        "rms": 7.152557373046875e-07
+      }
+    },
+    {
+      "start_index": 745,
+      "first_frame": 746,
+      "last_frame": 761,
+      "samples": 16,
+      "point": "Raikage_left_16",
+      "support": "Raikage_left_16",
+      "start_xy_m": [
+        0.16452789306640625,
+        0.17870855331420898
+      ],
+      "tangent_radius_m": {
+        "max": 0.24291186596073952,
+        "peak_frame": 746,
+        "rms": 0.24291146329912655
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 1.1444091796875e-05,
+      "excursion_m": {
+        "max": 3.844384073399806e-06,
+        "peak_frame": 756,
+        "rms": 1.0323827311807138e-06
+      },
+      "normal_min_m": -2.384185791015625e-06,
+      "normal_max_m": 1.430511474609375e-06,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-06,
+        "peak_frame": 756,
+        "rms": 1.2316690873963729e-06
+      }
+    },
+    {
+      "start_index": 746,
+      "first_frame": 747,
+      "last_frame": 751,
+      "samples": 5,
+      "point": "Naruto_left_16",
+      "support": "Naruto_left_16",
+      "start_xy_m": [
+        0.14344406127929688,
+        0.15584152936935425
+      ],
+      "tangent_radius_m": {
+        "max": 0.21181111800246794,
+        "peak_frame": 748,
+        "rms": 0.21180999691127117
+      },
+      "net_drift_m": 3.822140584440565e-06,
+      "slip_m": 1.15800499146807e-05,
+      "excursion_m": {
+        "max": 3.822140584440565e-06,
+        "peak_frame": 748,
+        "rms": 2.959177026726768e-06
+      },
+      "normal_min_m": -4.1350722312927246e-07,
+      "normal_max_m": 1.1883676052093506e-06,
+      "normal_abs_m": {
+        "max": 1.1883676052093506e-06,
+        "peak_frame": 747,
+        "rms": 8.547215655778469e-07
+      }
+    },
+    {
+      "start_index": 757,
+      "first_frame": 758,
+      "last_frame": 762,
+      "samples": 5,
+      "point": "Madara_left_16",
+      "support": "Madara_left_16",
+      "start_xy_m": [
+        0.15236282348632812,
+        0.16551661491394043
+      ],
+      "tangent_radius_m": {
+        "max": 0.2249698227951228,
+        "peak_frame": 759,
+        "rms": 0.22496754543397332
+      },
+      "net_drift_m": 4.76837158203125e-07,
+      "slip_m": 8.121118327084255e-06,
+      "excursion_m": {
+        "max": 3.822140584440565e-06,
+        "peak_frame": 759,
+        "rms": 1.7225639217556425e-06
+      },
+      "normal_min_m": -1.5497207641601562e-06,
+      "normal_max_m": -2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 1.5497207641601562e-06,
+        "peak_frame": 762,
+        "rms": 1.0433367007751973e-06
+      }
+    },
+    {
+      "start_index": 765,
+      "first_frame": 766,
+      "last_frame": 770,
+      "samples": 5,
+      "point": "Naruto_right_17",
+      "support": "Naruto_right_17",
+      "start_xy_m": [
+        0.14525985717773438,
+        -0.08562071621417999
+      ],
+      "tangent_radius_m": {
+        "max": 0.16861594899569315,
+        "peak_frame": 767,
+        "rms": 0.16861591872932974
+      },
+      "net_drift_m": 8.940696716308594e-08,
+      "slip_m": 1.4901161193847656e-07,
+      "excursion_m": {
+        "max": 8.940696716308594e-08,
+        "peak_frame": 769,
+        "rms": 5.8095421462112447e-08
+      },
+      "normal_min_m": -4.1350722312927246e-07,
+      "normal_max_m": 1.4901161193847656e-06,
+      "normal_abs_m": {
+        "max": 1.4901161193847656e-06,
+        "peak_frame": 766,
+        "rms": 8.274523036670426e-07
+      }
+    },
+    {
+      "start_index": 766,
+      "first_frame": 767,
+      "last_frame": 773,
+      "samples": 7,
+      "point": "Sasuke_right_17",
+      "support": "Sasuke_right_17",
+      "start_xy_m": [
+        0.14690017700195312,
+        -0.08658409118652344
+      ],
+      "tangent_radius_m": {
+        "max": 0.17052200084070612,
+        "peak_frame": 772,
+        "rms": 0.1705193767529074
+      },
+      "net_drift_m": 3.814697265625e-06,
+      "slip_m": 7.62939453125e-06,
+      "excursion_m": {
+        "max": 3.932099938981686e-06,
+        "peak_frame": 772,
+        "rms": 2.132480599880018e-06
+      },
+      "normal_min_m": -3.337860107421875e-06,
+      "normal_max_m": 9.5367431640625e-07,
+      "normal_abs_m": {
+        "max": 3.337860107421875e-06,
+        "peak_frame": 771,
+        "rms": 1.8067751216717916e-06
+      }
+    },
+    {
+      "start_index": 775,
+      "first_frame": 776,
+      "last_frame": 779,
+      "samples": 4,
+      "point": "Madara_right_17",
+      "support": "Madara_right_17",
+      "start_xy_m": [
+        0.1542816162109375,
+        -0.09091949462890625
+      ],
+      "tangent_radius_m": {
+        "max": 0.17907879538930624,
+        "peak_frame": 777,
+        "rms": 0.17907873486586806
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 4.76837158203125e-07,
+      "excursion_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 777,
+        "rms": 1.6858739404357614e-07
+      },
+      "normal_min_m": -7.152557373046875e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 776,
+        "rms": 5.623090941939713e-07
+      }
+    },
+    {
+      "start_index": 779,
+      "first_frame": 780,
+      "last_frame": 783,
+      "samples": 4,
+      "point": "Raikage_right_17",
+      "support": "Raikage_right_17",
+      "start_xy_m": [
+        0.16658782958984375,
+        -0.09814167022705078
+      ],
+      "tangent_radius_m": {
+        "max": 0.19334759476758434,
+        "peak_frame": 780,
+        "rms": 0.19334759476758434
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 780,
+        "rms": 0.0
+      },
+      "normal_min_m": -2.384185791015625e-06,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-06,
+        "peak_frame": 780,
+        "rms": 1.338120956459263e-06
+      }
+    },
+    {
+      "start_index": 784,
+      "first_frame": 785,
+      "last_frame": 789,
+      "samples": 5,
+      "point": "Naruto_left_18",
+      "support": "Naruto_left_18",
+      "start_xy_m": [
+        0.149444580078125,
+        0.11828482896089554
+      ],
+      "tangent_radius_m": {
+        "max": 0.19059120638997107,
+        "peak_frame": 788,
+        "rms": 0.19059116292450493
+      },
+      "net_drift_m": 8.195638656616211e-08,
+      "slip_m": 2.905726432800293e-07,
+      "excursion_m": {
+        "max": 1.043081283569336e-07,
+        "peak_frame": 788,
+        "rms": 7.590821759074943e-08
+      },
+      "normal_min_m": -1.1958181858062744e-06,
+      "normal_max_m": 2.816319465637207e-06,
+      "normal_abs_m": {
+        "max": 2.816319465637207e-06,
+        "peak_frame": 786,
+        "rms": 1.560813058286266e-06
+      }
+    },
+    {
+      "start_index": 787,
+      "first_frame": 788,
+      "last_frame": 792,
+      "samples": 5,
+      "point": "Sasuke_left_18",
+      "support": "Sasuke_left_18",
+      "start_xy_m": [
+        0.15113067626953125,
+        0.1196279525756836
+      ],
+      "tangent_radius_m": {
+        "max": 0.1927467985392646,
+        "peak_frame": 788,
+        "rms": 0.19274620033332754
+      },
+      "net_drift_m": 3.814697265625e-06,
+      "slip_m": 3.814697265625e-06,
+      "excursion_m": {
+        "max": 3.814697265625e-06,
+        "peak_frame": 792,
+        "rms": 1.7059844799040143e-06
+      },
+      "normal_min_m": -2.384185791015625e-06,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-06,
+        "peak_frame": 792,
+        "rms": 1.3231694150458916e-06
+      }
+    },
+    {
+      "start_index": 791,
+      "first_frame": 792,
+      "last_frame": 795,
+      "samples": 4,
+      "point": "Madara_left_18",
+      "support": "Madara_left_18",
+      "start_xy_m": [
+        0.15872955322265625,
+        0.12567520141601562
+      ],
+      "tangent_radius_m": {
+        "max": 0.2024613500617343,
+        "peak_frame": 793,
+        "rms": 0.2024604913744624
+      },
+      "net_drift_m": 3.814697265625e-06,
+      "slip_m": 4.060559163542127e-06,
+      "excursion_m": {
+        "max": 3.822140584440565e-06,
+        "peak_frame": 793,
+        "rms": 3.305774837461006e-06
+      },
+      "normal_min_m": -2.5033950805664062e-06,
+      "normal_max_m": 2.0265579223632812e-06,
+      "normal_abs_m": {
+        "max": 2.5033950805664062e-06,
+        "peak_frame": 794,
+        "rms": 1.8801463002666837e-06
+      }
+    },
+    {
+      "start_index": 794,
+      "first_frame": 795,
+      "last_frame": 798,
+      "samples": 4,
+      "point": "Raikage_left_18",
+      "support": "Raikage_left_18",
+      "start_xy_m": [
+        0.17139816284179688,
+        0.13576030731201172
+      ],
+      "tangent_radius_m": {
+        "max": 0.21865113934837072,
+        "peak_frame": 797,
+        "rms": 0.21865091729702713
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 9.5367431640625e-07,
+      "excursion_m": {
+        "max": 4.76837158203125e-07,
+        "peak_frame": 797,
+        "rms": 2.384185791015625e-07
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": 2.86102294921875e-06,
+      "normal_abs_m": {
+        "max": 2.86102294921875e-06,
+        "peak_frame": 797,
+        "rms": 1.440411326121637e-06
+      }
+    },
+    {
+      "start_index": 817,
+      "first_frame": 818,
+      "last_frame": 840,
+      "samples": 23,
+      "point": "Naruto_right_19",
+      "support": "Naruto_right_19",
+      "start_xy_m": [
+        0.24845504760742188,
+        -0.1176886260509491
+      ],
+      "tangent_radius_m": {
+        "max": 0.2749191215309812,
+        "peak_frame": 818,
+        "rms": 0.2749191215309812
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 818,
+        "rms": 0.0
+      },
+      "normal_min_m": 1.0058283805847168e-07,
+      "normal_max_m": 1.0058283805847168e-07,
+      "normal_abs_m": {
+        "max": 1.0058283805847168e-07,
+        "peak_frame": 818,
+        "rms": 1.0058283805847168e-07
+      }
+    },
+    {
+      "start_index": 818,
+      "first_frame": 819,
+      "last_frame": 840,
+      "samples": 22,
+      "point": "Sasuke_right_19",
+      "support": "Sasuke_right_19",
+      "start_xy_m": [
+        0.25125885009765625,
+        -0.1190185546875
+      ],
+      "tangent_radius_m": {
+        "max": 0.27802234822455896,
+        "peak_frame": 819,
+        "rms": 0.27802234822455896
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 819,
+        "rms": 0.0
+      },
+      "normal_min_m": -2.384185791015625e-07,
+      "normal_max_m": -2.384185791015625e-07,
+      "normal_abs_m": {
+        "max": 2.384185791015625e-07,
+        "peak_frame": 819,
+        "rms": 2.384185791015625e-07
+      }
+    },
+    {
+      "start_index": 819,
+      "first_frame": 820,
+      "last_frame": 840,
+      "samples": 21,
+      "point": "Madara_right_19",
+      "support": "Madara_right_19",
+      "start_xy_m": [
+        0.26389312744140625,
+        -0.12500262260437012
+      ],
+      "tangent_radius_m": {
+        "max": 0.2920021204867815,
+        "peak_frame": 820,
+        "rms": 0.2920021204867815
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 820,
+        "rms": 0.0
+      },
+      "normal_min_m": 7.152557373046875e-07,
+      "normal_max_m": 7.152557373046875e-07,
+      "normal_abs_m": {
+        "max": 7.152557373046875e-07,
+        "peak_frame": 820,
+        "rms": 7.152557373046875e-07
+      }
+    },
+    {
+      "start_index": 820,
+      "first_frame": 821,
+      "last_frame": 840,
+      "samples": 20,
+      "point": "Raikage_right_19",
+      "support": "Raikage_right_19",
+      "start_xy_m": [
+        0.2849464416503906,
+        -0.13497638702392578
+      ],
+      "tangent_radius_m": {
+        "max": 0.31529842952868015,
+        "peak_frame": 821,
+        "rms": 0.31529842952868015
+      },
+      "net_drift_m": 0.0,
+      "slip_m": 0.0,
+      "excursion_m": {
+        "max": 0.0,
+        "peak_frame": 821,
+        "rms": 0.0
+      },
+      "normal_min_m": 1.1920928955078125e-06,
+      "normal_max_m": 1.1920928955078125e-06,
+      "normal_abs_m": {
+        "max": 1.1920928955078125e-06,
+        "peak_frame": 821,
+        "rms": 1.1920928955078125e-06
+      }
+    }
+  ],
+  "flights": [],
+  "rotations": [
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Spine",
+      "step_deg": {
+        "max": 4.495862467186525,
+        "peak_frame": 559,
+        "rms": 2.0298390913118314
+      },
+      "peak_speed_deg_s": 269.7517480311915
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Arm.L",
+      "step_deg": {
+        "max": 11.28329396216612,
+        "peak_frame": 175,
+        "rms": 4.918188264557643
+      },
+      "peak_speed_deg_s": 676.9976377299672
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Fore.L",
+      "step_deg": {
+        "max": 7.37203045053315,
+        "peak_frame": 676,
+        "rms": 2.6735538349645624
+      },
+      "peak_speed_deg_s": 442.321827031989
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Arm.R",
+      "step_deg": {
+        "max": 16.03194469632557,
+        "peak_frame": 529,
+        "rms": 5.119540847133286
+      },
+      "peak_speed_deg_s": 961.9166817795342
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Fore.R",
+      "step_deg": {
+        "max": 20.43045131283132,
+        "peak_frame": 548,
+        "rms": 3.000502986029913
+      },
+      "peak_speed_deg_s": 1225.827078769879
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Thigh.L",
+      "step_deg": {
+        "max": 28.14022922097168,
+        "peak_frame": 797,
+        "rms": 6.957591223052341
+      },
+      "peak_speed_deg_s": 1688.4137532583009
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Calf.L",
+      "step_deg": {
+        "max": 29.02032624641274,
+        "peak_frame": 796,
+        "rms": 7.213066583460954
+      },
+      "peak_speed_deg_s": 1741.2195747847643
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Thigh.R",
+      "step_deg": {
+        "max": 17.9223657798406,
+        "peak_frame": 750,
+        "rms": 6.49356186690879
+      },
+      "peak_speed_deg_s": 1075.341946790436
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Naruto/Calf.R",
+      "step_deg": {
+        "max": 22.807779280183066,
+        "peak_frame": 167,
+        "rms": 6.922238401302922
+      },
+      "peak_speed_deg_s": 1368.466756810984
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Spine",
+      "step_deg": {
+        "max": 5.0315095642307535,
+        "peak_frame": 560,
+        "rms": 2.0886976834512696
+      },
+      "peak_speed_deg_s": 301.8905738538452
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Arm.L",
+      "step_deg": {
+        "max": 12.482055529142068,
+        "peak_frame": 42,
+        "rms": 4.86530600181148
+      },
+      "peak_speed_deg_s": 748.9233317485241
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Fore.L",
+      "step_deg": {
+        "max": 7.414346091230219,
+        "peak_frame": 575,
+        "rms": 2.7566202347033157
+      },
+      "peak_speed_deg_s": 444.86076547381316
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Arm.R",
+      "step_deg": {
+        "max": 16.981004794027395,
+        "peak_frame": 533,
+        "rms": 5.20797861533826
+      },
+      "peak_speed_deg_s": 1018.8602876416437
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Fore.R",
+      "step_deg": {
+        "max": 19.68655978768019,
+        "peak_frame": 551,
+        "rms": 3.071182721048019
+      },
+      "peak_speed_deg_s": 1181.1935872608112
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Thigh.L",
+      "step_deg": {
+        "max": 31.80131338892324,
+        "peak_frame": 803,
+        "rms": 7.0481578852089
+      },
+      "peak_speed_deg_s": 1908.0788033353945
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Calf.L",
+      "step_deg": {
+        "max": 31.178357236681364,
+        "peak_frame": 802,
+        "rms": 7.196606790204438
+      },
+      "peak_speed_deg_s": 1870.701434200882
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Thigh.R",
+      "step_deg": {
+        "max": 22.840564232698913,
+        "peak_frame": 39,
+        "rms": 6.580451204259306
+      },
+      "peak_speed_deg_s": 1370.4338539619348
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Madara/Calf.R",
+      "step_deg": {
+        "max": 23.91162770977096,
+        "peak_frame": 45,
+        "rms": 6.8815076629073415
+      },
+      "peak_speed_deg_s": 1434.6976625862576
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Spine",
+      "step_deg": {
+        "max": 4.65285974172605,
+        "peak_frame": 636,
+        "rms": 2.059176576694189
+      },
+      "peak_speed_deg_s": 279.171584503563
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Arm.L",
+      "step_deg": {
+        "max": 12.557714941238634,
+        "peak_frame": 630,
+        "rms": 4.891007232192212
+      },
+      "peak_speed_deg_s": 753.4628964743181
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Fore.L",
+      "step_deg": {
+        "max": 10.28436083667802,
+        "peak_frame": 672,
+        "rms": 2.7788144480343626
+      },
+      "peak_speed_deg_s": 617.0616502006812
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Arm.R",
+      "step_deg": {
+        "max": 16.322687796190007,
+        "peak_frame": 673,
+        "rms": 5.1482586756696
+      },
+      "peak_speed_deg_s": 979.3612677714004
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Fore.R",
+      "step_deg": {
+        "max": 14.634955080142932,
+        "peak_frame": 570,
+        "rms": 2.981977478491933
+      },
+      "peak_speed_deg_s": 878.0973048085759
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Thigh.L",
+      "step_deg": {
+        "max": 32.20963989428573,
+        "peak_frame": 804,
+        "rms": 7.037716837729837
+      },
+      "peak_speed_deg_s": 1932.5783936571438
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Calf.L",
+      "step_deg": {
+        "max": 30.66794117405132,
+        "peak_frame": 804,
+        "rms": 7.108906801278657
+      },
+      "peak_speed_deg_s": 1840.0764704430794
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Thigh.R",
+      "step_deg": {
+        "max": 22.90386413192739,
+        "peak_frame": 627,
+        "rms": 6.563009043379287
+      },
+      "peak_speed_deg_s": 1374.2318479156434
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Raikage/Calf.R",
+      "step_deg": {
+        "max": 24.20520347137684,
+        "peak_frame": 643,
+        "rms": 6.862709405973476
+      },
+      "peak_speed_deg_s": 1452.3122082826105
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Spine",
+      "step_deg": {
+        "max": 4.68608116707345,
+        "peak_frame": 209,
+        "rms": 2.106370495388142
+      },
+      "peak_speed_deg_s": 281.164870024407
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Arm.L",
+      "step_deg": {
+        "max": 16.05856990135777,
+        "peak_frame": 189,
+        "rms": 5.00109566483842
+      },
+      "peak_speed_deg_s": 963.5141940814663
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Fore.L",
+      "step_deg": {
+        "max": 8.728681995327053,
+        "peak_frame": 686,
+        "rms": 2.7881246779323385
+      },
+      "peak_speed_deg_s": 523.7209197196231
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Arm.R",
+      "step_deg": {
+        "max": 17.778468202945557,
+        "peak_frame": 523,
+        "rms": 5.3121282589768954
+      },
+      "peak_speed_deg_s": 1066.7080921767335
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Fore.R",
+      "step_deg": {
+        "max": 19.97099951517297,
+        "peak_frame": 540,
+        "rms": 3.1505974503358902
+      },
+      "peak_speed_deg_s": 1198.2599709103781
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Thigh.L",
+      "step_deg": {
+        "max": 30.571454083612164,
+        "peak_frame": 800,
+        "rms": 7.1855531128555405
+      },
+      "peak_speed_deg_s": 1834.28724501673
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Calf.L",
+      "step_deg": {
+        "max": 32.55181651826659,
+        "peak_frame": 684,
+        "rms": 7.466629640875237
+      },
+      "peak_speed_deg_s": 1953.1089910959954
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Thigh.R",
+      "step_deg": {
+        "max": 24.04005821031395,
+        "peak_frame": 200,
+        "rms": 6.776882655783403
+      },
+      "peak_speed_deg_s": 1442.4034926188372
+    },
+    {
+      "start_index": 0,
+      "first_frame": 1,
+      "last_frame": 840,
+      "samples": 840,
+      "joint": "Sasuke/Calf.R",
+      "step_deg": {
+        "max": 30.17917697566506,
+        "peak_frame": 182,
+        "rms": 7.240934906878468
+      },
+      "peak_speed_deg_s": 1810.7506185399036
+    }
+  ]
+}

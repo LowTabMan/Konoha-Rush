@@ -1,0 +1,2613 @@
+{
+  "production": "Naruto • Konoha Tree Race",
+  "scope": "Adaptation of 30 PNGs provided in illustrations/Naruto_30.zip plus both supplied Konoha designs. Sheet order is no. Internal race order id starts with three validation builds. All meshes authored locally.",
+  "research": [
+    {
+      "subject": "Naruto Uzumaki",
+      "urls": [
+        "https://naruto-official.com/en/anime/naruto2/list/01_923",
+        "https://naruto-official.com/en/news/01_2641"
+      ],
+      "notes": {
+        "build": "athletic",
+        "colours": "gold, orange, charcoal",
+        "hair": "spiky crop",
+        "clothing": "zip jacket, pants",
+        "head": "forehead plate",
+        "gear": "hip pouch"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/01_Naruto_Uzumaki.png",
+        "sha256": "3f5eb405aa27772294eeb59db1fbdf4fdb9de96ff5564b35e5dc8bc0b6518845",
+        "sampled_srgb": [
+          "4D444B",
+          "A64E29",
+          "433D45",
+          "2C262A",
+          "1A1517",
+          "B3AEB0",
+          "3E3942",
+          "211E21"
+        ],
+        "span_fraction_by_fifth": [
+          0.1806,
+          0.2839,
+          0.2693,
+          0.2383,
+          0.3048
+        ]
+      },
+      "adaptation": {
+        "print": "01_Naruto_Uzumaki.png",
+        "brow": "leaf",
+        "cut": "track",
+        "features": "zip jacket, orange trousers, red back swirl, hip and thigh pouch, three cheek streaks",
+        "measured_or_matched_srgb": {
+          "cloth": "FA813D",
+          "under": "342F37",
+          "accent": "E9582B",
+          "base": "FBDF3E",
+          "tip": "FFE777",
+          "skin": "FECEAB",
+          "iris": "3398DD"
+        },
+        "silhouette": "sun 15 .28",
+        "build": "standard 1.77",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Sasuke Uchiha",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2757",
+        "https://naruto-official.com/en/news/01_2610",
+        "https://naruto-official.com/en/news/01_2734"
+      ],
+      "notes": {
+        "build": "lean",
+        "colours": "ink, grey, violet",
+        "hair": "spiky nape and long fringe",
+        "clothing": "open shirt",
+        "head": "varies by era",
+        "gear": "rope belt"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/02_Sasuke_Uchiha.png",
+        "sha256": "54ce74cc632ca014136478ec8870c77c2f607f0825bd2640dbedaacb1b12465f",
+        "sampled_srgb": [
+          "4A4668",
+          "3A364A",
+          "2B2836",
+          "94709B",
+          "19181D",
+          "423D57",
+          "998E94",
+          "46425A"
+        ],
+        "span_fraction_by_fifth": [
+          0.14,
+          0.278,
+          0.3241,
+          0.3047,
+          0.2108
+        ]
+      },
+      "adaptation": {
+        "print": "02_Sasuke_Uchiha.png",
+        "brow": "none",
+        "cut": "rope",
+        "features": "open ivory shirt, coiled purple belt, dark split apron, straight sword and scabbard",
+        "measured_or_matched_srgb": {
+          "cloth": "EEE2DE",
+          "under": "2A273C",
+          "accent": "85638E",
+          "base": "181621",
+          "tip": "353349",
+          "skin": "F8D9C6",
+          "iris": "2C2734"
+        },
+        "silhouette": "duck 13 .41",
+        "build": "agile 1.79",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Sakura Haruno",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2225",
+        "https://naruto-official.com/en/news/01_1477"
+      ],
+      "notes": {
+        "build": "slight",
+        "colours": "rose, crimson, grey",
+        "hair": "short bob",
+        "clothing": "sleeveless top",
+        "head": "hair band",
+        "gear": "gloves"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/03_Sakura_Haruno.png",
+        "sha256": "997e0fe7764ba290065e8c905643fd8ccfc3129f4b535a5ba55e44542e6d0e46",
+        "sampled_srgb": [
+          "564A54",
+          "332D33",
+          "E4B1B3",
+          "9C3442",
+          "976B72",
+          "581D22",
+          "D99C84",
+          "B9B6BB"
+        ],
+        "span_fraction_by_fifth": [
+          0.2077,
+          0.2135,
+          0.2817,
+          0.2845,
+          0.3376
+        ]
+      },
+      "adaptation": {
+        "print": "03_Sakura_Haruno.png",
+        "brow": "ribbon",
+        "cut": "medic",
+        "features": "red sleeveless zipper tunic, pink overskirt and elbow sleeves, gloves, knee-high sandals",
+        "measured_or_matched_srgb": {
+          "cloth": "982F3D",
+          "under": "352D36",
+          "accent": "DEA8A8",
+          "base": "E5918F",
+          "tip": "FDC2BF",
+          "skin": "FBD2BB",
+          "iris": "5C9B72"
+        },
+        "silhouette": "petal 12 .30",
+        "build": "agile 1.66",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Kakashi Hatake",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2609",
+        "https://naruto-official.com/en/news/01_1906"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "silver, olive, blue",
+        "hair": "swept spikes",
+        "clothing": "utility vest",
+        "head": "mask and slanted band",
+        "gear": "gloves"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/04_Kakashi_Hatake.png",
+        "sha256": "2efe4095475a25fc6f52a093245ce3123e928e619246aff1ca135ef907e4e1cc",
+        "sampled_srgb": [
+          "393A51",
+          "23232D",
+          "1E1E29",
+          "7E8269",
+          "81856B",
+          "464A3C",
+          "DAD6DA",
+          "4A4C4F"
+        ],
+        "span_fraction_by_fifth": [
+          0.14,
+          0.2767,
+          0.2025,
+          0.1875,
+          0.1844
+        ]
+      },
+      "adaptation": {
+        "print": "04_Kakashi_Hatake.png",
+        "brow": "tilted",
+        "cut": "vest",
+        "features": "flak vest, tilted plate over left eye, black face mask, red swirl patch, orange book",
+        "measured_or_matched_srgb": {
+          "cloth": "6F735C",
+          "under": "252536",
+          "accent": "BC5358",
+          "base": "ADAAB3",
+          "tip": "E3E0E3",
+          "skin": "F6C9A9",
+          "iris": "33313E"
+        },
+        "silhouette": "silver 13 .41",
+        "build": "standard 1.82",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Itachi Uchiha",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2612",
+        "https://naruto-official.com/en/news/01_2332"
+      ],
+      "notes": {
+        "build": "lean",
+        "colours": "black, red, grey",
+        "hair": "tied low",
+        "clothing": "long cloak",
+        "head": "scratched plate",
+        "gear": "necklace"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/05_Itachi_Uchiha.png",
+        "sha256": "82824304330de01f5029155dd992cb190dacd609b5c35a462242a727350fe8dc",
+        "sampled_srgb": [
+          "2C2B35",
+          "141415",
+          "923538",
+          "3C394A",
+          "423B4D",
+          "1C1B23",
+          "484654",
+          "4B1A1D"
+        ],
+        "span_fraction_by_fifth": [
+          0.1519,
+          0.3103,
+          0.296,
+          0.3828,
+          0.2689
+        ]
+      },
+      "adaptation": {
+        "print": "05_Itachi_Uchiha.png",
+        "brow": "slash",
+        "cut": "cloud",
+        "features": "split scarlet-lined cloud mantle, long sidelocks, necklace and eye creases",
+        "measured_or_matched_srgb": {
+          "cloth": "22202B",
+          "under": "2B2736",
+          "accent": "A53D3F",
+          "base": "1B1A25",
+          "tip": "353042",
+          "skin": "F3C6AD",
+          "iris": "BE292E"
+        },
+        "silhouette": "raven 10 .65",
+        "build": "agile 1.79",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Madara Uchiha",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2532",
+        "https://naruto-official.com/en/news/01_1859"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "black, burgundy",
+        "hair": "full mane",
+        "clothing": "segmented armour",
+        "head": "unmasked",
+        "gear": "war fan"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/06_Madara_Uchiha.png",
+        "sha256": "84f7245af39bb1d91d2b45aed906feab941ebce522363604e0d4aaca92f90b8e",
+        "sampled_srgb": [
+          "393647",
+          "413B51",
+          "7A3236",
+          "1D1C25",
+          "24232D",
+          "141418",
+          "84373B",
+          "331A1B"
+        ],
+        "span_fraction_by_fifth": [
+          0.1986,
+          0.3672,
+          0.3366,
+          0.3835,
+          0.3064
+        ]
+      },
+      "adaptation": {
+        "print": "06_Madara_Uchiha.png",
+        "brow": "none",
+        "cut": "lamellar",
+        "features": "laced crimson breastplate, layered shoulder plates and hip guards over indigo, sweeping shag and fringe over right eye",
+        "measured_or_matched_srgb": {
+          "cloth": "8A373C",
+          "under": "292C3C",
+          "accent": "E6B092",
+          "base": "13151D",
+          "tip": "313649",
+          "skin": "F6C5A7",
+          "iris": "B53236"
+        },
+        "silhouette": "storm 16 1.02",
+        "build": "standard 1.88",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Obito Uchiha",
+      "urls": [
+        "https://naruto-official.com/en/anime/naruto2/list/01_829",
+        "https://naruto-official.com/en/news/01_1355",
+        "https://naruto-official.com/en/news/01_2535"
+      ],
+      "notes": {
+        "build": "athletic",
+        "colours": "charcoal, orange",
+        "hair": "short crop",
+        "clothing": "cloak",
+        "head": "spiral mask variant",
+        "gear": "chain"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/07_Obito_Uchiha.png",
+        "sha256": "489906ee1e8af71cf0b21d1257aa0b9adfa95f7d8eee82c5b5ef6dec918679de",
+        "sampled_srgb": [
+          "2D2A30",
+          "18171A",
+          "853133",
+          "712A2D",
+          "502225",
+          "1D1D22",
+          "383744",
+          "48444F"
+        ],
+        "span_fraction_by_fifth": [
+          0.1608,
+          0.3005,
+          0.322,
+          0.4219,
+          0.2979
+        ]
+      },
+      "adaptation": {
+        "print": "07_Obito_Uchiha.png",
+        "brow": "vortex",
+        "cut": "cloud",
+        "features": "orange spiral mask with one red eye, black gloves and red cloud cloak",
+        "measured_or_matched_srgb": {
+          "cloth": "232029",
+          "under": "312F3A",
+          "accent": "BC3334",
+          "base": "211D22",
+          "tip": "332C31",
+          "skin": "E3B092",
+          "iris": "AF1C24"
+        },
+        "silhouette": "bristle 12 .24",
+        "build": "standard 1.81",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Minato Namikaze",
+      "urls": [
+        "https://naruto-official.com/en/news/01_1517?nolangsuggestion=1",
+        "https://naruto-official.com/en/news/01_1520"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "gold, white, red",
+        "hair": "pointed layers",
+        "clothing": "light mantle",
+        "head": "forehead band",
+        "gear": "kunai"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/08_Minato_Namikaze.png",
+        "sha256": "87603e40ea9d3e553e62ae311bcd10cbe5bde33d80204c331a2f0ec9c0c09c41",
+        "sampled_srgb": [
+          "343D58",
+          "BC4B47",
+          "B0988F",
+          "5A3033",
+          "1A212C",
+          "181E29",
+          "828974",
+          "484D45"
+        ],
+        "span_fraction_by_fifth": [
+          0.1367,
+          0.2865,
+          0.4551,
+          0.5052,
+          0.2113
+        ]
+      },
+      "adaptation": {
+        "print": "08_Minato_Namikaze.png",
+        "brow": "leaf",
+        "cut": "hokage",
+        "features": "ivory mantle with red flame hem, green vest, long gold side locks and three-pronged kunai",
+        "measured_or_matched_srgb": {
+          "cloth": "676D5D",
+          "under": "262E42",
+          "accent": "B4423F",
+          "base": "FFC12D",
+          "tip": "FEF29B",
+          "skin": "FBCAA5",
+          "iris": "247AC4"
+        },
+        "silhouette": "flash 14 .34",
+        "build": "standard 1.81",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Jiraiya",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2319",
+        "https://naruto-official.com/en/news/01_2690"
+      ],
+      "notes": {
+        "build": "broad",
+        "colours": "white, red, green",
+        "hair": "long mane",
+        "clothing": "sleeveless coat",
+        "head": "metal head guard",
+        "gear": "scroll"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/09_Jiraiya.png",
+        "sha256": "5719f1932117eca1ced05a2f830ead4ff3b127203f62a14a4e909fb79d407fcd",
+        "sampled_srgb": [
+          "8B856C",
+          "484838",
+          "A13E3C",
+          "542524",
+          "9E3C3A",
+          "B8AAAA",
+          "322E29",
+          "524B4B"
+        ],
+        "span_fraction_by_fifth": [
+          0.2396,
+          0.5408,
+          0.4648,
+          0.4509,
+          0.3778
+        ]
+      },
+      "adaptation": {
+        "print": "09_Jiraiya.png",
+        "brow": "oil",
+        "cut": "sage",
+        "features": "white mane, oil forehead plate, red eye trails, red sleeveless overcoat, large crosswise scroll and clogs",
+        "measured_or_matched_srgb": {
+          "cloth": "6E6B56",
+          "under": "64634E",
+          "accent": "8B3233",
+          "base": "E5DCDB",
+          "tip": "FEF9F2",
+          "skin": "EFB793",
+          "iris": "393231"
+        },
+        "silhouette": "mane 15 1.15",
+        "build": "heavy 1.98",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Tsunade",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2184",
+        "https://naruto-official.com/en/news/01_2708"
+      ],
+      "notes": {
+        "build": "sturdy",
+        "colours": "blond, green, grey",
+        "hair": "paired tails",
+        "clothing": "long coat",
+        "head": "diamond forehead mark",
+        "gear": "pendant"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/10_Tsunade.png",
+        "sha256": "089dd338759dcf0769e37ddc0ba4e3439a16ded163650d8a4882da67a98e7fd7",
+        "sampled_srgb": [
+          "5A7058",
+          "2E362D",
+          "3D3944",
+          "BAB0AA",
+          "79716E",
+          "334232",
+          "151812",
+          "1E1D21"
+        ],
+        "span_fraction_by_fifth": [
+          0.1428,
+          0.3145,
+          0.3639,
+          0.3713,
+          0.2567
+        ]
+      },
+      "adaptation": {
+        "print": "10_Tsunade.png",
+        "brow": "gem",
+        "cut": "healer",
+        "features": "forehead diamond, low blond twin tails, sage green haori, wrap blouse and indigo obi",
+        "measured_or_matched_srgb": {
+          "cloth": "A89E9A",
+          "under": "313243",
+          "accent": "40523E",
+          "base": "C39762",
+          "tip": "F5D29D",
+          "skin": "F8D6A9",
+          "iris": "855127"
+        },
+        "silhouette": "twins 10 .64",
+        "build": "standard 1.71",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Orochimaru",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2729",
+        "https://naruto-official.com/en/news/01_2184"
+      ],
+      "notes": {
+        "build": "slender",
+        "colours": "black, beige, violet",
+        "hair": "straight, long",
+        "clothing": "loose tunic",
+        "head": "pale face",
+        "gear": "rope sash"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/11_Orochimaru.png",
+        "sha256": "08bc264cbbc01dc15e764f5904a016448c1b1163c37dfe973818867bfa43c92e",
+        "sampled_srgb": [
+          "E2CEB3",
+          "2F2B31",
+          "544B5A",
+          "988974",
+          "5A4D63",
+          "423D43",
+          "A186B1",
+          "8B7D68"
+        ],
+        "span_fraction_by_fifth": [
+          0.2775,
+          0.3887,
+          0.3077,
+          0.3626,
+          0.1895
+        ]
+      },
+      "adaptation": {
+        "print": "11_Orochimaru.png",
+        "brow": "none",
+        "cut": "snake",
+        "features": "slit pupils and violet makeup, straight black hair, sand tunic and looped purple rope",
+        "measured_or_matched_srgb": {
+          "cloth": "D2BFA4",
+          "under": "37323F",
+          "accent": "786288",
+          "base": "211D24",
+          "tip": "433E4B",
+          "skin": "F2E6E1",
+          "iris": "D6AB3C"
+        },
+        "silhouette": "snake 11 .91",
+        "build": "agile 1.83",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Gaara",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2728",
+        "https://naruto-official.com/en/news/01_2644"
+      ],
+      "notes": {
+        "build": "slim",
+        "colours": "auburn, wine, sand",
+        "hair": "rough crop",
+        "clothing": "long jacket",
+        "head": "forehead marking",
+        "gear": "gourd"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/12_Gaara.png",
+        "sha256": "e2f923b4e8d8138059c85fec5e802df1bcfe3494f1a93e078b577ce716990594",
+        "sampled_srgb": [
+          "622B31",
+          "2E181B",
+          "552A2E",
+          "8B868A",
+          "8B6A4D",
+          "D3AD83",
+          "312B28",
+          "150C0D"
+        ],
+        "span_fraction_by_fifth": [
+          0.2201,
+          0.3012,
+          0.2682,
+          0.3939,
+          0.2866
+        ]
+      },
+      "adaptation": {
+        "print": "12_Gaara.png",
+        "brow": "love",
+        "cut": "sand",
+        "features": "love glyph, dark liner, maroon coat with grey cuirass, diagonal strap and stoppered sand gourd",
+        "measured_or_matched_srgb": {
+          "cloth": "652B31",
+          "under": "522124",
+          "accent": "B98C68",
+          "base": "883538",
+          "tip": "C34140",
+          "skin": "F7CFBC",
+          "iris": "6DCEC0"
+        },
+        "silhouette": "sand 14 .28",
+        "build": "agile 1.70",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Rock Lee",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2683",
+        "https://naruto-official.com/en/news/01_1282",
+        "https://naruto-official.com/en/news/01_2289"
+      ],
+      "notes": {
+        "build": "athletic",
+        "colours": "black, green, orange",
+        "hair": "rounded bob",
+        "clothing": "jumpsuit",
+        "head": "waist band",
+        "gear": "wraps"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/13_Rock_Lee.png",
+        "sha256": "aaf89fa283a986b37f21627c29d56a0a1b82e9da2a908c9f2dc7491fb6bcdaa4",
+        "sampled_srgb": [
+          "315E4F",
+          "19322C",
+          "326051",
+          "181919",
+          "AFABA8",
+          "B0662F",
+          "A74645",
+          "253B5A"
+        ],
+        "span_fraction_by_fifth": [
+          0.1764,
+          0.2467,
+          0.2817,
+          0.3861,
+          0.4383
+        ]
+      },
+      "adaptation": {
+        "print": "13_Rock_Lee.png",
+        "brow": "waist",
+        "cut": "lotus",
+        "features": "gloss bowl cut, round eyes, thick brows, green suit, white wrist wraps, red sash and orange gaiters",
+        "measured_or_matched_srgb": {
+          "cloth": "2C5D4D",
+          "under": "295043",
+          "accent": "F5943C",
+          "base": "131314",
+          "tip": "222121",
+          "skin": "F8C5A5",
+          "iris": "161618"
+        },
+        "silhouette": "bowl 15 .22",
+        "build": "agile 1.75",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Neji Hyuga",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2683",
+        "https://naruto-official.com/en/anime/naruto2/list/01_924",
+        "https://naruto-official.com/en/news/01_2372"
+      ],
+      "notes": {
+        "build": "slender",
+        "colours": "brown, cream",
+        "hair": "long low tie",
+        "clothing": "light tunic",
+        "head": "forehead cloth",
+        "gear": "arm wraps"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/14_Neji_Hyuga.png",
+        "sha256": "f2e36604680792c0633fb9398539f4f552ce7a190663819da8e37a38480ab6b9",
+        "sampled_srgb": [
+          "544951",
+          "342D2D",
+          "A6988F",
+          "9A8F87",
+          "44372F",
+          "221B16",
+          "1A1412",
+          "726866"
+        ],
+        "span_fraction_by_fifth": [
+          0.1939,
+          0.3741,
+          0.4223,
+          0.3103,
+          0.3266
+        ]
+      },
+      "adaptation": {
+        "print": "14_Neji_Hyuga.png",
+        "brow": "leaf",
+        "cut": "linen",
+        "features": "white wrap jacket, black folded sash, pale eyes and tied low brown hair",
+        "measured_or_matched_srgb": {
+          "cloth": "E8DACB",
+          "under": "D7C8BC",
+          "accent": "37323A",
+          "base": "342822",
+          "tip": "534139",
+          "skin": "F9D6BE",
+          "iris": "D5CBCA"
+        },
+        "silhouette": "silk 10 .92",
+        "build": "agile 1.77",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Hinata Hyuga",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2199",
+        "https://naruto-official.com/en/news/01_2743"
+      ],
+      "notes": {
+        "build": "slender",
+        "colours": "indigo, lilac, white",
+        "hair": "straight bangs",
+        "clothing": "hooded jacket",
+        "head": "neck band",
+        "gear": "pale eyes"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/15_Hinata_Hyuga.png",
+        "sha256": "32a86f801c3740798e6e55719d66d86713d63fea0921acd59970cb79566e3b92",
+        "sampled_srgb": [
+          "494868",
+          "B59BB8",
+          "292937",
+          "3B3950",
+          "474357",
+          "705D7A",
+          "B8ADA9",
+          "73617D"
+        ],
+        "span_fraction_by_fifth": [
+          0.1695,
+          0.3626,
+          0.2793,
+          0.2552,
+          0.307
+        ]
+      },
+      "adaptation": {
+        "print": "15_Hinata_Hyuga.png",
+        "brow": "neck",
+        "cut": "hood",
+        "features": "dark blunt bangs, lavender jacket, ivory hood and sleeves, pale eyes and neck plate",
+        "measured_or_matched_srgb": {
+          "cloth": "AF95B6",
+          "under": "34354E",
+          "accent": "E5D5C7",
+          "base": "27273A",
+          "tip": "49486A",
+          "skin": "FCE0D0",
+          "iris": "E4D0E1"
+        },
+        "silhouette": "indigo 12 .78",
+        "build": "agile 1.66",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Shikamaru Nara",
+      "urls": [
+        "https://naruto-official.com/en/anime/naruto2",
+        "https://naruto-official.com/en/anime/naruto2/list/01_675",
+        "https://naruto-official.com/en/news/01_1914"
+      ],
+      "notes": {
+        "build": "lean",
+        "colours": "black, olive, grey",
+        "hair": "high tie",
+        "clothing": "vest",
+        "head": "arm band",
+        "gear": "earrings"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/16_Shikamaru_Nara.png",
+        "sha256": "fc1dca96736a683d422dcc55c81b54e283888377ca1fa89d435a4614188cb1c5",
+        "sampled_srgb": [
+          "48434B",
+          "2E2B2A",
+          "7E836C",
+          "81876F",
+          "433F47",
+          "1D1B1B",
+          "211F21",
+          "424638"
+        ],
+        "span_fraction_by_fifth": [
+          0.1087,
+          0.2611,
+          0.2371,
+          0.1831,
+          0.1785
+        ]
+      },
+      "adaptation": {
+        "print": "16_Shikamaru_Nara.png",
+        "brow": "arm",
+        "cut": "vest",
+        "features": "high black pineapple ponytail, olive flak pockets, mesh cuffs, silver plate on upper arm",
+        "measured_or_matched_srgb": {
+          "cloth": "686F5A",
+          "under": "2B282E",
+          "accent": "BEB7BA",
+          "base": "231E21",
+          "tip": "403939",
+          "skin": "F0C6A4",
+          "iris": "36302D"
+        },
+        "silhouette": "pine 9 .46",
+        "build": "standard 1.79",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Might Guy",
+      "urls": [
+        "https://naruto-official.com/en/anime/naruto2/list/01_756",
+        "https://naruto-official.com/en/news/01_1355"
+      ],
+      "notes": {
+        "build": "athletic",
+        "colours": "black, green, orange",
+        "hair": "bowl cut",
+        "clothing": "vest and jumpsuit",
+        "head": "waist band",
+        "gear": "leg warmers"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/17_Might_Guy.png",
+        "sha256": "243c3dec159888f5c24728b356c3aad73e5410fd244ae0e3448a9dccac92bb2d",
+        "sampled_srgb": [
+          "315B48",
+          "7B8A66",
+          "1A3028",
+          "111612",
+          "44503B",
+          "9C3B3D",
+          "82916D",
+          "AA632B"
+        ],
+        "span_fraction_by_fifth": [
+          0.185,
+          0.3526,
+          0.3137,
+          0.278,
+          0.343
+        ]
+      },
+      "adaptation": {
+        "print": "17_Might_Guy.png",
+        "brow": "waist",
+        "cut": "vest",
+        "features": "bowl haircut, thick brows, green flak vest, wrapped hands, red sash and orange gaiters",
+        "measured_or_matched_srgb": {
+          "cloth": "6B7856",
+          "under": "284D3E",
+          "accent": "EC933F",
+          "base": "101011",
+          "tip": "2E3628",
+          "skin": "F6C192",
+          "iris": "21201F"
+        },
+        "silhouette": "bowl 16 .24",
+        "build": "heavy 1.86",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Pain (Deva Path)",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2348",
+        "https://naruto-official.com/en/anime/naruto2/list/01_608"
+      ],
+      "notes": {
+        "build": "slim",
+        "colours": "orange, black, red",
+        "hair": "short points",
+        "clothing": "cloak",
+        "head": "metal piercings",
+        "gear": "rings"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/18_Pain_Deva_Path.png",
+        "sha256": "10858710f2e299556627e70155e5c69775bc80c191d82210c27fe48f3ba6314c",
+        "sampled_srgb": [
+          "302C34",
+          "171518",
+          "97353A",
+          "4A1A1C",
+          "BA8774",
+          "4A4550",
+          "DDD5DA",
+          "A63C41"
+        ],
+        "span_fraction_by_fifth": [
+          0.2285,
+          0.3079,
+          0.3038,
+          0.4049,
+          0.3624
+        ]
+      },
+      "adaptation": {
+        "print": "18_Pain_Deva_Path.png",
+        "brow": "rain",
+        "cut": "cloud",
+        "features": "horizontal slash over rain protector, concentric purple eyes, black bridge and ear studs",
+        "measured_or_matched_srgb": {
+          "cloth": "252229",
+          "under": "302C37",
+          "accent": "AD393F",
+          "base": "ED7123",
+          "tip": "F88130",
+          "skin": "EAB9A1",
+          "iris": "A586B9"
+        },
+        "silhouette": "sun 15 .27",
+        "build": "standard 1.84",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Konan",
+      "urls": [
+        "https://naruto-official.com/en/news/01_1355",
+        "https://naruto-official.com/en/news/01_1282",
+        "https://naruto-official.com/en/news/01_2348"
+      ],
+      "notes": {
+        "build": "slim",
+        "colours": "blue, black, red",
+        "hair": "side fringe",
+        "clothing": "cloak",
+        "head": "paper ornament",
+        "gear": "paper wings"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/19_Konan.png",
+        "sha256": "d62382dcf5d450823c782c788434b3fed189c3ba5865ffb54463800cbc3ca131",
+        "sampled_srgb": [
+          "35313E",
+          "1D1B1D",
+          "393441",
+          "8A2634",
+          "45171E",
+          "423D4C",
+          "3A161A",
+          "968A98"
+        ],
+        "span_fraction_by_fifth": [
+          0.2379,
+          0.2747,
+          0.2806,
+          0.3743,
+          0.2632
+        ]
+      },
+      "adaptation": {
+        "print": "19_Konan.png",
+        "brow": "flower",
+        "cut": "cloud",
+        "features": "paper rose over side bun, lavender fringe, lip stud and paper butterfly",
+        "measured_or_matched_srgb": {
+          "cloth": "292533",
+          "under": "272331",
+          "accent": "AD3140",
+          "base": "565B90",
+          "tip": "8E8BC2",
+          "skin": "F7D3BF",
+          "iris": "BF943E"
+        },
+        "silhouette": "flower 10 .39",
+        "build": "agile 1.72",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Deidara",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2332",
+        "https://naruto-official.com/en/news/01_2348"
+      ],
+      "notes": {
+        "build": "lean",
+        "colours": "yellow, black, red",
+        "hair": "raised ponytail",
+        "clothing": "cloak",
+        "head": "eye scope",
+        "gear": "clay pouch"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/20_Deidara.png",
+        "sha256": "87b1fa7fba937fd251803d5e9f30334acfd21161e8917fde4a54c6aa7eab7d22",
+        "sampled_srgb": [
+          "322E38",
+          "161417",
+          "9B3339",
+          "4D4453",
+          "443D4B",
+          "A9373C",
+          "B37C2C",
+          "221E25"
+        ],
+        "span_fraction_by_fifth": [
+          0.2314,
+          0.2936,
+          0.3079,
+          0.4049,
+          0.2617
+        ]
+      },
+      "adaptation": {
+        "print": "20_Deidara.png",
+        "brow": "stone",
+        "cut": "cloud",
+        "features": "blond high tail and long fringe over left eye, clay bird, forehead protector",
+        "measured_or_matched_srgb": {
+          "cloth": "27232D",
+          "under": "2E2936",
+          "accent": "B1353B",
+          "base": "ECB51A",
+          "tip": "FDD855",
+          "skin": "F6C2A1",
+          "iris": "328ED4"
+        },
+        "silhouette": "tail 11 .77",
+        "build": "agile 1.73",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Sasori",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2332",
+        "https://naruto-official.com/en/news/01_1412"
+      ],
+      "notes": {
+        "build": "slight",
+        "colours": "red, black, ivory",
+        "hair": "tousled crop",
+        "clothing": "cloak",
+        "head": "unmasked variant",
+        "gear": "puppet hardware"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/21_Sasori.png",
+        "sha256": "b78bfa0b94b532ed08ba5d15775cc03960402e8e9e337589dc18773545bc347e",
+        "sampled_srgb": [
+          "2D292F",
+          "181618",
+          "8F2F38",
+          "4A191D",
+          "413D47",
+          "7D2930",
+          "BA535C",
+          "B1AAA9"
+        ],
+        "span_fraction_by_fifth": [
+          0.1311,
+          0.2878,
+          0.3014,
+          0.3953,
+          0.1964
+        ]
+      },
+      "adaptation": {
+        "print": "21_Sasori.png",
+        "brow": "none",
+        "cut": "cloud",
+        "features": "tousled red hair, cloud collar, puppet ring and finger threads",
+        "measured_or_matched_srgb": {
+          "cloth": "242129",
+          "under": "322E38",
+          "accent": "A43742",
+          "base": "9F333E",
+          "tip": "DE5361",
+          "skin": "F1CCB4",
+          "iris": "83363A"
+        },
+        "silhouette": "petals 15 .27",
+        "build": "agile 1.69",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Kisame Hoshigaki",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2348",
+        "https://naruto-official.com/en/anime/naruto2/list/01_651",
+        "https://naruto-official.com/en/news/01_2332"
+      ],
+      "notes": {
+        "build": "very broad",
+        "colours": "blue, black, red",
+        "hair": "upright short spikes",
+        "clothing": "cloak",
+        "head": "head band and gill marks",
+        "gear": "wrapped sword"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/22_Kisame_Hoshigaki.png",
+        "sha256": "e09670ed499cae43435d6561bdd105a06d9b91b7e2f05db7c69067e71e95a013",
+        "sampled_srgb": [
+          "2B2A30",
+          "151516",
+          "DED3C7",
+          "57282A",
+          "8E3A3D",
+          "9A9088",
+          "E1D5CA",
+          "4C4A56"
+        ],
+        "span_fraction_by_fifth": [
+          0.2191,
+          0.349,
+          0.4331,
+          0.5612,
+          0.383
+        ]
+      },
+      "adaptation": {
+        "print": "22_Kisame_Hoshigaki.png",
+        "brow": "mist",
+        "cut": "cloud",
+        "features": "blue-grey skin, gills, teeth, brown sling and wrapped Samehada",
+        "measured_or_matched_srgb": {
+          "cloth": "22212A",
+          "under": "312F3A",
+          "accent": "A23D41",
+          "base": "282B39",
+          "tip": "3E4661",
+          "skin": "A5ACBB",
+          "iris": "585761"
+        },
+        "silhouette": "shark 11 .28",
+        "build": "heavy 1.99",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Hidan",
+      "urls": [
+        "https://naruto-official.com/en/news/01_1749",
+        "https://naruto-official.com/en/anime/naruto2/list/01_521"
+      ],
+      "notes": {
+        "build": "athletic",
+        "colours": "silver, black, red",
+        "hair": "slicked back",
+        "clothing": "open cloak",
+        "head": "neck band",
+        "gear": "scythe"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/23_Hidan.png",
+        "sha256": "6938cf058905020c5e375b2ccbc4383447633ca6417f86e38a520b929bbe2396",
+        "sampled_srgb": [
+          "2F2C32",
+          "161516",
+          "8A2F39",
+          "463C45",
+          "461A1F",
+          "221D21",
+          "211B1E",
+          "481B20"
+        ],
+        "span_fraction_by_fifth": [
+          0.329,
+          0.4303,
+          0.4408,
+          0.4336,
+          0.2775
+        ]
+      },
+      "adaptation": {
+        "print": "23_Hidan.png",
+        "brow": "neck",
+        "cut": "open",
+        "features": "slicked silver hair, open mantle, triangle pendant and triple crescent scythe",
+        "measured_or_matched_srgb": {
+          "cloth": "252329",
+          "under": "27232B",
+          "accent": "AD323D",
+          "base": "B4AEAB",
+          "tip": "E1DBDA",
+          "skin": "F0C0A7",
+          "iris": "903A42"
+        },
+        "silhouette": "slick 11 .32",
+        "build": "standard 1.81",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Kakuzu",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2348",
+        "https://naruto-official.com/en/anime/naruto2/list/01_533",
+        "https://naruto-official.com/en/news/01_2332"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "dark grey, black, red",
+        "hair": "mostly covered",
+        "clothing": "cloak",
+        "head": "hood and lower mask",
+        "gear": "stitches"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/24_Kakuzu.png",
+        "sha256": "3e268469cc5985cd12d67f0602ae9728b132d23c5dc3368fbe2033fdabf5934a",
+        "sampled_srgb": [
+          "2D2A30",
+          "151517",
+          "883139",
+          "DAD1D2",
+          "3E3A43",
+          "501C21",
+          "948A94",
+          "47191D"
+        ],
+        "span_fraction_by_fifth": [
+          0.1669,
+          0.2799,
+          0.3005,
+          0.4141,
+          0.2745
+        ]
+      },
+      "adaptation": {
+        "print": "24_Kakuzu.png",
+        "brow": "hood",
+        "cut": "cloud",
+        "features": "dark hood and mask with waterfall plate, green eyes and sewn wrists",
+        "measured_or_matched_srgb": {
+          "cloth": "22202A",
+          "under": "322F3B",
+          "accent": "93353E",
+          "base": "2E2C37",
+          "tip": "46404B",
+          "skin": "895F49",
+          "iris": "65A963"
+        },
+        "silhouette": "cowl 8 .19",
+        "build": "heavy 1.93",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Killer B",
+      "urls": [
+        "https://naruto-official.com/en/anime/naruto2/list/01_661",
+        "https://naruto-official.com/en/anime/naruto2?FNd5F8y=PsdunJr9wzr"
+      ],
+      "notes": {
+        "build": "broad",
+        "colours": "white, tan, red",
+        "hair": "light short hair",
+        "clothing": "vest and scarf",
+        "head": "sunglasses",
+        "gear": "swords"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/25_Killer_B.png",
+        "sha256": "76ef32e2e78c77ba72a94bdfffadba7dbcdbf4ac95bef82e1f1e3af630cf656b",
+        "sampled_srgb": [
+          "4F4657",
+          "BA7758",
+          "28242C",
+          "8D3344",
+          "968C99",
+          "B1A8AA",
+          "6F4736",
+          "E4D9DA"
+        ],
+        "span_fraction_by_fifth": [
+          0.3398,
+          0.436,
+          0.4626,
+          0.4629,
+          0.2636
+        ]
+      },
+      "adaptation": {
+        "print": "25_Killer_B.png",
+        "brow": "cloud",
+        "cut": "rap",
+        "features": "dark glasses, blond goatee, white scarf, Cloud plate, red sash and seven sword hilts",
+        "measured_or_matched_srgb": {
+          "cloth": "F0E6E0",
+          "under": "362F3D",
+          "accent": "862B3C",
+          "base": "F9EDE2",
+          "tip": "FCEFE2",
+          "skin": "A3684D",
+          "iris": "2B232A"
+        },
+        "silhouette": "cloud 10 .23",
+        "build": "heavy 1.95",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Fourth Raikage (A)",
+      "urls": [
+        "https://naruto-official.com/en/news/01_1794",
+        "https://naruto-official.com/en/anime/naruto2/list/01_727"
+      ],
+      "notes": {
+        "build": "heavy",
+        "colours": "gold, white, bronze",
+        "hair": "cropped",
+        "clothing": "open mantle",
+        "head": "unmasked",
+        "gear": "bracers"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/26_Fourth_Raikage_A.png",
+        "sha256": "893d892fd3b930967694b015286f11e993e895bd752c7d86bb03cc8fc7df8720",
+        "sampled_srgb": [
+          "E3D7DA",
+          "DDD2C7",
+          "958C8A",
+          "B37A63",
+          "524953",
+          "704D3D",
+          "7E7885",
+          "CDA76C"
+        ],
+        "span_fraction_by_fifth": [
+          0.1983,
+          0.4054,
+          0.4408,
+          0.5983,
+          0.3708
+        ]
+      },
+      "adaptation": {
+        "print": "26_Fourth_Raikage_A.png",
+        "brow": "none",
+        "cut": "lightning",
+        "features": "swept blond mullet and moustache, white open mantle, lion belt, white trousers, triple gold cuffs",
+        "measured_or_matched_srgb": {
+          "cloth": "EFE6E6",
+          "under": "E6DBD0",
+          "accent": "C9A063",
+          "base": "C49E61",
+          "tip": "FCDEA0",
+          "skin": "895C49",
+          "iris": "563A2D"
+        },
+        "silhouette": "lion 11 .44",
+        "build": "heavy 2.03",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Shisui Uchiha",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2212",
+        "https://naruto-official.com/en/anime/naruto2/list/01_898"
+      ],
+      "notes": {
+        "build": "lean",
+        "colours": "black, olive, navy",
+        "hair": "wavy crop",
+        "clothing": "vest",
+        "head": "forehead band",
+        "gear": "short sword"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/27_Shisui_Uchiha.png",
+        "sha256": "b822edf0f2fbc920623455e731102ce570b0e73b560f9356be86ca8bc804b574",
+        "sampled_srgb": [
+          "3D3A48",
+          "7A7863",
+          "282629",
+          "474349",
+          "1F1E22",
+          "454638",
+          "181617",
+          "201F23"
+        ],
+        "span_fraction_by_fifth": [
+          0.1862,
+          0.2695,
+          0.2435,
+          0.209,
+          0.2196
+        ]
+      },
+      "adaptation": {
+        "print": "27_Shisui_Uchiha.png",
+        "brow": "leaf",
+        "cut": "vest",
+        "features": "curled spikes, Leaf plate, green vest, Uchiha fan and shoulder tanto",
+        "measured_or_matched_srgb": {
+          "cloth": "6D6D58",
+          "under": "282732",
+          "accent": "C53D40",
+          "base": "1B1921",
+          "tip": "363342",
+          "skin": "F5C5A5",
+          "iris": "BC2633"
+        },
+        "silhouette": "curl 14 .30",
+        "build": "standard 1.78",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Hashirama Senju",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2677",
+        "https://naruto-official.com/en/news/01_1355"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "black, crimson",
+        "hair": "straight and long",
+        "clothing": "armour plates",
+        "head": "forehead guard",
+        "gear": "scroll"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/28_Hashirama_Senju.png",
+        "sha256": "2cd16793cf128cb5fabbbc1f00857908b9b0a2691d2644161a4f4f959ac40adc",
+        "sampled_srgb": [
+          "873538",
+          "181617",
+          "383649",
+          "391A1B",
+          "342F34",
+          "441C1D",
+          "1A1A21",
+          "4F2425"
+        ],
+        "span_fraction_by_fifth": [
+          0.2403,
+          0.4271,
+          0.3451,
+          0.388,
+          0.2856
+        ]
+      },
+      "adaptation": {
+        "print": "28_Hashirama_Senju.png",
+        "brow": "leaf",
+        "cut": "lamellar",
+        "features": "long straight flowing hair, Leaf band, dark red lamellar cuirass and vambraces",
+        "measured_or_matched_srgb": {
+          "cloth": "873135",
+          "under": "292836",
+          "accent": "571F21",
+          "base": "15131D",
+          "tip": "37323C",
+          "skin": "F5B687",
+          "iris": "562929"
+        },
+        "silhouette": "river 11 1.03",
+        "build": "standard 1.87",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Tobirama Senju",
+      "urls": [
+        "https://naruto-official.com/en/news/01_2677",
+        "https://naruto-official.com/en/anime/naruto2?FNd5F8y=PsdunJr9wzr"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "white, blue, grey",
+        "hair": "short spikes",
+        "clothing": "fur mantle",
+        "head": "framed face guard",
+        "gear": "shoulder plates"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/29_Tobirama_Senju.png",
+        "sha256": "fdfa0528395915fee4f0e02c6f3aadfb1e7cd7b82f285a562d57b5c02032d9e7",
+        "sampled_srgb": [
+          "2F4270",
+          "3A353C",
+          "1A191A",
+          "AFA9AA",
+          "3B3842",
+          "2D3E6B",
+          "928D90",
+          "182239"
+        ],
+        "span_fraction_by_fifth": [
+          0.2496,
+          0.3229,
+          0.2654,
+          0.2947,
+          0.2465
+        ]
+      },
+      "adaptation": {
+        "print": "29_Tobirama_Senju.png",
+        "brow": "steel",
+        "cut": "lamellar",
+        "features": "steel face guard, red cheek strokes, white fur mantle, blue plates and silver bracers",
+        "measured_or_matched_srgb": {
+          "cloth": "334978",
+          "under": "23222A",
+          "accent": "DED7D4",
+          "base": "D5D0D4",
+          "tip": "FCF8F9",
+          "skin": "EBC1A5",
+          "iris": "AF3D33"
+        },
+        "silhouette": "frost 14 .31",
+        "build": "standard 1.85",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    },
+    {
+      "subject": "Zabuza Momochi",
+      "urls": [
+        "https://naruto-official.com/en/anime/naruto2/list/01_709",
+        "https://naruto-official.com/en/news/01_1282",
+        "https://naruto-official.com/en/news/01_2406",
+        "https://naruto-official.com/en/anime/naruto1/list/01_231"
+      ],
+      "notes": {
+        "build": "tall",
+        "colours": "dark, grey, white",
+        "hair": "coarse short hair",
+        "clothing": "arm guards",
+        "head": "wrapped face",
+        "gear": "broad cleaver"
+      },
+      "officialColorSwatches": null,
+      "turnaroundVerified": false,
+      "study": {
+        "file": "illustrations/png/30_Zabuza_Momochi.png",
+        "sha256": "0d3ad5307a95d2064a59a87f904a10844b48ea4c9d9c34a7c48396c8574ce060",
+        "sampled_srgb": [
+          "4D4853",
+          "7A7378",
+          "2B282C",
+          "ACA2A8",
+          "413D45",
+          "DDB7A5",
+          "A89EA5",
+          "83797B"
+        ],
+        "span_fraction_by_fifth": [
+          0.1467,
+          0.349,
+          0.3971,
+          0.4486,
+          0.3984
+        ]
+      },
+      "adaptation": {
+        "print": "30_Zabuza_Momochi.png",
+        "brow": "bandage",
+        "cut": "mist",
+        "features": "bandaged lower face, black sleeveless shirt, striped trousers, spotted guards and cutout Kubikiribocho",
+        "measured_or_matched_srgb": {
+          "cloth": "25232B",
+          "under": "968D94",
+          "accent": "DED0C7",
+          "base": "151319",
+          "tip": "3A3640",
+          "skin": "DBAF9A",
+          "iris": "3F3738"
+        },
+        "silhouette": "bristle 13 .29",
+        "build": "heavy 1.89",
+        "proportions": "Estimated standing metres excluding hair plume. Heads enlarged for tracking camera readability."
+      }
+    }
+  ],
+  "racers": [
+    {
+      "id": 0,
+      "no": 1,
+      "name": "Naruto",
+      "full": "Naruto Uzumaki",
+      "ru": "Наруто Узумаки",
+      "slug": "naruto_uzumaki",
+      "build": "standard",
+      "heightM": 1.77,
+      "hair": {
+        "shape": "sun",
+        "spikes": 15,
+        "tail": 0.28
+      },
+      "palette": {
+        "cloth": "FA813D",
+        "under": "342F37",
+        "accent": "E9582B",
+        "base": "FBDF3E",
+        "tip": "FFE777",
+        "skin": "FECEAB",
+        "iris": "3398DD"
+      },
+      "outfit": "track",
+      "band": "leaf",
+      "pace": 91,
+      "burst": 99,
+      "control": 84
+    },
+    {
+      "id": 1,
+      "no": 6,
+      "name": "Madara",
+      "full": "Madara Uchiha",
+      "ru": "Мадара Учиха",
+      "slug": "madara_uchiha",
+      "build": "standard",
+      "heightM": 1.88,
+      "hair": {
+        "shape": "storm",
+        "spikes": 16,
+        "tail": 1.02
+      },
+      "palette": {
+        "cloth": "8A373C",
+        "under": "292C3C",
+        "accent": "E6B092",
+        "base": "13151D",
+        "tip": "313649",
+        "skin": "F6C5A7",
+        "iris": "B53236"
+      },
+      "outfit": "lamellar",
+      "band": "none",
+      "pace": 94,
+      "burst": 96,
+      "control": 92
+    },
+    {
+      "id": 2,
+      "no": 26,
+      "name": "Raikage",
+      "full": "Fourth Raikage (A)",
+      "ru": "Четвёртый Райкаге · Эй",
+      "slug": "fourth_raikage_a",
+      "build": "heavy",
+      "heightM": 2.03,
+      "hair": {
+        "shape": "lion",
+        "spikes": 11,
+        "tail": 0.44
+      },
+      "palette": {
+        "cloth": "EFE6E6",
+        "under": "E6DBD0",
+        "accent": "C9A063",
+        "base": "C49E61",
+        "tip": "FCDEA0",
+        "skin": "895C49",
+        "iris": "563A2D"
+      },
+      "outfit": "lightning",
+      "band": "none",
+      "pace": 97,
+      "burst": 99,
+      "control": 83
+    },
+    {
+      "id": 3,
+      "no": 2,
+      "name": "Sasuke",
+      "full": "Sasuke Uchiha",
+      "ru": "Саске Учиха",
+      "slug": "sasuke_uchiha",
+      "build": "agile",
+      "heightM": 1.79,
+      "hair": {
+        "shape": "duck",
+        "spikes": 13,
+        "tail": 0.41
+      },
+      "palette": {
+        "cloth": "EEE2DE",
+        "under": "2A273C",
+        "accent": "85638E",
+        "base": "181621",
+        "tip": "353349",
+        "skin": "F8D9C6",
+        "iris": "2C2734"
+      },
+      "outfit": "rope",
+      "band": "none",
+      "pace": 96,
+      "burst": 93,
+      "control": 92
+    },
+    {
+      "id": 4,
+      "no": 3,
+      "name": "Sakura",
+      "full": "Sakura Haruno",
+      "ru": "Сакура Харуно",
+      "slug": "sakura_haruno",
+      "build": "agile",
+      "heightM": 1.66,
+      "hair": {
+        "shape": "petal",
+        "spikes": 12,
+        "tail": 0.3
+      },
+      "palette": {
+        "cloth": "982F3D",
+        "under": "352D36",
+        "accent": "DEA8A8",
+        "base": "E5918F",
+        "tip": "FDC2BF",
+        "skin": "FBD2BB",
+        "iris": "5C9B72"
+      },
+      "outfit": "medic",
+      "band": "ribbon",
+      "pace": 88,
+      "burst": 95,
+      "control": 93
+    },
+    {
+      "id": 5,
+      "no": 4,
+      "name": "Kakashi",
+      "full": "Kakashi Hatake",
+      "ru": "Какаси Хатаке",
+      "slug": "kakashi_hatake",
+      "build": "standard",
+      "heightM": 1.82,
+      "hair": {
+        "shape": "silver",
+        "spikes": 13,
+        "tail": 0.41
+      },
+      "palette": {
+        "cloth": "6F735C",
+        "under": "252536",
+        "accent": "BC5358",
+        "base": "ADAAB3",
+        "tip": "E3E0E3",
+        "skin": "F6C9A9",
+        "iris": "33313E"
+      },
+      "outfit": "vest",
+      "band": "tilted",
+      "pace": 94,
+      "burst": 89,
+      "control": 99
+    },
+    {
+      "id": 6,
+      "no": 5,
+      "name": "Itachi",
+      "full": "Itachi Uchiha",
+      "ru": "Итачи Учиха",
+      "slug": "itachi_uchiha",
+      "build": "agile",
+      "heightM": 1.79,
+      "hair": {
+        "shape": "raven",
+        "spikes": 10,
+        "tail": 0.65
+      },
+      "palette": {
+        "cloth": "22202B",
+        "under": "2B2736",
+        "accent": "A53D3F",
+        "base": "1B1A25",
+        "tip": "353042",
+        "skin": "F3C6AD",
+        "iris": "BE292E"
+      },
+      "outfit": "cloud",
+      "band": "slash",
+      "pace": 92,
+      "burst": 90,
+      "control": 98
+    },
+    {
+      "id": 7,
+      "no": 7,
+      "name": "Obito",
+      "full": "Obito Uchiha",
+      "ru": "Обито Учиха",
+      "slug": "obito_uchiha",
+      "build": "standard",
+      "heightM": 1.81,
+      "hair": {
+        "shape": "bristle",
+        "spikes": 12,
+        "tail": 0.24
+      },
+      "palette": {
+        "cloth": "232029",
+        "under": "312F3A",
+        "accent": "BC3334",
+        "base": "211D22",
+        "tip": "332C31",
+        "skin": "E3B092",
+        "iris": "AF1C24"
+      },
+      "outfit": "cloud",
+      "band": "vortex",
+      "pace": 89,
+      "burst": 96,
+      "control": 96
+    },
+    {
+      "id": 8,
+      "no": 8,
+      "name": "Minato",
+      "full": "Minato Namikaze",
+      "ru": "Минато Намикадзе",
+      "slug": "minato_namikaze",
+      "build": "standard",
+      "heightM": 1.81,
+      "hair": {
+        "shape": "flash",
+        "spikes": 14,
+        "tail": 0.34
+      },
+      "palette": {
+        "cloth": "676D5D",
+        "under": "262E42",
+        "accent": "B4423F",
+        "base": "FFC12D",
+        "tip": "FEF29B",
+        "skin": "FBCAA5",
+        "iris": "247AC4"
+      },
+      "outfit": "hokage",
+      "band": "leaf",
+      "pace": 99,
+      "burst": 98,
+      "control": 88
+    },
+    {
+      "id": 9,
+      "no": 9,
+      "name": "Jiraiya",
+      "full": "Jiraiya",
+      "ru": "Дзирайя",
+      "slug": "jiraiya",
+      "build": "heavy",
+      "heightM": 1.98,
+      "hair": {
+        "shape": "mane",
+        "spikes": 15,
+        "tail": 1.15
+      },
+      "palette": {
+        "cloth": "6E6B56",
+        "under": "64634E",
+        "accent": "8B3233",
+        "base": "E5DCDB",
+        "tip": "FEF9F2",
+        "skin": "EFB793",
+        "iris": "393231"
+      },
+      "outfit": "sage",
+      "band": "oil",
+      "pace": 85,
+      "burst": 94,
+      "control": 87
+    },
+    {
+      "id": 10,
+      "no": 10,
+      "name": "Tsunade",
+      "full": "Tsunade",
+      "ru": "Цунаде",
+      "slug": "tsunade",
+      "build": "standard",
+      "heightM": 1.71,
+      "hair": {
+        "shape": "twins",
+        "spikes": 10,
+        "tail": 0.64
+      },
+      "palette": {
+        "cloth": "A89E9A",
+        "under": "313243",
+        "accent": "40523E",
+        "base": "C39762",
+        "tip": "F5D29D",
+        "skin": "F8D6A9",
+        "iris": "855127"
+      },
+      "outfit": "healer",
+      "band": "gem",
+      "pace": 86,
+      "burst": 96,
+      "control": 94
+    },
+    {
+      "id": 11,
+      "no": 11,
+      "name": "Orochimaru",
+      "full": "Orochimaru",
+      "ru": "Орочимару",
+      "slug": "orochimaru",
+      "build": "agile",
+      "heightM": 1.83,
+      "hair": {
+        "shape": "snake",
+        "spikes": 11,
+        "tail": 0.91
+      },
+      "palette": {
+        "cloth": "D2BFA4",
+        "under": "37323F",
+        "accent": "786288",
+        "base": "211D24",
+        "tip": "433E4B",
+        "skin": "F2E6E1",
+        "iris": "D6AB3C"
+      },
+      "outfit": "snake",
+      "band": "none",
+      "pace": 92,
+      "burst": 87,
+      "control": 95
+    },
+    {
+      "id": 12,
+      "no": 12,
+      "name": "Gaara",
+      "full": "Gaara",
+      "ru": "Гаара",
+      "slug": "gaara",
+      "build": "agile",
+      "heightM": 1.7,
+      "hair": {
+        "shape": "sand",
+        "spikes": 14,
+        "tail": 0.28
+      },
+      "palette": {
+        "cloth": "652B31",
+        "under": "522124",
+        "accent": "B98C68",
+        "base": "883538",
+        "tip": "C34140",
+        "skin": "F7CFBC",
+        "iris": "6DCEC0"
+      },
+      "outfit": "sand",
+      "band": "love",
+      "pace": 83,
+      "burst": 91,
+      "control": 99
+    },
+    {
+      "id": 13,
+      "no": 13,
+      "name": "Lee",
+      "full": "Rock Lee",
+      "ru": "Рок Ли",
+      "slug": "rock_lee",
+      "build": "agile",
+      "heightM": 1.75,
+      "hair": {
+        "shape": "bowl",
+        "spikes": 15,
+        "tail": 0.22
+      },
+      "palette": {
+        "cloth": "2C5D4D",
+        "under": "295043",
+        "accent": "F5943C",
+        "base": "131314",
+        "tip": "222121",
+        "skin": "F8C5A5",
+        "iris": "161618"
+      },
+      "outfit": "lotus",
+      "band": "waist",
+      "pace": 99,
+      "burst": 97,
+      "control": 91
+    },
+    {
+      "id": 14,
+      "no": 14,
+      "name": "Neji",
+      "full": "Neji Hyuga",
+      "ru": "Нэдзи Хьюга",
+      "slug": "neji_hyuga",
+      "build": "agile",
+      "heightM": 1.77,
+      "hair": {
+        "shape": "silk",
+        "spikes": 10,
+        "tail": 0.92
+      },
+      "palette": {
+        "cloth": "E8DACB",
+        "under": "D7C8BC",
+        "accent": "37323A",
+        "base": "342822",
+        "tip": "534139",
+        "skin": "F9D6BE",
+        "iris": "D5CBCA"
+      },
+      "outfit": "linen",
+      "band": "leaf",
+      "pace": 93,
+      "burst": 89,
+      "control": 98
+    },
+    {
+      "id": 15,
+      "no": 15,
+      "name": "Hinata",
+      "full": "Hinata Hyuga",
+      "ru": "Хината Хьюга",
+      "slug": "hinata_hyuga",
+      "build": "agile",
+      "heightM": 1.66,
+      "hair": {
+        "shape": "indigo",
+        "spikes": 12,
+        "tail": 0.78
+      },
+      "palette": {
+        "cloth": "AF95B6",
+        "under": "34354E",
+        "accent": "E5D5C7",
+        "base": "27273A",
+        "tip": "49486A",
+        "skin": "FCE0D0",
+        "iris": "E4D0E1"
+      },
+      "outfit": "hood",
+      "band": "neck",
+      "pace": 89,
+      "burst": 91,
+      "control": 97
+    },
+    {
+      "id": 16,
+      "no": 16,
+      "name": "Shikamaru",
+      "full": "Shikamaru Nara",
+      "ru": "Сикамару Нара",
+      "slug": "shikamaru_nara",
+      "build": "standard",
+      "heightM": 1.79,
+      "hair": {
+        "shape": "pine",
+        "spikes": 9,
+        "tail": 0.46
+      },
+      "palette": {
+        "cloth": "686F5A",
+        "under": "2B282E",
+        "accent": "BEB7BA",
+        "base": "231E21",
+        "tip": "403939",
+        "skin": "F0C6A4",
+        "iris": "36302D"
+      },
+      "outfit": "vest",
+      "band": "arm",
+      "pace": 87,
+      "burst": 89,
+      "control": 99
+    },
+    {
+      "id": 17,
+      "no": 17,
+      "name": "Guy",
+      "full": "Might Guy",
+      "ru": "Майто Гай",
+      "slug": "might_guy",
+      "build": "heavy",
+      "heightM": 1.86,
+      "hair": {
+        "shape": "bowl",
+        "spikes": 16,
+        "tail": 0.24
+      },
+      "palette": {
+        "cloth": "6B7856",
+        "under": "284D3E",
+        "accent": "EC933F",
+        "base": "101011",
+        "tip": "2E3628",
+        "skin": "F6C192",
+        "iris": "21201F"
+      },
+      "outfit": "vest",
+      "band": "waist",
+      "pace": 98,
+      "burst": 99,
+      "control": 85
+    },
+    {
+      "id": 18,
+      "no": 18,
+      "name": "Pain",
+      "full": "Pain (Deva Path)",
+      "ru": "Пейн · Тэндо",
+      "slug": "pain_deva_path",
+      "build": "standard",
+      "heightM": 1.84,
+      "hair": {
+        "shape": "sun",
+        "spikes": 15,
+        "tail": 0.27
+      },
+      "palette": {
+        "cloth": "252229",
+        "under": "302C37",
+        "accent": "AD393F",
+        "base": "ED7123",
+        "tip": "F88130",
+        "skin": "EAB9A1",
+        "iris": "A586B9"
+      },
+      "outfit": "cloud",
+      "band": "rain",
+      "pace": 91,
+      "burst": 96,
+      "control": 94
+    },
+    {
+      "id": 19,
+      "no": 19,
+      "name": "Konan",
+      "full": "Konan",
+      "ru": "Конан",
+      "slug": "konan",
+      "build": "agile",
+      "heightM": 1.72,
+      "hair": {
+        "shape": "flower",
+        "spikes": 10,
+        "tail": 0.39
+      },
+      "palette": {
+        "cloth": "292533",
+        "under": "272331",
+        "accent": "AD3140",
+        "base": "565B90",
+        "tip": "8E8BC2",
+        "skin": "F7D3BF",
+        "iris": "BF943E"
+      },
+      "outfit": "cloud",
+      "band": "flower",
+      "pace": 92,
+      "burst": 90,
+      "control": 97
+    },
+    {
+      "id": 20,
+      "no": 20,
+      "name": "Deidara",
+      "full": "Deidara",
+      "ru": "Дейдара",
+      "slug": "deidara",
+      "build": "agile",
+      "heightM": 1.73,
+      "hair": {
+        "shape": "tail",
+        "spikes": 11,
+        "tail": 0.77
+      },
+      "palette": {
+        "cloth": "27232D",
+        "under": "2E2936",
+        "accent": "B1353B",
+        "base": "ECB51A",
+        "tip": "FDD855",
+        "skin": "F6C2A1",
+        "iris": "328ED4"
+      },
+      "outfit": "cloud",
+      "band": "stone",
+      "pace": 94,
+      "burst": 96,
+      "control": 85
+    },
+    {
+      "id": 21,
+      "no": 21,
+      "name": "Sasori",
+      "full": "Sasori",
+      "ru": "Сасори",
+      "slug": "sasori",
+      "build": "agile",
+      "heightM": 1.69,
+      "hair": {
+        "shape": "petals",
+        "spikes": 15,
+        "tail": 0.27
+      },
+      "palette": {
+        "cloth": "242129",
+        "under": "322E38",
+        "accent": "A43742",
+        "base": "9F333E",
+        "tip": "DE5361",
+        "skin": "F1CCB4",
+        "iris": "83363A"
+      },
+      "outfit": "cloud",
+      "band": "none",
+      "pace": 90,
+      "burst": 91,
+      "control": 96
+    },
+    {
+      "id": 22,
+      "no": 22,
+      "name": "Kisame",
+      "full": "Kisame Hoshigaki",
+      "ru": "Кисамэ Хосигаки",
+      "slug": "kisame_hoshigaki",
+      "build": "heavy",
+      "heightM": 1.99,
+      "hair": {
+        "shape": "shark",
+        "spikes": 11,
+        "tail": 0.28
+      },
+      "palette": {
+        "cloth": "22212A",
+        "under": "312F3A",
+        "accent": "A23D41",
+        "base": "282B39",
+        "tip": "3E4661",
+        "skin": "A5ACBB",
+        "iris": "585761"
+      },
+      "outfit": "cloud",
+      "band": "mist",
+      "pace": 84,
+      "burst": 98,
+      "control": 89
+    },
+    {
+      "id": 23,
+      "no": 23,
+      "name": "Hidan",
+      "full": "Hidan",
+      "ru": "Хидан",
+      "slug": "hidan",
+      "build": "standard",
+      "heightM": 1.81,
+      "hair": {
+        "shape": "slick",
+        "spikes": 11,
+        "tail": 0.32
+      },
+      "palette": {
+        "cloth": "252329",
+        "under": "27232B",
+        "accent": "AD323D",
+        "base": "B4AEAB",
+        "tip": "E1DBDA",
+        "skin": "F0C0A7",
+        "iris": "903A42"
+      },
+      "outfit": "open",
+      "band": "neck",
+      "pace": 91,
+      "burst": 95,
+      "control": 88
+    },
+    {
+      "id": 24,
+      "no": 24,
+      "name": "Kakuzu",
+      "full": "Kakuzu",
+      "ru": "Какудзу",
+      "slug": "kakuzu",
+      "build": "heavy",
+      "heightM": 1.93,
+      "hair": {
+        "shape": "cowl",
+        "spikes": 8,
+        "tail": 0.19
+      },
+      "palette": {
+        "cloth": "22202A",
+        "under": "322F3B",
+        "accent": "93353E",
+        "base": "2E2C37",
+        "tip": "46404B",
+        "skin": "895F49",
+        "iris": "65A963"
+      },
+      "outfit": "cloud",
+      "band": "hood",
+      "pace": 85,
+      "burst": 92,
+      "control": 94
+    },
+    {
+      "id": 25,
+      "no": 25,
+      "name": "Bee",
+      "full": "Killer B",
+      "ru": "Киллер Би",
+      "slug": "killer_b",
+      "build": "heavy",
+      "heightM": 1.95,
+      "hair": {
+        "shape": "cloud",
+        "spikes": 10,
+        "tail": 0.23
+      },
+      "palette": {
+        "cloth": "F0E6E0",
+        "under": "362F3D",
+        "accent": "862B3C",
+        "base": "F9EDE2",
+        "tip": "FCEFE2",
+        "skin": "A3684D",
+        "iris": "2B232A"
+      },
+      "outfit": "rap",
+      "band": "cloud",
+      "pace": 95,
+      "burst": 94,
+      "control": 91
+    },
+    {
+      "id": 26,
+      "no": 27,
+      "name": "Shisui",
+      "full": "Shisui Uchiha",
+      "ru": "Сисуи Учиха",
+      "slug": "shisui_uchiha",
+      "build": "standard",
+      "heightM": 1.78,
+      "hair": {
+        "shape": "curl",
+        "spikes": 14,
+        "tail": 0.3
+      },
+      "palette": {
+        "cloth": "6D6D58",
+        "under": "282732",
+        "accent": "C53D40",
+        "base": "1B1921",
+        "tip": "363342",
+        "skin": "F5C5A5",
+        "iris": "BC2633"
+      },
+      "outfit": "vest",
+      "band": "leaf",
+      "pace": 98,
+      "burst": 95,
+      "control": 94
+    },
+    {
+      "id": 27,
+      "no": 28,
+      "name": "Hashirama",
+      "full": "Hashirama Senju",
+      "ru": "Хасирама Сэндзю",
+      "slug": "hashirama_senju",
+      "build": "standard",
+      "heightM": 1.87,
+      "hair": {
+        "shape": "river",
+        "spikes": 11,
+        "tail": 1.03
+      },
+      "palette": {
+        "cloth": "873135",
+        "under": "292836",
+        "accent": "571F21",
+        "base": "15131D",
+        "tip": "37323C",
+        "skin": "F5B687",
+        "iris": "562929"
+      },
+      "outfit": "lamellar",
+      "band": "leaf",
+      "pace": 93,
+      "burst": 92,
+      "control": 97
+    },
+    {
+      "id": 28,
+      "no": 29,
+      "name": "Tobirama",
+      "full": "Tobirama Senju",
+      "ru": "Тобирама Сэндзю",
+      "slug": "tobirama_senju",
+      "build": "standard",
+      "heightM": 1.85,
+      "hair": {
+        "shape": "frost",
+        "spikes": 14,
+        "tail": 0.31
+      },
+      "palette": {
+        "cloth": "334978",
+        "under": "23222A",
+        "accent": "DED7D4",
+        "base": "D5D0D4",
+        "tip": "FCF8F9",
+        "skin": "EBC1A5",
+        "iris": "AF3D33"
+      },
+      "outfit": "lamellar",
+      "band": "steel",
+      "pace": 97,
+      "burst": 91,
+      "control": 97
+    },
+    {
+      "id": 29,
+      "no": 30,
+      "name": "Zabuza",
+      "full": "Zabuza Momochi",
+      "ru": "Дзабудза Момоти",
+      "slug": "zabuza_momochi",
+      "build": "heavy",
+      "heightM": 1.89,
+      "hair": {
+        "shape": "bristle",
+        "spikes": 13,
+        "tail": 0.29
+      },
+      "palette": {
+        "cloth": "25232B",
+        "under": "968D94",
+        "accent": "DED0C7",
+        "base": "151319",
+        "tip": "3A3640",
+        "skin": "DBAF9A",
+        "iris": "3F3738"
+      },
+      "outfit": "mist",
+      "band": "bandage",
+      "pace": 90,
+      "burst": 95,
+      "control": 90
+    }
+  ],
+  "environment": [
+    {
+      "file": "illustrations/konoha/01_Konoha_Wall_Kick.png",
+      "sha256": "9ea4ac86c3a18b9a5d1ad0fcd987ba56e73b650b1cf09076c4dc51f627615174",
+      "sampled_srgb": [
+        "2F332D",
+        "324E4F",
+        "4C4A36",
+        "4C4F49",
+        "364734",
+        "508794",
+        "4C6E6D",
+        "36696F"
+      ],
+      "span_fraction_by_fifth": [
+        1.7758,
+        1.7758,
+        1.7758,
+        1.7758,
+        1.7758
+      ]
+    },
+    {
+      "file": "illustrations/konoha/02_Konoha_Course_Overview.png",
+      "sha256": "3fb13aca49605dd5afdec95f5a972bab17faa6ee1373111b96a8070552eb6dd5",
+      "sampled_srgb": [
+        "316873",
+        "2D342D",
+        "2E504F",
+        "5393A9",
+        "4E514A",
+        "4B8796",
+        "334B34",
+        "4C4A37"
+      ],
+      "span_fraction_by_fifth": [
+        1.7758,
+        1.7758,
+        1.7758,
+        1.7758,
+        1.7758
+      ]
+    }
+  ],
+  "translation": "Research supplies identity and accessory context. The supplied illustration takes precedence for era, costume, palette and silhouette. Manual sRGB targets snap to nearby common exact pixels if within 30 RGB units. Palette values are garment and hair inputs, not certified production colours. Single-view drawings do not establish true heights, hidden surfaces or rig positions. Gear secured for motion. Ties and long locks are swept into the slipstream."
+}

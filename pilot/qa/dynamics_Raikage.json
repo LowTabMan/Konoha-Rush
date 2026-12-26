@@ -1,0 +1,1771 @@
+{
+  "schema": "rig.angular.v1",
+  "source": "scene.blend",
+  "sha256": "a43e70882ac1c398d000781ca50dc9089253382d6bb8e7aeecfdfee37c4a50ed",
+  "fps": 60.0,
+  "first_frame": 1,
+  "last_frame": 360,
+  "joints": {
+    "Thigh.L": "Thigh.L",
+    "Calf.L": "Calf.L",
+    "Sole.L": "Sole.L",
+    "Thigh.R": "Thigh.R",
+    "Calf.R": "Calf.R",
+    "Arm.R": "Arm.R",
+    "Fore.R": "Fore.R",
+    "Arm.L": "Arm.L",
+    "Fore.L": "Fore.L",
+    "Spine": "Spine",
+    "Head": "Head"
+  },
+  "parents": {
+    "Thigh.L": "Pelvis",
+    "Calf.L": "Thigh.L",
+    "Sole.L": "Calf.L",
+    "Thigh.R": "Pelvis",
+    "Calf.R": "Thigh.R",
+    "Arm.R": "Spine",
+    "Fore.R": "Arm.R",
+    "Arm.L": "Spine",
+    "Fore.L": "Arm.L",
+    "Spine": "Pelvis",
+    "Head": "Neck"
+  },
+  "method": {
+    "rig": "Sampled evaluated Blender pose. Orientations relative to parent, root relative to world. Excludes surface deformation and translation.",
+    "speed": "Degrees per second. Principal SO(3) log of Q[n+1] Q[n] inverse divided by dt. Quaternion signs have no effect.",
+    "acceleration": "Degrees per square second. Difference of adjacent angular velocity vectors in parent coordinates divided by dt.",
+    "jerk": "Degrees per cubic second. Difference of adjacent angular acceleration vectors divided by dt.",
+    "band_jerk": "Degrees per cubic second. Fourier second derivative of angular velocity with a common 6 to 8 Hz passband and raised-cosine shoulders from 2 to 6 and 8 to 12 Hz. Even extension, interval-average sinc correction. Excludes the first and last 0.375 s.",
+    "density": "Repeat on integer subsamples of exactly the same evaluated poses. The raw derivatives include endpoints and respond to key interpolation, finite differences, undersampling and numerical noise.",
+    "aggregation": "All statistics are magnitudes. Group distributions pool all matching labels with equal weight. The peak columns give elapsed seconds, fractional Blender frame and the responsible joint.",
+    "scope": "The filtered measure isolates oscillation in one band. Its extrema can be displaced by ringing. Inspect nearby frames. An accent can be intentional. These metrics cannot rank acting quality or judge physical plausibility alone."
+  },
+  "rig": "Raikage",
+  "scene": "Canopy Cup",
+  "isolated": true,
+  "rates": {
+    "60": {
+      "n_poses": 360,
+      "individual": {
+        "Thigh.L": {
+          "speed": {
+            "rms": 307.936,
+            "median": 161.7676,
+            "p95": 620.8705,
+            "p99": 928.6286,
+            "peak": 1315.5871,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Thigh.L"
+          },
+          "acceleration": {
+            "rms": 5215.4092,
+            "median": 1389.5856,
+            "p95": 10131.9696,
+            "p99": 24441.7669,
+            "peak": 34495.4384,
+            "peak_s": 5.583333,
+            "frame": 336.0,
+            "joint": "Thigh.L"
+          },
+          "jerk": {
+            "rms": 216894.0998,
+            "median": 18223.1948,
+            "p95": 344622.5176,
+            "p99": 1030948.1359,
+            "peak": 1914514.0411,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Thigh.L"
+          },
+          "band_jerk": {
+            "rms": 128623.4248,
+            "median": 18082.3677,
+            "p95": 156287.693,
+            "p99": 687988.9992,
+            "peak": 946145.4875,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Thigh.L"
+          }
+        },
+        "Calf.L": {
+          "speed": {
+            "rms": 287.1334,
+            "median": 154.4812,
+            "p95": 500.1436,
+            "p99": 1040.8103,
+            "peak": 1310.0242,
+            "peak_s": 5.641667,
+            "frame": 339.5,
+            "joint": "Calf.L"
+          },
+          "acceleration": {
+            "rms": 6257.0213,
+            "median": 1515.3463,
+            "p95": 15535.0058,
+            "p99": 26759.0909,
+            "peak": 28483.1917,
+            "peak_s": 5.9,
+            "frame": 355.0,
+            "joint": "Calf.L"
+          },
+          "jerk": {
+            "rms": 250345.5304,
+            "median": 16326.4009,
+            "p95": 529634.9967,
+            "p99": 1190572.0965,
+            "peak": 1881654.4179,
+            "peak_s": 5.641667,
+            "frame": 339.5,
+            "joint": "Calf.L"
+          },
+          "band_jerk": {
+            "rms": 84710.8705,
+            "median": 15911.9295,
+            "p95": 208395.1125,
+            "p99": 350895.6097,
+            "peak": 470520.0635,
+            "peak_s": 5.541667,
+            "frame": 333.5,
+            "joint": "Calf.L"
+          }
+        },
+        "Sole.L": {
+          "speed": {
+            "rms": 258.2109,
+            "median": 132.5153,
+            "p95": 511.8114,
+            "p99": 824.526,
+            "peak": 1268.5973,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Sole.L"
+          },
+          "acceleration": {
+            "rms": 4731.8899,
+            "median": 1412.8018,
+            "p95": 9184.0011,
+            "p99": 21017.5332,
+            "peak": 27322.6191,
+            "peak_s": 5.55,
+            "frame": 334.0,
+            "joint": "Sole.L"
+          },
+          "jerk": {
+            "rms": 197080.0723,
+            "median": 23919.113,
+            "p95": 311666.2939,
+            "p99": 867154.9221,
+            "peak": 1650203.4671,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Sole.L"
+          },
+          "band_jerk": {
+            "rms": 105944.5584,
+            "median": 17010.9154,
+            "p95": 138367.932,
+            "p99": 569020.2931,
+            "peak": 741031.7314,
+            "peak_s": 5.575,
+            "frame": 335.5,
+            "joint": "Sole.L"
+          }
+        },
+        "Thigh.R": {
+          "speed": {
+            "rms": 257.7285,
+            "median": 128.4059,
+            "p95": 535.2453,
+            "p99": 770.0034,
+            "peak": 837.6246,
+            "peak_s": 0.775,
+            "frame": 47.5,
+            "joint": "Thigh.R"
+          },
+          "acceleration": {
+            "rms": 3580.5633,
+            "median": 1004.472,
+            "p95": 7890.4059,
+            "p99": 11170.2121,
+            "peak": 15231.2493,
+            "peak_s": 1.166667,
+            "frame": 71.0,
+            "joint": "Thigh.R"
+          },
+          "jerk": {
+            "rms": 128397.8884,
+            "median": 8664.707,
+            "p95": 319222.7603,
+            "p99": 534702.5649,
+            "peak": 822497.0187,
+            "peak_s": 1.125,
+            "frame": 68.5,
+            "joint": "Thigh.R"
+          },
+          "band_jerk": {
+            "rms": 72464.2417,
+            "median": 8157.5803,
+            "p95": 178250.7354,
+            "p99": 233126.9487,
+            "peak": 314690.9922,
+            "peak_s": 1.141667,
+            "frame": 69.5,
+            "joint": "Thigh.R"
+          }
+        },
+        "Calf.R": {
+          "speed": {
+            "rms": 289.3692,
+            "median": 130.2362,
+            "p95": 677.6565,
+            "p99": 854.0551,
+            "peak": 1092.6023,
+            "peak_s": 1.258333,
+            "frame": 76.5,
+            "joint": "Calf.R"
+          },
+          "acceleration": {
+            "rms": 5665.9758,
+            "median": 845.0263,
+            "p95": 13643.04,
+            "p99": 18699.2387,
+            "peak": 25446.6997,
+            "peak_s": 1.183333,
+            "frame": 72.0,
+            "joint": "Calf.R"
+          },
+          "jerk": {
+            "rms": 236582.8095,
+            "median": 6729.2275,
+            "p95": 538503.2588,
+            "p99": 1124011.2785,
+            "peak": 1907609.8137,
+            "peak_s": 1.258333,
+            "frame": 76.5,
+            "joint": "Calf.R"
+          },
+          "band_jerk": {
+            "rms": 126551.612,
+            "median": 5669.5955,
+            "p95": 320544.6259,
+            "p99": 420932.7483,
+            "peak": 476865.9756,
+            "peak_s": 1.141667,
+            "frame": 69.5,
+            "joint": "Calf.R"
+          }
+        },
+        "Arm.R": {
+          "speed": {
+            "rms": 236.4897,
+            "median": 145.3083,
+            "p95": 492.0562,
+            "p99": 650.4933,
+            "peak": 714.2426,
+            "peak_s": 5.925,
+            "frame": 356.5,
+            "joint": "Arm.R"
+          },
+          "acceleration": {
+            "rms": 2359.27,
+            "median": 733.971,
+            "p95": 5243.9568,
+            "p99": 8763.6123,
+            "peak": 10969.3104,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Arm.R"
+          },
+          "jerk": {
+            "rms": 86894.4561,
+            "median": 6277.2561,
+            "p95": 127830.7337,
+            "p99": 366949.221,
+            "peak": 1134052.9473,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Arm.R"
+          },
+          "band_jerk": {
+            "rms": 38890.5012,
+            "median": 2919.3055,
+            "p95": 83233.9004,
+            "p99": 202425.4811,
+            "peak": 254244.2553,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Arm.R"
+          }
+        },
+        "Fore.R": {
+          "speed": {
+            "rms": 160.5713,
+            "median": 86.6177,
+            "p95": 310.9099,
+            "p99": 494.4135,
+            "peak": 936.7476,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Fore.R"
+          },
+          "acceleration": {
+            "rms": 2983.9578,
+            "median": 362.6818,
+            "p95": 5027.1016,
+            "p99": 14632.7821,
+            "peak": 27642.8193,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Fore.R"
+          },
+          "jerk": {
+            "rms": 150357.5513,
+            "median": 3361.281,
+            "p95": 101773.4642,
+            "p99": 400372.6323,
+            "peak": 2513996.7684,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Fore.R"
+          },
+          "band_jerk": {
+            "rms": 73939.0818,
+            "median": 264.4989,
+            "p95": 104094.824,
+            "p99": 443309.3259,
+            "peak": 604165.5405,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Fore.R"
+          }
+        },
+        "Arm.L": {
+          "speed": {
+            "rms": 203.7995,
+            "median": 140.1553,
+            "p95": 375.5202,
+            "p99": 441.6283,
+            "peak": 452.37,
+            "peak_s": 0.891667,
+            "frame": 54.5,
+            "joint": "Arm.L"
+          },
+          "acceleration": {
+            "rms": 1438.8529,
+            "median": 657.846,
+            "p95": 2983.302,
+            "p99": 4692.2492,
+            "peak": 5480.4255,
+            "peak_s": 1.166667,
+            "frame": 71.0,
+            "joint": "Arm.L"
+          },
+          "jerk": {
+            "rms": 43715.0246,
+            "median": 3829.004,
+            "p95": 63976.7824,
+            "p99": 178728.7368,
+            "peak": 476200.3479,
+            "peak_s": 1.175,
+            "frame": 71.5,
+            "joint": "Arm.L"
+          },
+          "band_jerk": {
+            "rms": 14666.1707,
+            "median": 1653.8919,
+            "p95": 33664.0878,
+            "p99": 60854.2276,
+            "peak": 77634.1917,
+            "peak_s": 1.158333,
+            "frame": 70.5,
+            "joint": "Arm.L"
+          }
+        },
+        "Fore.L": {
+          "speed": {
+            "rms": 113.9952,
+            "median": 64.9277,
+            "p95": 216.7043,
+            "p99": 404.0925,
+            "peak": 443.5529,
+            "peak_s": 5.925,
+            "frame": 356.5,
+            "joint": "Fore.L"
+          },
+          "acceleration": {
+            "rms": 921.1608,
+            "median": 266.7155,
+            "p95": 1904.3194,
+            "p99": 4132.2802,
+            "peak": 4575.0821,
+            "peak_s": 5.833333,
+            "frame": 351.0,
+            "joint": "Fore.L"
+          },
+          "jerk": {
+            "rms": 20007.7916,
+            "median": 1373.4621,
+            "p95": 28881.7662,
+            "p99": 73485.4682,
+            "peak": 240642.1589,
+            "peak_s": 1.175,
+            "frame": 71.5,
+            "joint": "Fore.L"
+          },
+          "band_jerk": {
+            "rms": 5778.7193,
+            "median": 65.3139,
+            "p95": 11712.4428,
+            "p99": 31134.3124,
+            "peak": 41285.1675,
+            "peak_s": 1.158333,
+            "frame": 70.5,
+            "joint": "Fore.L"
+          }
+        },
+        "Spine": {
+          "speed": {
+            "rms": 95.4729,
+            "median": 64.5571,
+            "p95": 171.3041,
+            "p99": 250.0251,
+            "peak": 254.7102,
+            "peak_s": 5.675,
+            "frame": 341.5,
+            "joint": "Spine"
+          },
+          "acceleration": {
+            "rms": 742.2135,
+            "median": 277.1669,
+            "p95": 1727.6831,
+            "p99": 2523.5044,
+            "peak": 2988.6644,
+            "peak_s": 1.183333,
+            "frame": 72.0,
+            "joint": "Spine"
+          },
+          "jerk": {
+            "rms": 28241.6051,
+            "median": 2011.2451,
+            "p95": 58965.1967,
+            "p99": 138470.2251,
+            "peak": 209746.835,
+            "peak_s": 5.858333,
+            "frame": 352.5,
+            "joint": "Spine"
+          },
+          "band_jerk": {
+            "rms": 8829.3276,
+            "median": 1164.6905,
+            "p95": 21546.5254,
+            "p99": 29455.7815,
+            "peak": 38743.0698,
+            "peak_s": 0.841667,
+            "frame": 51.5,
+            "joint": "Spine"
+          }
+        },
+        "Head": {
+          "speed": {
+            "rms": 43.4892,
+            "median": 29.1185,
+            "p95": 86.0286,
+            "p99": 94.5384,
+            "peak": 96.0981,
+            "peak_s": 2.075,
+            "frame": 125.5,
+            "joint": "Head"
+          },
+          "acceleration": {
+            "rms": 329.4629,
+            "median": 165.9777,
+            "p95": 572.3693,
+            "p99": 1248.2091,
+            "peak": 1922.8316,
+            "peak_s": 5.866667,
+            "frame": 353.0,
+            "joint": "Head"
+          },
+          "jerk": {
+            "rms": 13675.3975,
+            "median": 1547.904,
+            "p95": 31413.326,
+            "p99": 67458.1956,
+            "peak": 104924.6061,
+            "peak_s": 5.858333,
+            "frame": 352.5,
+            "joint": "Head"
+          },
+          "band_jerk": {
+            "rms": 4035.7484,
+            "median": 564.8821,
+            "p95": 9504.2633,
+            "p99": 15288.1492,
+            "peak": 19628.7673,
+            "peak_s": 0.841667,
+            "frame": 51.5,
+            "joint": "Head"
+          }
+        }
+      },
+      "pooled": {
+        "Thigh": {
+          "speed": {
+            "rms": 283.9442,
+            "median": 145.5414,
+            "p95": 570.7827,
+            "p99": 836.3062,
+            "peak": 1315.5871,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Thigh.L"
+          },
+          "acceleration": {
+            "rms": 4473.3056,
+            "median": 1282.0961,
+            "p95": 8778.1695,
+            "p99": 15106.7439,
+            "peak": 34495.4384,
+            "peak_s": 5.583333,
+            "frame": 336.0,
+            "joint": "Thigh.L"
+          },
+          "jerk": {
+            "rms": 178226.0759,
+            "median": 15550.6319,
+            "p95": 336548.3818,
+            "p99": 806032.0269,
+            "peak": 1914514.0411,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Thigh.L"
+          },
+          "band_jerk": {
+            "rms": 104391.2154,
+            "median": 12976.6926,
+            "p95": 174030.0017,
+            "p99": 587623.8074,
+            "peak": 946145.4875,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Thigh.L"
+          }
+        },
+        "Calf": {
+          "speed": {
+            "rms": 288.2534,
+            "median": 143.8203,
+            "p95": 640.0208,
+            "p99": 961.6305,
+            "peak": 1310.0242,
+            "peak_s": 5.641667,
+            "frame": 339.5,
+            "joint": "Calf.L"
+          },
+          "acceleration": {
+            "rms": 5968.8189,
+            "median": 1267.3831,
+            "p95": 13839.1499,
+            "p99": 24472.6562,
+            "peak": 28483.1917,
+            "peak_s": 5.9,
+            "frame": 355.0,
+            "joint": "Calf.L"
+          },
+          "jerk": {
+            "rms": 243561.3992,
+            "median": 11735.6213,
+            "p95": 532188.4767,
+            "p99": 1151084.5855,
+            "peak": 1907609.8137,
+            "peak_s": 1.258333,
+            "frame": 76.5,
+            "joint": "Calf.R"
+          },
+          "band_jerk": {
+            "rms": 107682.9654,
+            "median": 12395.7613,
+            "p95": 275836.6609,
+            "p99": 402010.9323,
+            "peak": 476865.9756,
+            "peak_s": 1.141667,
+            "frame": 69.5,
+            "joint": "Calf.R"
+          }
+        },
+        "Sole": {
+          "speed": {
+            "rms": 258.2109,
+            "median": 132.5153,
+            "p95": 511.8114,
+            "p99": 824.526,
+            "peak": 1268.5973,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Sole.L"
+          },
+          "acceleration": {
+            "rms": 4731.8899,
+            "median": 1412.8018,
+            "p95": 9184.0011,
+            "p99": 21017.5332,
+            "peak": 27322.6191,
+            "peak_s": 5.55,
+            "frame": 334.0,
+            "joint": "Sole.L"
+          },
+          "jerk": {
+            "rms": 197080.0723,
+            "median": 23919.113,
+            "p95": 311666.2939,
+            "p99": 867154.9221,
+            "peak": 1650203.4671,
+            "peak_s": 5.558333,
+            "frame": 334.5,
+            "joint": "Sole.L"
+          },
+          "band_jerk": {
+            "rms": 105944.5584,
+            "median": 17010.9154,
+            "p95": 138367.932,
+            "p99": 569020.2931,
+            "peak": 741031.7314,
+            "peak_s": 5.575,
+            "frame": 335.5,
+            "joint": "Sole.L"
+          }
+        },
+        "Arm": {
+          "speed": {
+            "rms": 220.7506,
+            "median": 141.564,
+            "p95": 417.6556,
+            "p99": 583.5473,
+            "peak": 714.2426,
+            "peak_s": 5.925,
+            "frame": 356.5,
+            "joint": "Arm.R"
+          },
+          "acceleration": {
+            "rms": 1954.0282,
+            "median": 688.3982,
+            "p95": 3852.1482,
+            "p99": 7579.3132,
+            "peak": 10969.3104,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Arm.R"
+          },
+          "jerk": {
+            "rms": 68780.9926,
+            "median": 4814.5105,
+            "p95": 106875.3049,
+            "p99": 256162.3382,
+            "peak": 1134052.9473,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Arm.R"
+          },
+          "band_jerk": {
+            "rms": 29390.1994,
+            "median": 2145.6566,
+            "p95": 54932.4399,
+            "p99": 130382.0174,
+            "peak": 254244.2553,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Arm.R"
+          }
+        },
+        "Fore": {
+          "speed": {
+            "rms": 139.2445,
+            "median": 74.0901,
+            "p95": 231.6894,
+            "p99": 476.6669,
+            "peak": 936.7476,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Fore.R"
+          },
+          "acceleration": {
+            "rms": 2208.228,
+            "median": 324.4382,
+            "p95": 3290.4937,
+            "p99": 7852.7862,
+            "peak": 27642.8193,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Fore.R"
+          },
+          "jerk": {
+            "rms": 107256.0137,
+            "median": 2187.3906,
+            "p95": 58314.8829,
+            "p99": 240164.5759,
+            "peak": 2513996.7684,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Fore.R"
+          },
+          "band_jerk": {
+            "rms": 52442.2607,
+            "median": 132.0284,
+            "p95": 31318.7835,
+            "p99": 284378.1171,
+            "peak": 604165.5405,
+            "peak_s": 5.441667,
+            "frame": 327.5,
+            "joint": "Fore.R"
+          }
+        },
+        "Spine": {
+          "speed": {
+            "rms": 95.4729,
+            "median": 64.5571,
+            "p95": 171.3041,
+            "p99": 250.0251,
+            "peak": 254.7102,
+            "peak_s": 5.675,
+            "frame": 341.5,
+            "joint": "Spine"
+          },
+          "acceleration": {
+            "rms": 742.2135,
+            "median": 277.1669,
+            "p95": 1727.6831,
+            "p99": 2523.5044,
+            "peak": 2988.6644,
+            "peak_s": 1.183333,
+            "frame": 72.0,
+            "joint": "Spine"
+          },
+          "jerk": {
+            "rms": 28241.6051,
+            "median": 2011.2451,
+            "p95": 58965.1967,
+            "p99": 138470.2251,
+            "peak": 209746.835,
+            "peak_s": 5.858333,
+            "frame": 352.5,
+            "joint": "Spine"
+          },
+          "band_jerk": {
+            "rms": 8829.3276,
+            "median": 1164.6905,
+            "p95": 21546.5254,
+            "p99": 29455.7815,
+            "peak": 38743.0698,
+            "peak_s": 0.841667,
+            "frame": 51.5,
+            "joint": "Spine"
+          }
+        },
+        "Head": {
+          "speed": {
+            "rms": 43.4892,
+            "median": 29.1185,
+            "p95": 86.0286,
+            "p99": 94.5384,
+            "peak": 96.0981,
+            "peak_s": 2.075,
+            "frame": 125.5,
+            "joint": "Head"
+          },
+          "acceleration": {
+            "rms": 329.4629,
+            "median": 165.9777,
+            "p95": 572.3693,
+            "p99": 1248.2091,
+            "peak": 1922.8316,
+            "peak_s": 5.866667,
+            "frame": 353.0,
+            "joint": "Head"
+          },
+          "jerk": {
+            "rms": 13675.3975,
+            "median": 1547.904,
+            "p95": 31413.326,
+            "p99": 67458.1956,
+            "peak": 104924.6061,
+            "peak_s": 5.858333,
+            "frame": 352.5,
+            "joint": "Head"
+          },
+          "band_jerk": {
+            "rms": 4035.7484,
+            "median": 564.8821,
+            "p95": 9504.2633,
+            "p99": 15288.1492,
+            "peak": 19628.7673,
+            "peak_s": 0.841667,
+            "frame": 51.5,
+            "joint": "Head"
+          }
+        }
+      },
+      "band_events": [
+        {
+          "joint": "Thigh.L",
+          "t_s": 5.55833,
+          "frame": 334.5,
+          "value": 946145.49
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 1.14167,
+          "frame": 69.5,
+          "value": 476865.98
+        },
+        {
+          "joint": "Fore.R",
+          "t_s": 5.425,
+          "frame": 326.5,
+          "value": 471175.5
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 0.95833,
+          "frame": 58.5,
+          "value": 405990.52
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 3.025,
+          "frame": 182.5,
+          "value": 391848.8
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 0.59167,
+          "frame": 36.5,
+          "value": 383384.37
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 1.30833,
+          "frame": 79.5,
+          "value": 355328.73
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 1.475,
+          "frame": 89.5,
+          "value": 330092.66
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 3.525,
+          "frame": 212.5,
+          "value": 231884.65
+        },
+        {
+          "joint": "Thigh.R",
+          "t_s": 0.79167,
+          "frame": 48.5,
+          "value": 230394.39
+        },
+        {
+          "joint": "Thigh.L",
+          "t_s": 0.44167,
+          "frame": 27.5,
+          "value": 209983.88
+        },
+        {
+          "joint": "Calf.L",
+          "t_s": 2.475,
+          "frame": 149.5,
+          "value": 183502.2
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 3.19167,
+          "frame": 192.5,
+          "value": 171408.39
+        },
+        {
+          "joint": "Sole.L",
+          "t_s": 2.30833,
+          "frame": 139.5,
+          "value": 138820.9
+        },
+        {
+          "joint": "Fore.R",
+          "t_s": 5.14167,
+          "frame": 309.5,
+          "value": 115262.68
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 2.89167,
+          "frame": 174.5,
+          "value": 115076.79
+        }
+      ]
+    },
+    "120": {
+      "n_poses": 719,
+      "individual": {
+        "Thigh.L": {
+          "speed": {
+            "rms": 307.936,
+            "median": 161.7676,
+            "p95": 621.4803,
+            "p99": 967.748,
+            "peak": 1315.5874,
+            "peak_s": 5.5625,
+            "frame": 334.75,
+            "joint": "Thigh.L"
+          },
+          "acceleration": {
+            "rms": 7370.5714,
+            "median": 1.228,
+            "p95": 12314.2911,
+            "p99": 28790.0564,
+            "peak": 68991.0303,
+            "peak_s": 5.583333,
+            "frame": 336.0,
+            "joint": "Thigh.L"
+          },
+          "jerk": {
+            "rms": 1251703.0592,
+            "median": 333514.7439,
+            "p95": 2434727.9447,
+            "p99": 6270643.6231,
+            "peak": 8278952.2807,
+            "peak_s": 5.579167,
+            "frame": 335.75,
+            "joint": "Thigh.L"
+          },
+          "band_jerk": {
+            "rms": 126321.8401,
+            "median": 16914.3829,
+            "p95": 164705.5645,
+            "p99": 694471.8481,
+            "peak": 919873.5846,
+            "peak_s": 5.5625,
+            "frame": 334.75,
+            "joint": "Thigh.L"
+          }
+        },
+        "Calf.L": {
+          "speed": {
+            "rms": 287.1334,
+            "median": 154.4812,
+            "p95": 500.5438,
+            "p99": 1046.9188,
+            "peak": 1310.0252,
+            "peak_s": 5.6375,
+            "frame": 339.25,
+            "joint": "Calf.L"
+          },
+          "acceleration": {
+            "rms": 8842.5915,
+            "median": 0.591,
+            "p95": 17612.3757,
+            "p99": 42255.1826,
+            "peak": 56966.292,
+            "peak_s": 5.9,
+            "frame": 355.0,
+            "joint": "Calf.L"
+          },
+          "jerk": {
+            "rms": 1501685.1109,
+            "median": 363653.831,
+            "p95": 3747265.1901,
+            "p99": 6431883.6529,
+            "peak": 6835966.9068,
+            "peak_s": 5.904167,
+            "frame": 355.25,
+            "joint": "Calf.L"
+          },
+          "band_jerk": {
+            "rms": 83483.0,
+            "median": 15811.172,
+            "p95": 188966.6329,
+            "p99": 332428.7577,
+            "peak": 458931.2647,
+            "peak_s": 5.5375,
+            "frame": 333.25,
+            "joint": "Calf.L"
+          }
+        },
+        "Sole.L": {
+          "speed": {
+            "rms": 258.2109,
+            "median": 132.5153,
+            "p95": 512.1693,
+            "p99": 865.0287,
+            "peak": 1268.5993,
+            "peak_s": 5.554167,
+            "frame": 334.25,
+            "joint": "Sole.L"
+          },
+          "acceleration": {
+            "rms": 6687.2443,
+            "median": 0.5726,
+            "p95": 12839.9919,
+            "p99": 31113.0169,
+            "peak": 54645.5772,
+            "peak_s": 5.55,
+            "frame": 334.0,
+            "joint": "Sole.L"
+          },
+          "jerk": {
+            "rms": 1135656.8408,
+            "median": 339062.6481,
+            "p95": 2207287.0204,
+            "p99": 5053692.7344,
+            "peak": 6557527.2159,
+            "peak_s": 5.554167,
+            "frame": 334.25,
+            "joint": "Sole.L"
+          },
+          "band_jerk": {
+            "rms": 103527.9837,
+            "median": 18351.6006,
+            "p95": 139602.2214,
+            "p99": 574636.0718,
+            "peak": 734817.2521,
+            "peak_s": 5.570833,
+            "frame": 335.25,
+            "joint": "Sole.L"
+          }
+        },
+        "Thigh.R": {
+          "speed": {
+            "rms": 257.7285,
+            "median": 128.4059,
+            "p95": 536.3969,
+            "p99": 772.5668,
+            "peak": 837.6251,
+            "peak_s": 0.779167,
+            "frame": 47.75,
+            "joint": "Thigh.R"
+          },
+          "acceleration": {
+            "rms": 5060.1579,
+            "median": 0.6621,
+            "p95": 12651.3213,
+            "p99": 18828.5544,
+            "peak": 30462.8608,
+            "peak_s": 1.166667,
+            "frame": 71.0,
+            "joint": "Thigh.R"
+          },
+          "jerk": {
+            "rms": 859338.2925,
+            "median": 241035.4843,
+            "p95": 1893860.6889,
+            "p99": 2681902.9616,
+            "peak": 3655597.9385,
+            "peak_s": 1.1625,
+            "frame": 70.75,
+            "joint": "Thigh.R"
+          },
+          "band_jerk": {
+            "rms": 69636.8232,
+            "median": 7867.6157,
+            "p95": 177596.9107,
+            "p99": 229963.0345,
+            "peak": 313496.8313,
+            "peak_s": 1.1375,
+            "frame": 69.25,
+            "joint": "Thigh.R"
+          }
+        },
+        "Calf.R": {
+          "speed": {
+            "rms": 289.3692,
+            "median": 130.2362,
+            "p95": 678.3901,
+            "p99": 857.948,
+            "peak": 1092.6026,
+            "peak_s": 1.254167,
+            "frame": 76.25,
+            "joint": "Calf.R"
+          },
+          "acceleration": {
+            "rms": 8007.3203,
+            "median": 0.801,
+            "p95": 18673.8542,
+            "p99": 33258.2332,
+            "peak": 50893.2568,
+            "peak_s": 1.183333,
+            "frame": 72.0,
+            "joint": "Calf.R"
+          },
+          "jerk": {
+            "rms": 1359837.6761,
+            "median": 202799.7992,
+            "p95": 3276524.2066,
+            "p99": 4497712.0283,
+            "peak": 6107183.429,
+            "peak_s": 1.1875,
+            "frame": 72.25,
+            "joint": "Calf.R"
+          },
+          "band_jerk": {
+            "rms": 121867.1079,
+            "median": 5818.6136,
+            "p95": 319289.6241,
+            "p99": 400011.6791,
+            "peak": 468909.6599,
+            "peak_s": 1.145833,
+            "frame": 69.75,
+            "joint": "Calf.R"
+          }
+        },
+        "Arm.R": {
+          "speed": {
+            "rms": 236.4897,
+            "median": 145.3083,
+            "p95": 492.0877,
+            "p99": 665.6886,
+            "peak": 714.2431,
+            "peak_s": 5.929167,
+            "frame": 356.75,
+            "joint": "Arm.R"
+          },
+          "acceleration": {
+            "rms": 3334.19,
+            "median": 0.6363,
+            "p95": 6844.3686,
+            "p99": 15155.9912,
+            "peak": 21938.6223,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Arm.R"
+          },
+          "jerk": {
+            "rms": 566226.8081,
+            "median": 176124.6429,
+            "p95": 1258622.0118,
+            "p99": 2111057.3741,
+            "peak": 2632661.2608,
+            "peak_s": 5.445833,
+            "frame": 327.75,
+            "joint": "Arm.R"
+          },
+          "band_jerk": {
+            "rms": 37577.435,
+            "median": 3151.5525,
+            "p95": 89386.0798,
+            "p99": 182696.7048,
+            "peak": 246625.7115,
+            "peak_s": 5.4375,
+            "frame": 327.25,
+            "joint": "Arm.R"
+          }
+        },
+        "Fore.R": {
+          "speed": {
+            "rms": 160.5713,
+            "median": 86.6177,
+            "p95": 311.9888,
+            "p99": 501.4744,
+            "peak": 936.7477,
+            "peak_s": 5.4375,
+            "frame": 327.25,
+            "joint": "Fore.R"
+          },
+          "acceleration": {
+            "rms": 4217.0049,
+            "median": 0.6318,
+            "p95": 4912.9916,
+            "p99": 15700.8443,
+            "peak": 55285.6497,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Fore.R"
+          },
+          "jerk": {
+            "rms": 716148.226,
+            "median": 87019.6779,
+            "p95": 1211709.2316,
+            "p99": 3544470.0596,
+            "peak": 6634283.8006,
+            "peak_s": 5.454167,
+            "frame": 328.25,
+            "joint": "Fore.R"
+          },
+          "band_jerk": {
+            "rms": 71040.1386,
+            "median": 245.9529,
+            "p95": 104457.6627,
+            "p99": 400495.7523,
+            "peak": 581851.0294,
+            "peak_s": 5.4375,
+            "frame": 327.25,
+            "joint": "Fore.R"
+          }
+        },
+        "Arm.L": {
+          "speed": {
+            "rms": 203.7995,
+            "median": 140.1553,
+            "p95": 375.5386,
+            "p99": 444.8918,
+            "peak": 452.3701,
+            "peak_s": 0.8875,
+            "frame": 54.25,
+            "joint": "Arm.L"
+          },
+          "acceleration": {
+            "rms": 2033.4161,
+            "median": 0.6669,
+            "p95": 5320.4348,
+            "p99": 7990.3043,
+            "peak": 10960.6692,
+            "peak_s": 1.166667,
+            "frame": 71.0,
+            "joint": "Arm.L"
+          },
+          "jerk": {
+            "rms": 345321.4051,
+            "median": 157934.713,
+            "p95": 719088.524,
+            "p99": 1147516.6223,
+            "peak": 1315276.4448,
+            "peak_s": 1.170833,
+            "frame": 71.25,
+            "joint": "Arm.L"
+          },
+          "band_jerk": {
+            "rms": 14066.42,
+            "median": 1446.3084,
+            "p95": 35117.0022,
+            "p99": 57902.2646,
+            "peak": 73513.3057,
+            "peak_s": 1.154167,
+            "frame": 70.25,
+            "joint": "Arm.L"
+          }
+        },
+        "Fore.L": {
+          "speed": {
+            "rms": 113.9952,
+            "median": 64.9277,
+            "p95": 216.7083,
+            "p99": 413.0743,
+            "peak": 443.5531,
+            "peak_s": 5.920833,
+            "frame": 356.25,
+            "joint": "Fore.L"
+          },
+          "acceleration": {
+            "rms": 1301.8048,
+            "median": 0.7021,
+            "p95": 2971.4177,
+            "p99": 6078.3987,
+            "peak": 9150.2498,
+            "peak_s": 5.833333,
+            "frame": 351.0,
+            "joint": "Fore.L"
+          },
+          "jerk": {
+            "rms": 221077.0301,
+            "median": 64013.5488,
+            "p95": 460224.937,
+            "p99": 1031166.8465,
+            "peak": 1098047.3504,
+            "peak_s": 5.8375,
+            "frame": 351.25,
+            "joint": "Fore.L"
+          },
+          "band_jerk": {
+            "rms": 5552.6708,
+            "median": 61.2285,
+            "p95": 11412.7465,
+            "p99": 30946.8468,
+            "peak": 39518.3504,
+            "peak_s": 1.154167,
+            "frame": 70.25,
+            "joint": "Fore.L"
+          }
+        },
+        "Spine": {
+          "speed": {
+            "rms": 95.4729,
+            "median": 64.5571,
+            "p95": 171.3533,
+            "p99": 251.3751,
+            "peak": 254.7103,
+            "peak_s": 5.679167,
+            "frame": 341.75,
+            "joint": "Spine"
+          },
+          "acceleration": {
+            "rms": 1048.9126,
+            "median": 0.5375,
+            "p95": 2308.9241,
+            "p99": 4431.8091,
+            "peak": 5977.3954,
+            "peak_s": 1.183333,
+            "frame": 72.0,
+            "joint": "Spine"
+          },
+          "jerk": {
+            "rms": 178130.0327,
+            "median": 66543.431,
+            "p95": 418989.2085,
+            "p99": 613826.8689,
+            "peak": 717300.5367,
+            "peak_s": 1.179167,
+            "frame": 71.75,
+            "joint": "Spine"
+          },
+          "band_jerk": {
+            "rms": 8490.134,
+            "median": 1121.7451,
+            "p95": 20654.1999,
+            "p99": 31868.9414,
+            "peak": 36678.3507,
+            "peak_s": 0.8375,
+            "frame": 51.25,
+            "joint": "Spine"
+          }
+        },
+        "Head": {
+          "speed": {
+            "rms": 43.4892,
+            "median": 29.1185,
+            "p95": 86.0785,
+            "p99": 94.9285,
+            "peak": 96.0981,
+            "peak_s": 2.079167,
+            "frame": 125.75,
+            "joint": "Head"
+          },
+          "acceleration": {
+            "rms": 465.6045,
+            "median": 0.3245,
+            "p95": 946.6043,
+            "p99": 1690.0828,
+            "peak": 3845.629,
+            "peak_s": 5.866667,
+            "frame": 353.0,
+            "joint": "Head"
+          },
+          "jerk": {
+            "rms": 79070.6178,
+            "median": 39828.6948,
+            "p95": 137661.448,
+            "p99": 319344.2672,
+            "peak": 461481.0755,
+            "peak_s": 5.8625,
+            "frame": 352.75,
+            "joint": "Head"
+          },
+          "band_jerk": {
+            "rms": 3883.9731,
+            "median": 536.0263,
+            "p95": 8970.0238,
+            "p99": 16614.2325,
+            "peak": 18879.0633,
+            "peak_s": 0.779167,
+            "frame": 47.75,
+            "joint": "Head"
+          }
+        }
+      },
+      "pooled": {
+        "Thigh": {
+          "speed": {
+            "rms": 283.9442,
+            "median": 145.5414,
+            "p95": 572.7131,
+            "p99": 837.6248,
+            "peak": 1315.5874,
+            "peak_s": 5.5625,
+            "frame": 334.75,
+            "joint": "Thigh.L"
+          },
+          "acceleration": {
+            "rms": 6321.8083,
+            "median": 0.9451,
+            "p95": 12584.4824,
+            "p99": 24158.9565,
+            "peak": 68991.0303,
+            "peak_s": 5.583333,
+            "frame": 336.0,
+            "joint": "Thigh.L"
+          },
+          "jerk": {
+            "rms": 1073597.4221,
+            "median": 307682.3757,
+            "p95": 2107580.8137,
+            "p99": 3655591.0121,
+            "peak": 8278952.2807,
+            "peak_s": 5.579167,
+            "frame": 335.75,
+            "joint": "Thigh.L"
+          },
+          "band_jerk": {
+            "rms": 101996.3098,
+            "median": 12498.0023,
+            "p95": 176127.4388,
+            "p99": 616481.5542,
+            "peak": 919873.5846,
+            "peak_s": 5.5625,
+            "frame": 334.75,
+            "joint": "Thigh.L"
+          }
+        },
+        "Calf": {
+          "speed": {
+            "rms": 288.2534,
+            "median": 143.8204,
+            "p95": 640.3404,
+            "p99": 964.4537,
+            "peak": 1310.0252,
+            "peak_s": 5.6375,
+            "frame": 339.25,
+            "joint": "Calf.L"
+          },
+          "acceleration": {
+            "rms": 8435.3009,
+            "median": 0.7151,
+            "p95": 18416.0105,
+            "p99": 37445.6626,
+            "peak": 56966.292,
+            "peak_s": 5.9,
+            "frame": 355.0,
+            "joint": "Calf.L"
+          },
+          "jerk": {
+            "rms": 1432518.181,
+            "median": 304230.3956,
+            "p95": 3337538.3376,
+            "p99": 5889011.533,
+            "peak": 6835966.9068,
+            "peak_s": 5.904167,
+            "frame": 355.25,
+            "joint": "Calf.L"
+          },
+          "band_jerk": {
+            "rms": 104453.3467,
+            "median": 12464.6579,
+            "p95": 273055.9054,
+            "p99": 392234.2988,
+            "peak": 468909.6599,
+            "peak_s": 1.145833,
+            "frame": 69.75,
+            "joint": "Calf.R"
+          }
+        },
+        "Sole": {
+          "speed": {
+            "rms": 258.2109,
+            "median": 132.5153,
+            "p95": 512.1693,
+            "p99": 865.0287,
+            "peak": 1268.5993,
+            "peak_s": 5.554167,
+            "frame": 334.25,
+            "joint": "Sole.L"
+          },
+          "acceleration": {
+            "rms": 6687.2443,
+            "median": 0.5726,
+            "p95": 12839.9919,
+            "p99": 31113.0169,
+            "peak": 54645.5772,
+            "peak_s": 5.55,
+            "frame": 334.0,
+            "joint": "Sole.L"
+          },
+          "jerk": {
+            "rms": 1135656.8408,
+            "median": 339062.6481,
+            "p95": 2207287.0204,
+            "p99": 5053692.7344,
+            "peak": 6557527.2159,
+            "peak_s": 5.554167,
+            "frame": 334.25,
+            "joint": "Sole.L"
+          },
+          "band_jerk": {
+            "rms": 103527.9837,
+            "median": 18351.6006,
+            "p95": 139602.2214,
+            "p99": 574636.0718,
+            "peak": 734817.2521,
+            "peak_s": 5.570833,
+            "frame": 335.25,
+            "joint": "Sole.L"
+          }
+        },
+        "Arm": {
+          "speed": {
+            "rms": 220.7506,
+            "median": 141.5641,
+            "p95": 417.9228,
+            "p99": 583.7119,
+            "peak": 714.2431,
+            "peak_s": 5.929167,
+            "frame": 356.75,
+            "joint": "Arm.R"
+          },
+          "acceleration": {
+            "rms": 2761.4855,
+            "median": 0.6516,
+            "p95": 5888.0906,
+            "p99": 11765.3326,
+            "peak": 21938.6223,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Arm.R"
+          },
+          "jerk": {
+            "rms": 468966.7745,
+            "median": 165203.4956,
+            "p95": 926860.5573,
+            "p99": 1823707.1669,
+            "peak": 2632661.2608,
+            "peak_s": 5.445833,
+            "frame": 327.75,
+            "joint": "Arm.R"
+          },
+          "band_jerk": {
+            "rms": 28371.8857,
+            "median": 2057.4539,
+            "p95": 53396.2274,
+            "p99": 132402.5216,
+            "peak": 246625.7115,
+            "peak_s": 5.4375,
+            "frame": 327.25,
+            "joint": "Arm.R"
+          }
+        },
+        "Fore": {
+          "speed": {
+            "rms": 139.2445,
+            "median": 74.0901,
+            "p95": 232.1818,
+            "p99": 478.1958,
+            "peak": 936.7477,
+            "peak_s": 5.4375,
+            "frame": 327.25,
+            "joint": "Fore.R"
+          },
+          "acceleration": {
+            "rms": 3120.7232,
+            "median": 0.6669,
+            "p95": 3458.1393,
+            "p99": 12014.227,
+            "peak": 55285.6497,
+            "peak_s": 5.45,
+            "frame": 328.0,
+            "joint": "Fore.R"
+          },
+          "jerk": {
+            "rms": 529973.2705,
+            "median": 77868.8298,
+            "p95": 795932.1837,
+            "p99": 1893123.4992,
+            "peak": 6634283.8006,
+            "peak_s": 5.454167,
+            "frame": 328.25,
+            "joint": "Fore.R"
+          },
+          "band_jerk": {
+            "rms": 50386.1759,
+            "median": 112.0432,
+            "p95": 34534.3608,
+            "p99": 286182.4899,
+            "peak": 581851.0294,
+            "peak_s": 5.4375,
+            "frame": 327.25,
+            "joint": "Fore.R"
+          }
+        },
+        "Spine": {
+          "speed": {
+            "rms": 95.4729,
+            "median": 64.5571,
+            "p95": 171.3533,
+            "p99": 251.3751,
+            "peak": 254.7103,
+            "peak_s": 5.679167,
+            "frame": 341.75,
+            "joint": "Spine"
+          },
+          "acceleration": {
+            "rms": 1048.9126,
+            "median": 0.5375,
+            "p95": 2308.9241,
+            "p99": 4431.8091,
+            "peak": 5977.3954,
+            "peak_s": 1.183333,
+            "frame": 72.0,
+            "joint": "Spine"
+          },
+          "jerk": {
+            "rms": 178130.0327,
+            "median": 66543.431,
+            "p95": 418989.2085,
+            "p99": 613826.8689,
+            "peak": 717300.5367,
+            "peak_s": 1.179167,
+            "frame": 71.75,
+            "joint": "Spine"
+          },
+          "band_jerk": {
+            "rms": 8490.134,
+            "median": 1121.7451,
+            "p95": 20654.1999,
+            "p99": 31868.9414,
+            "peak": 36678.3507,
+            "peak_s": 0.8375,
+            "frame": 51.25,
+            "joint": "Spine"
+          }
+        },
+        "Head": {
+          "speed": {
+            "rms": 43.4892,
+            "median": 29.1185,
+            "p95": 86.0785,
+            "p99": 94.9285,
+            "peak": 96.0981,
+            "peak_s": 2.079167,
+            "frame": 125.75,
+            "joint": "Head"
+          },
+          "acceleration": {
+            "rms": 465.6045,
+            "median": 0.3245,
+            "p95": 946.6043,
+            "p99": 1690.0828,
+            "peak": 3845.629,
+            "peak_s": 5.866667,
+            "frame": 353.0,
+            "joint": "Head"
+          },
+          "jerk": {
+            "rms": 79070.6178,
+            "median": 39828.6948,
+            "p95": 137661.448,
+            "p99": 319344.2672,
+            "peak": 461481.0755,
+            "peak_s": 5.8625,
+            "frame": 352.75,
+            "joint": "Head"
+          },
+          "band_jerk": {
+            "rms": 3883.9731,
+            "median": 536.0263,
+            "p95": 8970.0238,
+            "p99": 16614.2325,
+            "peak": 18879.0633,
+            "peak_s": 0.779167,
+            "frame": 47.75,
+            "joint": "Head"
+          }
+        }
+      },
+      "band_events": [
+        {
+          "joint": "Thigh.L",
+          "t_s": 5.5625,
+          "frame": 334.75,
+          "value": 919873.58
+        },
+        {
+          "joint": "Fore.R",
+          "t_s": 5.42917,
+          "frame": 326.75,
+          "value": 517284.58
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 1.14583,
+          "frame": 69.75,
+          "value": 468909.66
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 0.9625,
+          "frame": 58.75,
+          "value": 400363.22
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 3.02917,
+          "frame": 182.75,
+          "value": 399061.21
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 0.59583,
+          "frame": 36.75,
+          "value": 367789.11
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 1.30417,
+          "frame": 79.25,
+          "value": 341241.41
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 1.47083,
+          "frame": 89.25,
+          "value": 319305.44
+        },
+        {
+          "joint": "Thigh.R",
+          "t_s": 0.7875,
+          "frame": 48.25,
+          "value": 227772.68
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 3.52917,
+          "frame": 212.75,
+          "value": 223765.45
+        },
+        {
+          "joint": "Thigh.L",
+          "t_s": 0.4375,
+          "frame": 27.25,
+          "value": 202296.63
+        },
+        {
+          "joint": "Calf.L",
+          "t_s": 2.47083,
+          "frame": 149.25,
+          "value": 176987.5
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 3.19583,
+          "frame": 192.75,
+          "value": 167199.97
+        },
+        {
+          "joint": "Sole.L",
+          "t_s": 2.3125,
+          "frame": 139.75,
+          "value": 134837.67
+        },
+        {
+          "joint": "Calf.R",
+          "t_s": 2.89583,
+          "frame": 174.75,
+          "value": 123582.61
+        },
+        {
+          "joint": "Arm.R",
+          "t_s": 5.22083,
+          "frame": 314.25,
+          "value": 114203.23
+        }
+      ]
+    }
+  }
+}

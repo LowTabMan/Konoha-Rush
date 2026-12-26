@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "actions": 104,
+    "armatures": 30,
+    "geometry": 274,
+    "library": 37,
+    "objects": 313,
+    "references": 32
+  },
+  "differences": [],
+  "precision": "Mesh and bind coordinates, weights and key values rounded to 1e-6. Object matrix at frame 1 to 1e-4. Full polygon loops, sRGB bytes, groups, interpolation and reference bytes. Shader trees and workspace layout outside this comparison."
+}

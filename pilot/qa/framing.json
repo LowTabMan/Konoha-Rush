@@ -1,0 +1,42 @@
+{
+  "Tracking": {
+    "min_margin": [
+      12.098264694213867,
+      11,
+      "Naruto_Costume"
+    ],
+    "max_head": 179.80335998535156,
+    "min_head": 60.57019805908203,
+    "off_frames": []
+  },
+  "Contact_1": {
+    "min_margin": [
+      109.8811149597168,
+      180,
+      "Naruto_Costume"
+    ],
+    "max_head": 119.1215591430664,
+    "min_head": 77.16354370117188,
+    "off_frames": []
+  },
+  "Contact_2": {
+    "min_margin": [
+      108.18897247314453,
+      186,
+      "Madara_Uniform"
+    ],
+    "max_head": 90.76258850097656,
+    "min_head": 76.34413146972656,
+    "off_frames": []
+  },
+  "Contact_3": {
+    "min_margin": [
+      41.763038635253906,
+      175,
+      "Raikage_Uniform"
+    ],
+    "max_head": 105.49940490722656,
+    "min_head": 87.33438873291016,
+    "off_frames": []
+  }
+}

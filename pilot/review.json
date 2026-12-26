@@ -1,0 +1,100 @@
+{
+  "plan_sha256": "c82eef0bc795cf2e1e9a58b367ff60dfcc5326db49afca5d47469688b8ce2e8c",
+  "files": {
+    "film": {
+      "path": "film.mp4",
+      "sha256": "d76aa32da7e7061b749afc3441f43039ee10563e32eb1ed4fab9f6dbcb0d7195"
+    },
+    "second": {
+      "path": "second.mp4",
+      "sha256": "643c913e6da20baf248bd0a8cfb7d0a7aea3a8cf9b470fc9d74937de7f328594"
+    },
+    "scene": {
+      "path": "scene.blend",
+      "sha256": "a43e70882ac1c398d000781ca50dc9089253382d6bb8e7aeecfdfee37c4a50ed"
+    }
+  },
+  "dependencies": [
+    {
+      "path": "qa\\summary.json",
+      "sha256": "5eec5c9ef58ea516b69510bef294fd4bb7a90d7fe7058ea5ec5b06aaf8def432"
+    },
+    {
+      "path": "qa\\surfaces.json",
+      "sha256": "3101fcfb3b9eda55fd6bb9a79a835883ea8bf912ed99fe205028fd67e3cf5c11"
+    },
+    {
+      "path": "qa\\framing.json",
+      "sha256": "8b128843162ba26a05ea0eb3ea77b50a95e693b22cc5e2be453a9e4d664d3bbc"
+    },
+    {
+      "path": "qa\\skin.json",
+      "sha256": "a3121b8fb534e2890b8798e2c12962e0d33f9f5e2de1cffe7f411cdd3bd7d4ee"
+    },
+    {
+      "path": "qa\\motion.json",
+      "sha256": "b2f24c186ed78ac4c096e58ada512f50bf4e8933e30e0f3844373732298b21e9"
+    }
+  ],
+  "clips": {
+    "film": {
+      "warnings": [
+        "Possible unmarked cuts or flashes"
+      ],
+      "changes": [
+        40,
+        105,
+        180,
+        255,
+        334
+      ],
+      "holds": []
+    },
+    "second": {
+      "warnings": [],
+      "changes": [],
+      "holds": []
+    }
+  },
+  "input_plan": {
+    "path": "..\\inputs.json",
+    "step": "film",
+    "sha256": "e2e8a4b99b3dafd51071769dfcf3c170e692bc61c1294e702e380194d684b8d8"
+  },
+  "reviewer": "Codex · manual inspection of decoded film and synchronized three-panel recording plus evaluated mesh and timing data",
+  "same_timeline_and_uncut_second_view": true,
+  "warning_review": "The five film transitions at 40, 105, 180, 255 and 334 are the planned changes of shot at 4.64, 5.72, 6.97, 8.23 and 9.54 seconds. The synchronized second angle has neither cuts nor detected holds.",
+  "blockers": [],
+  "findings": {
+    "performance": {
+      "status": "pass",
+      "frame": 72,
+      "observation": "Naruto releases the flexed branch, Madara moves ahead in the middle lane. Four lead changes across the segment. Around 314–320 the tucked leg opens quickly, reaching 27 degrees per sample, without reversing or snapping to a different solution."
+    },
+    "model_and_acting": {
+      "status": "pass",
+      "frame": 141,
+      "observation": "Leaf plate, three cheek lines and gold spikes readable in frontal kick. Rear camera resolves armour and hair silhouette and the Raikage's robe. Shortened shoulder overlap, neck counter-lean and revised tail path cleared the earlier hair hits on Madara. Zero costume versus hair hits across the three builds in 360 frames."
+    },
+    "interaction": {
+      "status": "pass",
+      "frame": 301,
+      "observation": "Palm tracks the short raised fork in the three-quarter close view and the side view. Sole or palm excursion under 0.002 mm in 227 observations over 27 holds. Peak normal error under 0.0012 mm. Ignoring the moving floor would introduce 78–84 mm in the recovery test."
+    },
+    "deformation": {
+      "status": "pass",
+      "frame": 320,
+      "observation": "No collapsed triangles at a 10% area threshold across 21 selected times. Small compressions on fingers, waist and robe folds. Up to 1.745% of a garment’s area flagged at the chosen stretch cutoffs. No visible opening across the torso or loss of the joint contour on the tested views. Ring deviation below 0.00042 percent."
+    },
+    "world_and_lighting": {
+      "status": "pass",
+      "frame": 223,
+      "observation": "The catch and recovery sit on a readable moss lip, with frayed timber, marked kick column and falling warm leaves behind. Background haze is blue. The upper lane is intentionally cropped in several close shots."
+    },
+    "camera_and_timing": {
+      "status": "pass",
+      "frame": 139,
+      "observation": "Six seconds in both encoded streams. 360 unique times at 60 Hz. In the three-panel version the view rotates smoothly behind the athletes for the trunk step. All projected mesh vertices in bounds, over 41 px minimum side clearance. The late wide cut relaxes the face size target to about 61 px for a group view."
+    }
+  }
+}

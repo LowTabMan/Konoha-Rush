@@ -1,0 +1,30 @@
+{
+  "frames": 360,
+  "intervals": 27,
+  "samples": 227,
+  "max_tangent_m": 1.966049969490843e-06,
+  "max_normal_m": 1.1324882507324219e-06,
+  "max_sole_penetration_m": 1.1920928955078125e-06,
+  "max_ring_relative_error": 4.192105566458437e-06,
+  "hair_cloth_frames": 0,
+  "negative_control_m": {
+    "Naruto": 0.0838765799999237,
+    "Madara": 0.0842595100402832,
+    "Raikage": 0.07772040367126465
+  },
+  "max_bone_step_deg": 26.993,
+  "skin_frames_per_mesh": 21,
+  "skin_flags_by_mesh_pct": {
+    "Naruto_Costume": 0.5507,
+    "Naruto_HairMesh": 0.0,
+    "Naruto_Uniform": 0.0,
+    "Madara_Costume": 0.7746,
+    "Madara_HairMesh": 0.0,
+    "Madara_Uniform": 0.0,
+    "Raikage_Costume": 0.7361,
+    "Raikage_HairMesh": 0.0,
+    "Raikage_Uniform": 1.7447
+  },
+  "min_area_ratio": 0.17789132837414143,
+  "near_flat": 0
+}

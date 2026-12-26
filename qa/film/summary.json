@@ -1,0 +1,36 @@
+{
+  "frames": 840,
+  "racers": 4,
+  "intervals": 120,
+  "samples": 817,
+  "max_tangent_m": 5.741879739185474e-06,
+  "max_normal_m": 3.337860107421875e-06,
+  "max_sole_penetration_m": 3.293156623840332e-06,
+  "max_ring_relative_error": 9.647787773126026e-06,
+  "hair_cloth_frames": 0,
+  "negative_control_m": {
+    "Naruto": 0.0838765799999237,
+    "Madara": 0.0842595100402832,
+    "Raikage": 0.07772040367126465,
+    "Sasuke": 0.07475543022155762
+  },
+  "max_bone_step_deg": 32.552,
+  "skin_meshes": 12,
+  "skin_frames_per_mesh": 35,
+  "skin_flags_by_mesh_pct": {
+    "Naruto_Costume": 0.5424,
+    "Naruto_Uniform": 0.0,
+    "Naruto_HairMesh": 0.0005,
+    "Madara_Costume": 0.7574,
+    "Madara_Uniform": 0.0,
+    "Madara_HairMesh": 0.0,
+    "Raikage_Costume": 0.724,
+    "Raikage_Uniform": 1.6543,
+    "Raikage_HairMesh": 0.0,
+    "Sasuke_Costume": 0.4424,
+    "Sasuke_Uniform": 0.0,
+    "Sasuke_HairMesh": 0.0032
+  },
+  "min_area_ratio": 0.20389926743620485,
+  "near_flat": 0
+}

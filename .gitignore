@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.blend1
+.work/
+*.log
+
+/Konoha_Rush.zip
+/Konoha_Rush_Player.zip
+/SHA256SUMS.txt
